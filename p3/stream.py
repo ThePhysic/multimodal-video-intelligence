@@ -81,9 +81,10 @@ def replay(
     settings = dict(window=window, hop=hop, capacity=capacity, deadline_ms=deadline_ms,
                     paced=bool(paced), max_frames=None if max_frames is None else int(max_frames))
     log_path.parent.mkdir(parents=True, exist_ok=True)
-    summary_path = (log_path.with_suffix(".summary.json") if log_path.suffix == ".jsonl"
+    summary_path = (log_path.with_suffix(".summary.json") if log_path.suffix.lower() == ".jsonl"
                     else log_path.with_name(log_path.name + ".stream-summary.json"))
     with source.open("rb") as source_file:
+        initial = os.fstat(source_file.fileno())
         source_sha = hashlib.file_digest(source_file, "sha256").hexdigest()
         source_file.seek(0)
         request = dict(settings, source_sha256=source_sha, source_name=source.name,
@@ -95,6 +96,9 @@ def replay(
         with TemporaryDirectory(dir=log_path.parent) as directory:
             staged = Path(directory) / "predictions.jsonl"
             result = _measure(sdk, source_file, source.name, source_sha, staged, **settings)
+            final = os.fstat(source_file.fileno())
+            if (initial.st_size, initial.st_mtime_ns) != (final.st_size, final.st_mtime_ns):
+                raise ValueError("source video changed during stream processing")
             return _publish(log_path, summary_path, request, staged, result)
 
 
@@ -112,6 +116,7 @@ def _measure(sdk, source_file, source_name, source_sha, staged, *,
         "max_queue": 0,
     }
     indices = np.linspace(0, window - 1, 8).round().astype(int)
+
     def produce():
         nonlocal done
         try:

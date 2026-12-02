@@ -86,6 +86,24 @@ def test_default_cuda_sdk_pins_device_and_excludes_warmup(tmp_path):
 
 
 @requires_native
+def test_resolved_tensor_rt_output_is_checked_before_binding():
+    from threading import Lock
+    from unittest.mock import Mock
+    import torch
+
+    engine = TensorRTBackend.__new__(TensorRTBackend)
+    engine.device = torch.cuda.current_device()
+    engine.lock = Lock()
+    engine.context = Mock()
+    engine.context.set_input_shape.return_value = True
+    engine.context.get_tensor_shape.return_value = (1, 3)
+    batch = torch.zeros((2, 8, 64, 64), device="cuda")
+    with pytest.raises(ValueError, match="output shape"):
+        engine.run(batch)
+    engine.context.set_tensor_address.assert_not_called()
+
+
+@requires_native
 @pytest.mark.parametrize("device", ["cpu", "cuda"])
 def test_native_client(reference, device):
     path, rgb, _, expected = reference

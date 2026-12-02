@@ -46,7 +46,7 @@ python -m scripts.acceleration_plot
 
 The corpus integration opens publisher video files and validates held-out decoded windows against the exported RGB arrays. The benchmark expects `work/clips.jsonl`, `work/models/targeted.pt` and `work/models/targeted.onnx`. It writes portable summaries and compressed Chrome trace events to `reports/acceleration/`. TensorRT plans contain executable code. Keep `work/engines` private to the application and load only trusted, locally built plans. Rebuild a plan after changes to the driver or runtime.
 
-Each local `.p3plan` cache entry binds its serialized plan to the device and build settings and records the plan SHA-256. The runtime rebuilds mismatched or damaged entries. The registry records the actual plan digest in the runtime configuration because independent TensorRT builds can produce different decisions on borderline clips. [Measured FP16 rebuild](../reports/acceleration/backend-quality.json)
+Each local `.p3plan` cache entry binds its serialized plan to the device and build settings and records the plan SHA-256. The runtime rebuilds mismatched or damaged entries. The SDK records the actual plan digest in the runtime configuration because independent TensorRT builds can produce different decisions on borderline clips. [Measured FP16 rebuild](../reports/acceleration/backend-quality.json)
 
 ## Execution interfaces
 
