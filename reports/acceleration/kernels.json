@@ -1,0 +1,464 @@
+{
+  "1": {
+    "eager": {
+      "iterations": 12,
+      "kernel_us_per_call": 50.086749999999995,
+      "kernels": [
+        {
+          "name": "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+          "us": {
+            "n": 12,
+            "mean": 16.230583333333332,
+            "p50": 14.705,
+            "p95": 22.31344999999999,
+            "p99": 27.453090000000007
+          }
+        },
+        {
+          "name": "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::func_wrapper_t<float, at::native::sum_functor<float, float, float>::operator()(at::TensorIterator&)::{lambda(float, float)#1}>, unsigned int, float, 4, 4> >(at::native::ReduceOp<float, at::native::func_wrapper_t<float, at::native::sum_functor<float, float, float>::operator()(at::TensorIterator&)::{lambda(float, float)#1}>, unsigned int, float, 4, 4>)",
+          "us": {
+            "n": 12,
+            "mean": 26.860916666666668,
+            "p50": 26.8345,
+            "p95": 29.091,
+            "p99": 29.091
+          }
+        },
+        {
+          "name": "void at::native::vectorized_elementwise_kernel<4, at::native::BUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> >, std::array<char*, 2ul> >(int, at::native::BUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> >, std::array<char*, 2ul>)",
+          "us": {
+            "n": 12,
+            "mean": 6.9952499999999995,
+            "p50": 6.9765,
+            "p95": 7.1482,
+            "p99": 7.19044
+          }
+        }
+      ]
+    },
+    "scalar": {
+      "iterations": 12,
+      "kernel_us_per_call": 9.421083333333334,
+      "kernels": [
+        {
+          "name": "gray_scalar",
+          "us": {
+            "n": 12,
+            "mean": 9.421083333333334,
+            "p50": 9.232,
+            "p95": 9.854,
+            "p99": 9.854
+          }
+        }
+      ],
+      "registers_per_thread": 14,
+      "static_shared_bytes": 0,
+      "block_threads": 256,
+      "grid_blocks": 128,
+      "effective_GB_per_s": 24.34709384094186
+    },
+    "four": {
+      "iterations": 12,
+      "kernel_us_per_call": 10.133583333333332,
+      "kernels": [
+        {
+          "name": "gray_four",
+          "us": {
+            "n": 12,
+            "mean": 10.133583333333332,
+            "p50": 10.0725,
+            "p95": 10.328,
+            "p99": 10.328
+          }
+        }
+      ],
+      "registers_per_thread": 26,
+      "static_shared_bytes": 0,
+      "block_threads": 256,
+      "grid_blocks": 32,
+      "effective_GB_per_s": 22.635231038707932
+    },
+    "reference_pipeline": {
+      "iterations": 12,
+      "kernel_us_per_call": 536.0176666666667,
+      "kernels": [
+        {
+          "name": "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+          "us": {
+            "n": 12,
+            "mean": 21.668499999999998,
+            "p50": 22.3885,
+            "p95": 23.0754,
+            "p99": 23.511879999999998
+          }
+        },
+        {
+          "name": "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::func_wrapper_t<float, at::native::sum_functor<float, float, float>::operator()(at::TensorIterator&)::{lambda(float, float)#1}>, unsigned int, float, 4, 4> >(at::native::ReduceOp<float, at::native::func_wrapper_t<float, at::native::sum_functor<float, float, float>::operator()(at::TensorIterator&)::{lambda(float, float)#1}>, unsigned int, float, 4, 4>)",
+          "us": {
+            "n": 12,
+            "mean": 38.71183333333334,
+            "p50": 39.0,
+            "p95": 39.2224,
+            "p99": 39.23648
+          }
+        },
+        {
+          "name": "void at::native::vectorized_elementwise_kernel<4, at::native::BUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> >, std::array<char*, 2ul> >(int, at::native::BUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> >, std::array<char*, 2ul>)",
+          "us": {
+            "n": 12,
+            "mean": 9.2285,
+            "p50": 9.2655,
+            "p95": 9.3716,
+            "p99": 9.42792
+          }
+        },
+        {
+          "name": "void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul> >(int, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul>)",
+          "us": {
+            "n": 12,
+            "mean": 10.716833333333332,
+            "p50": 10.7065,
+            "p95": 10.8324,
+            "p99": 10.84648
+          }
+        },
+        {
+          "name": "void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> >, std::array<char*, 2ul> >(int, at::native::AUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> >, std::array<char*, 2ul>)",
+          "us": {
+            "n": 12,
+            "mean": 9.153833333333333,
+            "p50": 9.185500000000001,
+            "p95": 9.2324,
+            "p99": 9.24648
+          }
+        },
+        {
+          "name": "void at::native::(anonymous namespace)::CatArrayBatchedCopy_alignedK_contig<at::native::(anonymous namespace)::OpaqueType<4u>, unsigned int, 4, 128, 1, 16>(at::native::(anonymous namespace)::OpaqueType<4u>*, at::native::(anonymous namespace)::CatArrInputTensorMetadata<at::native::(anonymous namespace)::OpaqueType<4u>, unsigned int, 128, 1>, at::native::(anonymous namespace)::TensorSizeStride<unsigned int, 4u>, int, unsigned int)",
+          "us": {
+            "n": 12,
+            "mean": 17.411583333333336,
+            "p50": 17.427500000000002,
+            "p95": 17.55395,
+            "p99": 17.567590000000003
+          }
+        },
+        {
+          "name": "void implicit_convolve_sgemm<float, float, 128, 5, 5, 3, 3, 3, 1, false, false, true>(int, int, int, float const*, int, float*, float const*, kernel_conv_params, unsigned long long, int, float, float, int, float const*, float const*, bool, bool, int, int)",
+          "us": {
+            "n": 12,
+            "mean": 89.52758333333334,
+            "p50": 89.44200000000001,
+            "p95": 90.1918,
+            "p99": 90.21996
+          }
+        },
+        {
+          "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1})",
+          "us": {
+            "n": 36,
+            "mean": 12.144666666666666,
+            "p50": 11.842,
+            "p95": 13.323,
+            "p99": 13.4094
+          }
+        },
+        {
+          "name": "void cudnn::bn_fw_inf_1C11_kernel_NCHW<float, float, true, 1>(float, float, cudnnTensorStruct, float const*, cudnnTensorStruct, float*, cudnnTensorStruct, float const*, float const*, float const*, float const*, float)",
+          "us": {
+            "n": 36,
+            "mean": 12.138333333333332,
+            "p50": 12.098,
+            "p95": 13.099,
+            "p99": 13.143799999999999
+          }
+        },
+        {
+          "name": "void at::native::vectorized_elementwise_kernel<4, at::native::(anonymous namespace)::launch_clamp_scalar(at::TensorIteratorBase&, c10::Scalar, c10::Scalar, at::native::detail::ClampLimits)::{lambda()#1}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul> >(int, at::native::(anonymous namespace)::launch_clamp_scalar(at::TensorIteratorBase&, c10::Scalar, c10::Scalar, at::native::detail::ClampLimits)::{lambda()#1}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>)",
+          "us": {
+            "n": 36,
+            "mean": 9.015027777777782,
+            "p50": 8.978,
+            "p95": 9.314,
+            "p99": 9.334150000000001
+          }
+        },
+        {
+          "name": "void at::native::(anonymous namespace)::max_pool_forward_nchw<float>(int, float const*, long, long, long, int, int, int, int, int, int, int, int, int, int, float*, long*)",
+          "us": {
+            "n": 24,
+            "mean": 15.899208333333334,
+            "p50": 15.907,
+            "p95": 16.0942,
+            "p99": 16.09977
+          }
+        },
+        {
+          "name": "void cudnn::winograd::generateWinogradTilesKernel<0, float, float>(cudnn::winograd::GenerateWinogradTilesParams<float, float>)",
+          "us": {
+            "n": 24,
+            "mean": 11.905208333333334,
+            "p50": 11.906500000000001,
+            "p95": 12.419,
+            "p99": 12.59148
+          }
+        },
+        {
+          "name": "_5x_cudnn_ampere_scudnn_winograd_128x128_ldg1_ldg4_relu_tile148n_nt_v1",
+          "us": {
+            "n": 24,
+            "mean": 71.12258333333334,
+            "p50": 70.8305,
+            "p95": 75.97919999999999,
+            "p99": 76.03251
+          }
+        },
+        {
+          "name": "void at::native::(anonymous namespace)::avg_pool2d_out_cuda_frame<float, float>(int, float const*, long, long, long, long, int, int, int, int, int, int, int, float*, int, bool, bool)",
+          "us": {
+            "n": 12,
+            "mean": 24.23425,
+            "p50": 24.213,
+            "p95": 24.435399999999998,
+            "p99": 24.449479999999998
+          }
+        },
+        {
+          "name": "std::enable_if<!(false), void>::type internal::gemvx::kernel<int, int, float, float, float, float, false, true, true, false, 7, false, cublasGemvParamsEx<int, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float>, float> >(cublasGemvParamsEx<int, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float>, float>)",
+          "us": {
+            "n": 12,
+            "mean": 17.616666666666667,
+            "p50": 17.635,
+            "p95": 17.68195,
+            "p99": 17.695590000000003
+          }
+        }
+      ]
+    }
+  },
+  "16": {
+    "eager": {
+      "iterations": 12,
+      "kernel_us_per_call": 535.8885833333333,
+      "kernels": [
+        {
+          "name": "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+          "us": {
+            "n": 12,
+            "mean": 160.069,
+            "p50": 160.0855,
+            "p95": 160.6764,
+            "p99": 160.83128
+          }
+        },
+        {
+          "name": "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::func_wrapper_t<float, at::native::sum_functor<float, float, float>::operator()(at::TensorIterator&)::{lambda(float, float)#1}>, unsigned int, float, 4, 4> >(at::native::ReduceOp<float, at::native::func_wrapper_t<float, at::native::sum_functor<float, float, float>::operator()(at::TensorIterator&)::{lambda(float, float)#1}>, unsigned int, float, 4, 4>)",
+          "us": {
+            "n": 12,
+            "mean": 338.87708333333336,
+            "p50": 338.36400000000003,
+            "p95": 341.1183,
+            "p99": 343.54446
+          }
+        },
+        {
+          "name": "void at::native::vectorized_elementwise_kernel<4, at::native::BUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> >, std::array<char*, 2ul> >(int, at::native::BUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> >, std::array<char*, 2ul>)",
+          "us": {
+            "n": 12,
+            "mean": 36.9425,
+            "p50": 36.723,
+            "p95": 38.0188,
+            "p99": 38.04696
+          }
+        }
+      ]
+    },
+    "scalar": {
+      "iterations": 12,
+      "kernel_us_per_call": 62.663250000000005,
+      "kernels": [
+        {
+          "name": "gray_scalar",
+          "us": {
+            "n": 12,
+            "mean": 62.66325,
+            "p50": 62.6605,
+            "p95": 62.9474,
+            "p99": 62.96148
+          }
+        }
+      ],
+      "registers_per_thread": 14,
+      "static_shared_bytes": 0,
+      "block_threads": 256,
+      "grid_blocks": 2048,
+      "effective_GB_per_s": 58.567278269160944
+    },
+    "four": {
+      "iterations": 12,
+      "kernel_us_per_call": 39.55866666666667,
+      "kernels": [
+        {
+          "name": "gray_four",
+          "us": {
+            "n": 12,
+            "mean": 39.55866666666667,
+            "p50": 39.46,
+            "p95": 40.114850000000004,
+            "p99": 40.12937
+          }
+        }
+      ],
+      "registers_per_thread": 26,
+      "static_shared_bytes": 0,
+      "block_threads": 256,
+      "grid_blocks": 512,
+      "effective_GB_per_s": 92.77400653881155
+    },
+    "reference_pipeline": {
+      "iterations": 12,
+      "kernel_us_per_call": 2130.95825,
+      "kernels": [
+        {
+          "name": "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1> >(int, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, at::native::memory::LoadWithCast<1>, at::native::memory::StoreWithCast<1>)",
+          "us": {
+            "n": 12,
+            "mean": 162.65266666666668,
+            "p50": 162.90550000000002,
+            "p95": 163.2228,
+            "p99": 163.25096000000002
+          }
+        },
+        {
+          "name": "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::func_wrapper_t<float, at::native::sum_functor<float, float, float>::operator()(at::TensorIterator&)::{lambda(float, float)#1}>, unsigned int, float, 4, 4> >(at::native::ReduceOp<float, at::native::func_wrapper_t<float, at::native::sum_functor<float, float, float>::operator()(at::TensorIterator&)::{lambda(float, float)#1}>, unsigned int, float, 4, 4>)",
+          "us": {
+            "n": 12,
+            "mean": 343.92550000000006,
+            "p50": 343.963,
+            "p95": 344.17695,
+            "p99": 344.26099
+          }
+        },
+        {
+          "name": "void at::native::vectorized_elementwise_kernel<4, at::native::BUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> >, std::array<char*, 2ul> >(int, at::native::BUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> >, std::array<char*, 2ul>)",
+          "us": {
+            "n": 12,
+            "mean": 36.77566666666666,
+            "p50": 36.669,
+            "p95": 37.4018,
+            "p99": 37.57076
+          }
+        },
+        {
+          "name": "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1})",
+          "us": {
+            "n": 48,
+            "mean": 37.44345833333333,
+            "p50": 39.7585,
+            "p95": 54.781600000000005,
+            "p99": 55.15553
+          }
+        },
+        {
+          "name": "void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> >, std::array<char*, 2ul> >(int, at::native::AUnaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> >, std::array<char*, 2ul>)",
+          "us": {
+            "n": 12,
+            "mean": 32.827666666666666,
+            "p50": 32.620000000000005,
+            "p95": 33.4728,
+            "p99": 33.71216
+          }
+        },
+        {
+          "name": "void at::native::(anonymous namespace)::CatArrayBatchedCopy<at::native::(anonymous namespace)::OpaqueType<4u>, unsigned int, 4, 64, 64>(at::native::(anonymous namespace)::OpaqueType<4u>*, at::native::(anonymous namespace)::CatArrInputTensorMetadata<at::native::(anonymous namespace)::OpaqueType<4u>, unsigned int, 64, 64>, at::native::(anonymous namespace)::TensorSizeStride<unsigned int, 4u>, int, unsigned int)",
+          "us": {
+            "n": 12,
+            "mean": 166.54475,
+            "p50": 166.507,
+            "p95": 167.09305,
+            "p99": 167.14981
+          }
+        },
+        {
+          "name": "void implicit_convolve_sgemm<float, float, 128, 5, 5, 3, 3, 3, 1, false, false, true>(int, int, int, float const*, int, float*, float const*, kernel_conv_params, unsigned long long, int, float, float, int, float const*, float const*, bool, bool, int, int)",
+          "us": {
+            "n": 12,
+            "mean": 537.3305833333334,
+            "p50": 537.76,
+            "p95": 538.55255,
+            "p99": 538.76331
+          }
+        },
+        {
+          "name": "void cudnn::bn_fw_inf_1C11_kernel_NCHW<float, float, true, 1>(float, float, cudnnTensorStruct, float const*, cudnnTensorStruct, float*, cudnnTensorStruct, float const*, float const*, float const*, float const*, float)",
+          "us": {
+            "n": 36,
+            "mean": 30.491777777777777,
+            "p50": 22.6,
+            "p95": 46.873000000000005,
+            "p99": 47.209
+          }
+        },
+        {
+          "name": "void at::native::vectorized_elementwise_kernel<4, at::native::(anonymous namespace)::launch_clamp_scalar(at::TensorIteratorBase&, c10::Scalar, c10::Scalar, at::native::detail::ClampLimits)::{lambda()#1}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul> >(int, at::native::(anonymous namespace)::launch_clamp_scalar(at::TensorIteratorBase&, c10::Scalar, c10::Scalar, at::native::detail::ClampLimits)::{lambda()#1}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>)",
+          "us": {
+            "n": 36,
+            "mean": 18.591472222222222,
+            "p50": 14.997,
+            "p95": 30.443,
+            "p99": 30.54635
+          }
+        },
+        {
+          "name": "void at::native::(anonymous namespace)::max_pool_forward_nchw<float>(int, float const*, long, long, long, int, int, int, int, int, int, int, int, int, int, float*, long*)",
+          "us": {
+            "n": 24,
+            "mean": 48.532125,
+            "p50": 48.528999999999996,
+            "p95": 66.2272,
+            "p99": 66.57696
+          }
+        },
+        {
+          "name": "void cudnn::winograd::generateWinogradTilesKernel<0, float, float>(cudnn::winograd::GenerateWinogradTilesParams<float, float>)",
+          "us": {
+            "n": 24,
+            "mean": 11.872125000000002,
+            "p50": 11.924,
+            "p95": 12.324,
+            "p99": 12.44797
+          }
+        },
+        {
+          "name": "_5x_cudnn_ampere_scudnn_winograd_128x128_ldg1_ldg4_relu_tile148n_nt_v1",
+          "us": {
+            "n": 24,
+            "mean": 177.09258333333332,
+            "p50": 133.76,
+            "p95": 143.52124999999998,
+            "p99": 941.7462699999996
+          }
+        },
+        {
+          "name": "void at::native::(anonymous namespace)::avg_pool2d_out_cuda_frame<float, float>(int, float const*, long, long, long, long, int, int, int, int, int, int, int, float*, int, bool, bool)",
+          "us": {
+            "n": 12,
+            "mean": 58.341,
+            "p50": 58.42100000000001,
+            "p95": 58.486,
+            "p99": 58.486
+          }
+        },
+        {
+          "name": "void gemmSN_TN_kernel<float, 128, 16, 2, 4, 8, 9, false, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float> >(cublasGemmSmallNParams<cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float>, float>)",
+          "us": {
+            "n": 12,
+            "mean": 20.543166666666664,
+            "p50": 20.470999999999997,
+            "p95": 20.757849999999998,
+            "p99": 20.77237
+          }
+        }
+      ]
+    }
+  }
+}

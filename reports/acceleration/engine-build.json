@@ -1,0 +1,11 @@
+{
+  "onnx_sha256": "6fdc213cf870b4d36e2e8150c2b2abeb61e09ca3a74272b55e8db4b155d73fbc",
+  "trt_version": "10.13.3.9",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "cache": "empty P3 plan cache",
+  "measurement": "wall time from TensorRTBackend construction through context readiness, milliseconds",
+  "fp32_ms": 70349.159496,
+  "fp16_ms": 54454.251198,
+  "repetitions": 1,
+  "concurrent_work": "CPU corpus benchmarking on the same host"
+}

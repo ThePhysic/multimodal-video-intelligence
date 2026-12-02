@@ -1,0 +1,56 @@
+[
+  {
+    "clip_id": "person05_handclapping_d2_0235_0350",
+    "device": "cpu",
+    "model_sha256": "6fdc213cf870b4d36e2e8150c2b2abeb61e09ca3a74272b55e8db4b155d73fbc",
+    "observation_s": 9.36,
+    "sdk_ms": 1.401763,
+    "max_abs_delta": 1.1896960447899119e-06,
+    "label": "handclapping"
+  },
+  {
+    "clip_id": "person05_handclapping_d2_0235_0350",
+    "device": "cuda",
+    "model_sha256": "6fdc213cf870b4d36e2e8150c2b2abeb61e09ca3a74272b55e8db4b155d73fbc",
+    "observation_s": 9.36,
+    "sdk_ms": 860.524593,
+    "max_abs_delta": 9.496960449162373e-07,
+    "label": "handclapping"
+  },
+  {
+    "clip_id": "person10_handwaving_d1_0001_0122",
+    "device": "cpu",
+    "model_sha256": "6fdc213cf870b4d36e2e8150c2b2abeb61e09ca3a74272b55e8db4b155d73fbc",
+    "observation_s": 0.0,
+    "sdk_ms": 0.833848,
+    "max_abs_delta": 1.9101428225809514e-06,
+    "label": "handwaving"
+  },
+  {
+    "clip_id": "person10_handwaving_d1_0001_0122",
+    "device": "cuda",
+    "model_sha256": "6fdc213cf870b4d36e2e8150c2b2abeb61e09ca3a74272b55e8db4b155d73fbc",
+    "observation_s": 0.0,
+    "sdk_ms": 578.731025,
+    "max_abs_delta": 1.8249508570988837e-09,
+    "label": "handwaving"
+  },
+  {
+    "clip_id": "person09_handclapping_d1_0309_0382",
+    "device": "cpu",
+    "model_sha256": "6fdc213cf870b4d36e2e8150c2b2abeb61e09ca3a74272b55e8db4b155d73fbc",
+    "observation_s": 12.32,
+    "sdk_ms": 0.994954,
+    "max_abs_delta": 1.9064245604383245e-06,
+    "label": "handclapping"
+  },
+  {
+    "clip_id": "person09_handclapping_d1_0309_0382",
+    "device": "cuda",
+    "model_sha256": "6fdc213cf870b4d36e2e8150c2b2abeb61e09ca3a74272b55e8db4b155d73fbc",
+    "observation_s": 12.32,
+    "sdk_ms": 626.802932,
+    "max_abs_delta": 1.4264324952328877e-06,
+    "label": "handclapping"
+  }
+]
