@@ -26,12 +26,14 @@ for i, (name, color) in enumerate(zip(names, colors)):
         color=color,
     )
     axes[0].bar_label(bars, fmt="%.1f", fontsize=8)
+focus = study["failure"]["true_class"]
+label = {"handwaving": "Hand-waving", "handclapping": "Hand-clapping"}.get(focus, focus.capitalize())
 axes[0].set(
     xticks=x,
-    xticklabels=["All actions", "Hand-waving recall"],
+    xticklabels=["All actions", f"{label} recall"],
     ylim=(0, 106),
     ylabel="Held-out score (%)",
-    title="48 additional labels per update",
+    title=f"{study['protocol']['budget_clips']} additional labels per update",
 )
 axes[0].legend(loc="lower left", frameon=False, fontsize=8)
 for i, cache in enumerate((False, True)):
@@ -53,7 +55,7 @@ axes[1].set(
     xticks=[0, 1],
     xticklabels=["On-demand", "Host cache"],
     ylabel="Training samples/s, including setup",
-    title="Three matched training runs",
+    title=f"{len({r['repeat'] for r in timing['runs']})} matched training runs",
 )
 for ax in axes:
     ax.spines[["top", "right"]].set_visible(False)

@@ -13,6 +13,9 @@ def check_splits(rows):
     ids = set()
     groups = {}
     for row in rows:
+        if any(not isinstance(row.get(key), str) or not row[key].strip()
+               for key in ("clip_id", "recording_id", "subject")):
+            raise ValueError("missing clip, recording or subject identity for split validation")
         if row["clip_id"] in ids:
             raise ValueError(f"duplicate clip ID {row['clip_id']}")
         ids.add(row["clip_id"])

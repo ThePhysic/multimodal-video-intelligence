@@ -6,8 +6,10 @@ import argparse
 import copy
 import io
 import json
+import math
 import os
 import platform
+import tempfile
 import time
 from pathlib import Path
 
@@ -15,7 +17,7 @@ import numpy as np
 import torch
 from torch.nn import functional as F
 
-from .artifacts import atomic_bytes, digest, file_digest, read_rows, scoped, write_json
+from .artifacts import atomic_bytes, digest, file_digest, publication_lock, publish_files, read_rows, scoped, write_json
 from .curation import check_splits, export_dataset, open_dataset
 from .perception import ARCHITECTURE, CLASSES, TemporalCNN, preprocess, read_clip
 
@@ -26,20 +28,27 @@ def sync(device):
 
 
 class Clips:
-    def __init__(self, root, rows, *, cache=True):
+    def __init__(self, root, rows, *, cache=True, verify_frames=True):
         self.rows = list(rows)
         if not self.rows:
             raise ValueError("empty data split")
         self.paths = [scoped(root, r["frames_path"]) for r in self.rows]
+        self.hashes = [r["frames_sha256"] for r in self.rows] if verify_frames else None
+        if self.hashes is not None and any(not isinstance(sha, str) for sha in self.hashes):
+            raise ValueError("expected a frame tensor SHA-256 for each clip")
         self.arrays = (
-            torch.stack([read_clip(path) for path in self.paths]) if cache else None
+            torch.stack([self.read(i) for i in range(len(self.rows))]) if cache else None
         )
+
+    def read(self, i):
+        expected = self.hashes[i] if self.hashes is not None else None
+        return read_clip(self.paths[i], expected_sha256=expected)
 
     def batch(self, indices, device):
         rgb = (
             self.arrays[indices]
             if self.arrays is not None
-            else torch.stack([read_clip(self.paths[i]) for i in indices])
+            else torch.stack([self.read(i) for i in indices])
         )
         return preprocess(rgb.to(device))
 
@@ -96,7 +105,8 @@ def gold(rows):
 
 
 def confusion(labels, predictions):
-    return np.bincount(3 * labels + predictions, minlength=9).reshape(3, 3)
+    n = len(CLASSES)
+    return np.bincount(n * labels + predictions, minlength=n * n).reshape(n, n)
 
 
 def retrieve_failures(
@@ -126,6 +136,8 @@ def retrieve_failures(
 def assess(rows, predictions, focus, cfg):
     y = gold(rows)
     mask = y == CLASSES.index(focus)
+    if not mask.any():
+        raise ValueError(f"test set has no examples of the development-selected failure class {focus}")
     people = np.array([r["subject"] for r in rows])
     subjects = sorted(set(people))
     # Paired cluster bootstrap weights each sampled subject's *whole* set of clips.
@@ -181,11 +193,32 @@ def save_model(root, name, model, dataset, cfg):
 
 
 def run(root: Path, device_name: str):
+    work = root / "work"
+    work.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=work) as staging:
+        return _run(root, device_name, Path(staging))
+
+
+def _run(root: Path, device_name: str, staged: Path):
     cfg = json.loads((root / "configs/perception.json").read_text())
     device = torch.device(device_name)
     configure(cfg["training_seed"], device)
-    rows = sorted(read_rows(root / "work/clips.jsonl"), key=lambda row: row["clip_id"])
+    catalog = root / "work/clips.jsonl"
+    catalog_id = file_digest(catalog)
+    rows = sorted(read_rows(catalog, expected_sha256=catalog_id), key=lambda row: row["clip_id"])
     check_splits(rows)
+    if tuple(cfg["classes"]) != CLASSES:
+        raise ValueError("protocol class order differs from the model")
+    for key in ("budget_clips", "batch_size", "base_epochs", "update_epochs", "bootstrap_draws"):
+        if type(cfg[key]) is not int or cfg[key] < 1:
+            raise ValueError(f"{key} must be a positive integer")
+    if not math.isfinite(cfg["learning_rate"]) or cfg["learning_rate"] <= 0:
+        raise ValueError("learning_rate must be finite and positive")
+    training = {r["subject"] for r in rows if r["split"] == "train"}
+    seed_subjects, pool_subjects = set(cfg["base_subjects"]), set(cfg["pool_subjects"])
+    if (not seed_subjects or not pool_subjects or seed_subjects & pool_subjects
+            or not (seed_subjects | pool_subjects) <= training):
+        raise ValueError("seed and pool subjects must be nonempty, disjoint groups of training subjects")
     seed = [
         r
         for r in rows
@@ -210,7 +243,7 @@ def run(root: Path, device_name: str):
     histories["baseline"] = train(baseline, base_data, device, cfg, cfg["base_epochs"])
     sync(device)
     training_times["baseline"] = time.perf_counter() - start
-    paths["baseline"] = save_model(root, "baseline", baseline, base_manifest, cfg)
+    paths["baseline"] = save_model(staged, "baseline", baseline, base_manifest, cfg)
     dev_features, dev_probs = outputs(baseline, dev, device)
     pool_features, pool_probs = outputs(baseline, Clips(root, pool), device)
     budget = cfg["budget_clips"]
@@ -246,7 +279,7 @@ def run(root: Path, device_name: str):
         histories[name] = train(model, data, device, cfg, cfg["update_epochs"])
         sync(device)
         training_times[name] = time.perf_counter() - start
-        paths[name] = save_model(root, name, model, manifest, cfg)
+        paths[name] = save_model(staged, name, model, manifest, cfg)
         models[name], manifests[name] = model, manifest.stem
     # The test set is first opened for prediction after both update arms are frozen.
     test = Clips(root, [r for r in rows if r["split"] == "test"])
@@ -260,7 +293,7 @@ def run(root: Path, device_name: str):
                 s: sum(r["split"] == s for r in rows) for s in ("train", "dev", "test")
             },
             "classes": CLASSES,
-            "source_manifest_sha256": file_digest(root / "work/clips.jsonl"),
+            "source_manifest_sha256": catalog_id,
             "failure": failure,
             "acquired": selection_ids,
             "manifests": manifests,
@@ -276,9 +309,9 @@ def run(root: Path, device_name: str):
             },
         }
     )
-    write_json(root / "reports/perception/study.json", result)
+    predictions_path = staged / "reports/perception/test_predictions.json"
     write_json(
-        root / "reports/perception/test_predictions.json",
+        predictions_path,
         [
             {
                 "clip_id": r["clip_id"],
@@ -297,18 +330,26 @@ def run(root: Path, device_name: str):
         ],
     )
     target = models["targeted"].cpu().eval()
-    tmp = root / "work/models/targeted.export.onnx"
+    onnx = staged / "work/models/targeted.onnx"
     torch.onnx.export(
         target,
         torch.zeros(1, 8, 64, 64),
-        str(tmp),
+        str(onnx),
         dynamo=False,
         opset_version=17,
         input_names=["clips"],
         output_names=["logits"],
         dynamic_axes={"clips": {0: "batch"}, "logits": {0: "batch"}},
     )
-    os.replace(tmp, root / "work/models/targeted.onnx")
+    result["onnx_sha256"] = file_digest(onnx)
+    result["test_predictions_sha256"] = file_digest(predictions_path)
+    report = staged / "reports/perception/study.json"
+    write_json(report, result)
+    with publication_lock(root / "work"):
+        if file_digest(catalog) != catalog_id:
+            raise ValueError("source catalog changed during the perception study")
+        artifacts = [*paths.values(), onnx, predictions_path, report]
+        publish_files({root / src.relative_to(staged): src.read_bytes() for src in artifacts})
     return result
 
 

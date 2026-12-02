@@ -1,5 +1,7 @@
 """Small temporal action classifier shared by training, export and deployment."""
 
+import hashlib
+import io
 from pathlib import Path
 
 import numpy as np
@@ -23,8 +25,14 @@ def preprocess(rgb: torch.Tensor) -> torch.Tensor:
     return rgb.float().sum(dim=-1).div_(765.0)
 
 
-def read_clip(path: Path) -> torch.Tensor:
-    pixels = np.load(path, allow_pickle=False)
+def read_clip(path: Path, *, expected_sha256: str | None = None) -> torch.Tensor:
+    source = path
+    if expected_sha256 is not None:
+        content = path.read_bytes()
+        if hashlib.sha256(content).hexdigest() != expected_sha256:
+            raise ValueError(f"clip content changed: {path}")
+        source = io.BytesIO(content)
+    pixels = np.load(source, allow_pickle=False)
     if pixels.dtype != np.uint8 or pixels.shape != SAMPLE_SHAPE:
         raise ValueError(f"{path}: expected {SAMPLE_SHAPE} RGB uint8")
     return torch.from_numpy(pixels)

@@ -4,7 +4,7 @@ import numpy as np
 import pyarrow.parquet as pq
 import pytest
 
-from p3.curation import export_dataset, export_parquet, open_manifest
+from p3.curation import check_splits, export_dataset, export_parquet, open_manifest
 
 
 def test_exported_table_uses_verified_clip_bytes(tmp_path):
@@ -47,6 +47,14 @@ def test_export_detects_identical_tensors_across_actor_splits(tmp_path):
     with pytest.raises(ValueError, match="frames_sha256 crosses"):
         export_dataset(tmp_path, rows, {})
     assert not (tmp_path / "work/datasets").exists()
+
+
+@pytest.mark.parametrize("key", ["subject", "recording_id", "clip_id"])
+def test_split_isolation_requires_group_identities(key):
+    row = dict(clip_id="one", subject="actor", recording_id="source", split="train")
+    row.pop(key)
+    with pytest.raises(ValueError, match="identity"):
+        check_splits([row])
 
 
 def test_parquet_uses_one_manifest_snapshot(tmp_path, monkeypatch):
