@@ -91,12 +91,18 @@ def unpack(root: Path, archive_path: Path) -> Path:
 
 def register(root: Path, base: Path, checksum: str, tolerance_ms: int):
     rgb, rgb_ooo, _ = timed_entries(base / "rgb.txt", 1)
-    depth, depth_ooo, _ = timed_entries(base / "depth.txt", 1)
-    pose, pose_ooo, pose_ambiguous = timed_entries(
-        base / "groundtruth.txt", 7, exclude_ambiguous=True
+    if not rgb:
+        raise ValueError("Pioneer recording is missing its RGB timeline")
+    depth, depth_ooo, _ = (
+        timed_entries(base / "depth.txt", 1)
+        if (base / "depth.txt").is_file()
+        else ([], 0, [])
     )
-    if not rgb or not depth or not pose:
-        raise ValueError("Pioneer recording is missing a source stream")
+    pose, pose_ooo, pose_ambiguous = (
+        timed_entries(base / "groundtruth.txt", 7, exclude_ambiguous=True)
+        if (base / "groundtruth.txt").is_file()
+        else ([], 0, [])
+    )
     depth_times, pose_times = [r[0] for r in depth], [r[0] for r in pose]
     rows = []
     base_rel = base.relative_to(root)
@@ -136,7 +142,8 @@ def register(root: Path, base: Path, checksum: str, tolerance_ms: int):
                 source_sha256=checksum,
             )
         )
-    rgb_im = Image.open(root / rows[0]["rgb_path"])
+    with Image.open(root / rows[0]["rgb_path"]) as rgb_im:
+        rgb_size = list(rgb_im.size)
     sample_depth = next((r for r in rows if r["depth_path"]), None)
     if sample_depth is None:
         depth_info = None
@@ -158,12 +165,11 @@ def register(root: Path, base: Path, checksum: str, tolerance_ms: int):
         tolerance_ms=tolerance_ms,
         duration_between_rgb_pts_s=rows[-1]["relative_s"],
         source_out_of_order=dict(rgb=rgb_ooo, depth=depth_ooo, mocap=pose_ooo),
-        first_rgb_size=list(rgb_im.size),
+        first_rgb_size=rgb_size,
         first_matched_depth=depth_info,
         source=URL,
         license="CC BY 4.0",
     )
-    rgb_im.close()
     content = b"".join(
         (json.dumps(r, separators=(",", ":")) + "\n").encode() for r in rows
     )

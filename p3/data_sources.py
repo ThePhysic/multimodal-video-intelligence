@@ -82,7 +82,11 @@ def acquire(root: Path) -> None:
 def recordings(root: Path) -> list[dict]:
     config = config_at(root, CONFIG)
     protocol = root / RAW / "00sequences.txt"
-    if digest(protocol) != config["sha256"]["00sequences.txt"]:
+    protocol_bytes = protocol.read_bytes()
+    if (
+        hashlib.sha256(protocol_bytes).hexdigest()
+        != config["sha256"]["00sequences.txt"]
+    ):
         raise ValueError(
             "KTH annotation register differs from the verified publisher file"
         )
@@ -92,7 +96,7 @@ def recordings(root: Path) -> list[dict]:
         for number in subjects
     }
     items = []
-    for line in protocol.read_text().splitlines():
+    for line in protocol_bytes.decode().splitlines():
         match = NAME.match(line)
         if not match or match["action"] not in config["actions"]:
             continue

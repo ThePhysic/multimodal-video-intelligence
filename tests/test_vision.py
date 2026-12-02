@@ -133,7 +133,7 @@ def test_actor_leak_and_published_relevance(tmp_path):
     path = tmp_path / "clips.jsonl"
     path.write_text("\n".join(map(json.dumps, rows)))
     with pytest.raises(ValueError, match="subject crosses"):
-        load_rows(path)
+        load_rows(path, tmp_path)
     q = [{"text": "a person clapping", "action": "handclapping"}]
     result = retrieval(
         rows, np.ones((3, 2)), np.ones((1, 2)), q, {"c2": {"action": "handclapping"}}
@@ -175,6 +175,7 @@ def test_feature_cache_reuses_valid_and_repairs_corrupt_rows(tmp_path):
 
     class CountingEncoder:
         model = SimpleNamespace(config=SimpleNamespace(projection_dim=2))
+        bundle_digest = "test-model"
         device = torch.device("cpu")
         clips = 0
 
@@ -194,17 +195,71 @@ def test_feature_cache_reuses_valid_and_repairs_corrupt_rows(tmp_path):
         "teacher",
         tmp_path,
         rows,
-        ["frame-digest"],
+        [file_digest(clip)],
         1,
     )
     np.testing.assert_equal(features(*args).numpy(), features(*args).numpy())
     assert encoder.clips == 1
-    (cached,) = (tmp_path / "features" / "test" / "bicubic-v1").glob(
-        "*/frame-digest.npy"
-    )
+    (cached,) = (tmp_path / "features").rglob("*.npz")
+    with np.load(cached) as archive:
+        wrong = dict(archive)
+    np.savez(cached, **{**wrong, "features": -wrong["features"]})
+    assert features(*args)[0, 0, 0] == 1
+    np.savez(cached, **{**wrong, "input": "another-clip"})
+    assert features(*args)[0, 0, 0] == 1
     cached.write_bytes(b"truncated")
     assert torch.isfinite(features(*args)).all()
-    assert encoder.clips == 2
+    assert encoder.clips == 4
+    cached.unlink()
+    np.save(clip, np.ones((8, 64, 64, 3), np.uint8))
+    with pytest.raises(ValueError, match="frame digest differs"):
+        features(*args)
+
+
+def test_study_resolves_frame_paths_and_checks_split_content(tmp_path, monkeypatch):
+    pytest.importorskip("transformers")
+    from p3.vision_study import load_rows
+
+    path = tmp_path / "frames.npy"
+    np.save(path, np.zeros((8, 64, 64, 3), np.uint8))
+    rows = [
+        {
+            "clip_id": s,
+            "recording_id": s,
+            "subject": s,
+            "split": s,
+            "frames_path": "frames.npy",
+        }
+        for s in ("train", "dev", "test")
+    ]
+    manifest = tmp_path / "clips.jsonl"
+    manifest.write_text("\n".join(map(json.dumps, rows)))
+    monkeypatch.chdir(tmp_path.parent)
+    with pytest.raises(ValueError, match="frames_sha256 crosses"):
+        load_rows(manifest, tmp_path)
+    rows[0]["frames_sha256"] = "different"
+    manifest.write_text("\n".join(map(json.dumps, rows)))
+    with pytest.raises(ValueError, match="frame digest differs"):
+        load_rows(manifest, tmp_path)
+
+
+def test_released_encoder_rejects_modified_local_bundle(tmp_path):
+    pytest.importorskip("transformers")
+    from p3.vision_models import bundle_digest
+
+    spec = {
+        "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+        "weight": "pytorch_model.bin",
+    }
+    for name in (
+        "config.json",
+        "tokenizer.json",
+        "preprocessor_config.json",
+        spec["weight"],
+    ):
+        (tmp_path / name).write_bytes(b"wrong revision")
+    with pytest.raises(ValueError, match="differ from the pinned model"):
+        bundle_digest(tmp_path, spec)
 
 
 def test_generation_retry_repairs_incomplete_existing_directory(tmp_path):

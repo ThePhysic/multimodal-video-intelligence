@@ -1,5 +1,7 @@
 """Frozen contrastive image/text encoders and a trained temporal residual adapter."""
 
+import hashlib
+import io
 from pathlib import Path
 
 import numpy as np
@@ -8,15 +10,68 @@ from torch import nn
 from torch.nn import functional as F
 from transformers import CLIPModel, PreTrainedTokenizerFast
 
+from .artifacts import digest, file_digest
+
+
+# Git blob IDs for metadata and LFS SHA-256 for weights at the released revisions.
+_RELEASE_FILES = {
+    "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268": (
+        "a2a88b96561196777ca173b15309ea859f4d2ce0",
+        "pytorch_model.bin",
+        "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f",
+    ),
+    "a2a8c6eaa2549ad66eb7c31b85022bf58273a26c": (
+        "5df1711dff244027dd3976604c406b138e1e9fcd",
+        "model.safetensors",
+        "9339ee3d736344d0ddcaa6c03edc9f89688f08caaea5401220885233da726fcc",
+    ),
+}
+
+
+def bundle_digest(directory, spec):
+    weight = spec["weight"]
+    if weight not in {"pytorch_model.bin", "model.safetensors"}:
+        raise ValueError(f"unsupported CLIP weight file: {weight}")
+    blobs = {}
+    for name in ("config.json", "preprocessor_config.json", "tokenizer.json"):
+        data = (directory / name).read_bytes()
+        blobs[name] = hashlib.sha1(f"blob {len(data)}\0".encode() + data).hexdigest()
+    blobs[weight] = file_digest(directory / weight)
+    if spec["revision"] in _RELEASE_FILES:
+        config, filename, weights = _RELEASE_FILES[spec["revision"]]
+        expected = {
+            "config.json": config,
+            "preprocessor_config.json": "5a12a1eb250987a4eee0e3e7d7338c4b22724be1",
+            "tokenizer.json": "564c0ebd5ce29c4ee4864004aee693deadd3128c",
+            filename: weights,
+        }
+        if blobs != expected:
+            raise ValueError("local encoder files differ from the pinned model release")
+    return digest(blobs)
+
 
 class Encoder:
-    def __init__(self, model_dir, device):
+    def __init__(self, model_dir, device, spec=None, *, expected_digest=None):
         import json
 
         directory = Path(model_dir)
+        if spec is None:
+            weight = (
+                "model.safetensors"
+                if (directory / "model.safetensors").is_file()
+                else "pytorch_model.bin"
+            )
+            spec = {"revision": directory.name, "weight": weight}
+        self.bundle_digest = bundle_digest(directory, spec)
+        if expected_digest is not None and self.bundle_digest != expected_digest:
+            raise ValueError("encoder files differ from the indexed model")
         self.device = torch.device(device)
         self.model = (
-            CLIPModel.from_pretrained(directory, local_files_only=True)
+            CLIPModel.from_pretrained(
+                directory,
+                local_files_only=True,
+                use_safetensors=spec["weight"] == "model.safetensors",
+            )
             .eval()
             .to(device)
         )
@@ -111,7 +166,12 @@ def train_adapter(frames, prompts, classes, cfg, *, scale, soft_targets=None):
     return adapter.eval()
 
 
-def checked_clips(path):
+def checked_clips(path, expected_sha256=None):
+    if expected_sha256 is not None:
+        content = Path(path).read_bytes()
+        if hashlib.sha256(content).hexdigest() != expected_sha256:
+            raise ValueError(f"input frame digest differs for {path}")
+        path = io.BytesIO(content)
     clips = np.load(path, allow_pickle=False)
     if clips.shape != (8, 64, 64, 3) or clips.dtype != np.uint8:
         raise ValueError(f"invalid RGB frame tensor {path}")
@@ -124,7 +184,6 @@ class Annotator:
     def __init__(
         self, index_dir=Path("work/vision/index"), *, role="teacher", device="cpu"
     ):
-        from .artifacts import file_digest
         from .vision import SearchIndex
 
         if role not in ("teacher", "student"):
@@ -132,10 +191,14 @@ class Annotator:
         index = SearchIndex(index_dir, device=device)
         meta = index.meta
         self.version = index.directory.name
+        self.frames_digest = meta["frames_sha256"]
         self.role = role
         self.taxonomy = meta["taxonomy_version"]
         self.encoder = Encoder(
-            index.root.parent / "models" / role / meta[role]["revision"], device
+            index.root.parent / "models" / role / meta[role]["revision"],
+            device,
+            meta[role],
+            expected_digest=meta.get("encoder_digests", {}).get(role),
         )
         self.adapter = TemporalAdapter(
             self.encoder.model.config.projection_dim, meta["adapter_rank"]

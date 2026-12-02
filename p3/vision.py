@@ -140,7 +140,12 @@ class SearchIndex:
             if self._encoder is None:
                 spec = self.meta["teacher"]
                 model_dir = self.root.parent / "models" / "teacher" / spec["revision"]
-                self._encoder = Encoder(model_dir, self.device)
+                self._encoder = Encoder(
+                    model_dir,
+                    self.device,
+                    spec,
+                    expected_digest=self.meta.get("encoder_digests", {}).get("teacher"),
+                )
             vector = self._encoder.text([query])[0].cpu().numpy()
         return rank(
             self.rows,

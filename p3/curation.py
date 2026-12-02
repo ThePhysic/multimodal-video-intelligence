@@ -19,17 +19,18 @@ def check_splits(rows):
         split = row["split"]
         if split not in {"train", "dev", "test"}:
             raise ValueError(f"unknown split {split}")
-        for key in ("recording_id", "subject", "source_sha256"):
+        for key in ("recording_id", "subject", "source_sha256", "frames_sha256"):
             if key not in row:
                 continue
             identity = (key, row[key])
             if groups.setdefault(identity, split) != split:
-                raise ValueError(f"cross-split leakage: {identity}")
+                raise ValueError(
+                    f"cross-split leakage: {key} crosses splits ({row[key]})"
+                )
 
 
 def export_dataset(root: Path, rows, selection, *, parent=None) -> Path:
     rows = sorted(rows, key=lambda row: row["clip_id"])
-    check_splits(rows)
     clips = []
     for row in rows:
         pixels = scoped(root, row["frames_path"])
@@ -37,6 +38,7 @@ def export_dataset(root: Path, rows, selection, *, parent=None) -> Path:
         if row.get("frames_sha256", actual) != actual:
             raise ValueError(f"source clip changed after processing: {row['clip_id']}")
         clips.append({**row, "frames_sha256": actual})
+    check_splits(clips)
     payload = {
         "schema": "p3.clip-dataset/v1",
         "license": "KTH Action Database, non-commercial use",
@@ -56,7 +58,8 @@ def export_dataset(root: Path, rows, selection, *, parent=None) -> Path:
     return path
 
 
-def open_dataset(root: Path, manifest: Path):
+def open_manifest(root: Path, manifest: Path):
+    """Read the identity, metadata and clips from one verified snapshot."""
     data = json.loads(manifest.read_text(encoding="utf-8"))
     claimed = data.pop("sha256")
     if digest(data) != claimed or data.get("schema") != "p3.clip-dataset/v1":
@@ -65,7 +68,11 @@ def open_dataset(root: Path, manifest: Path):
     for row in data["clips"]:
         if file_digest(scoped(root, row["frames_path"])) != row["frames_sha256"]:
             raise ValueError(f"clip content changed: {row['clip_id']}")
-    return data["clips"]
+    return {**data, "sha256": claimed}
+
+
+def open_dataset(root: Path, manifest: Path):
+    return open_manifest(root, manifest)["clips"]
 
 
 def export_parquet(root: Path, manifest: Path):
@@ -73,10 +80,9 @@ def export_parquet(root: Path, manifest: Path):
     import pyarrow as pa
     import pyarrow.parquet as pq
 
-    rows = open_dataset(root, manifest)
-    metadata = json.loads(manifest.read_text())
+    metadata = open_manifest(root, manifest)
     dataset_id = metadata["sha256"]
-    table = pa.Table.from_pylist(rows).replace_schema_metadata(
+    table = pa.Table.from_pylist(metadata["clips"]).replace_schema_metadata(
         {
             b"p3.dataset_sha256": dataset_id.encode(),
             b"p3.license": metadata["license"].encode(),

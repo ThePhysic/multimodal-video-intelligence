@@ -5,12 +5,13 @@ from __future__ import annotations
 import argparse
 from datetime import datetime, timezone
 import hashlib
+import io
 import json
-import os
 from pathlib import Path
 import platform
 import tempfile
 import time
+import zipfile
 
 import numpy as np
 import torch
@@ -18,6 +19,7 @@ from torch.nn import functional as F
 import transformers
 
 from .vision import rank
+from .curation import check_splits
 from .vision_release import publish_generation
 from .vision_models import Encoder, checked_clips, train_adapter
 from .artifacts import (
@@ -30,26 +32,20 @@ from .artifacts import (
 )
 
 
-def atomic_array(path, array):
-    with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as handle:
-        staged = Path(handle.name)
-        np.save(handle, array)
-    os.replace(staged, path)
-
-
-def load_rows(manifest):
-    rows = [json.loads(x) for x in manifest.read_text().splitlines()]
-    if not rows or len({r["clip_id"] for r in rows}) != len(rows):
-        raise ValueError("expected a nonempty manifest with unique clip IDs")
-    for key in ("recording_id", "subject"):
-        memberships = {}
-        for row in rows:
-            memberships.setdefault(row[key], set()).add(row["split"])
-        if any(len(splits) != 1 for splits in memberships.values()):
-            raise ValueError(f"{key} crosses splits")
+def load_rows(manifest, data_root):
+    content = manifest.read_bytes()
+    rows = [json.loads(x) for x in content.splitlines() if x.strip()]
+    check_splits(rows)
     if {r["split"] for r in rows} != {"train", "dev", "test"}:
         raise ValueError("expected train, dev, and test")
-    return rows
+    for row in rows:
+        path = scoped(data_root, row["frames_path"])
+        actual = sha(path)
+        if row.get("frames_sha256", actual) != actual:
+            raise ValueError(f"input frame digest differs for {row['clip_id']}")
+        row.update(frames_path=path, frames_sha256=actual)
+    check_splits(rows)
+    return rows, hashlib.sha256(content).hexdigest()
 
 
 def features(encoder, cfg, role, root, rows, frame_hashes, batch):
@@ -63,35 +59,64 @@ def features(encoder, cfg, role, root, rows, frame_hashes, batch):
         "cuda": torch.version.cuda,
         "float32_matmul_precision": torch.get_float32_matmul_precision(),
     }
-    directory = (
-        root / "features" / cfg[role]["revision"] / "bicubic-v1" / digest(runtime)
+    config_key = digest(
+        {"encoder": cfg[role], "files": encoder.bundle_digest, "runtime": runtime}
     )
+    directory = root / "features" / cfg[role]["revision"] / "bicubic-v2" / config_key
     directory.mkdir(parents=True, exist_ok=True)
-    paths = [directory / f"{h}.npy" for h in frame_hashes]
+    paths = [directory / f"{h}.npz" for h in frame_hashes]
     stored = [None] * len(rows)
     missing = []
+
+    def valid(array):
+        return (
+            array.shape == (8, encoder.model.config.projection_dim)
+            and array.dtype == np.float32
+            and np.isfinite(array).all()
+            and np.allclose(np.linalg.norm(array, axis=1), 1, atol=0.001)
+        )
+
     for i, path in enumerate(paths):
         try:
-            candidate = np.load(path, allow_pickle=False)
-            if (
-                candidate.shape == (8, encoder.model.config.projection_dim)
-                and candidate.dtype == np.float32
-                and np.isfinite(candidate).all()
-                and np.allclose(np.linalg.norm(candidate, axis=1), 1, atol=0.001)
-            ):
-                stored[i] = candidate
-                continue
-        except (OSError, ValueError, EOFError):
+            with np.load(path, allow_pickle=False) as archive:
+                candidate = archive["features"]
+                if (
+                    archive["input"].item() == frame_hashes[i]
+                    and archive["config"].item() == config_key
+                    and archive["sha256"].item()
+                    == hashlib.sha256(candidate.tobytes()).hexdigest()
+                    and valid(candidate)
+                ):
+                    stored[i] = candidate
+                    continue
+        except (OSError, ValueError, EOFError, KeyError, TypeError, zipfile.BadZipFile):
             pass
         missing.append(i)
     for start in range(0, len(missing), batch):
         selected = missing[start : start + batch]
         x = torch.from_numpy(
-            np.stack([checked_clips(rows[i]["frames_path"]) for i in selected])
+            np.stack(
+                [
+                    checked_clips(rows[i]["frames_path"], frame_hashes[i])
+                    for i in selected
+                ]
+            )
         )
         value = encoder.frames(x).cpu().numpy()
         for i, v in zip(selected, value, strict=True):
-            atomic_array(paths[i], v)
+            if not valid(v):
+                raise ValueError(
+                    f"invalid frame embeddings for {rows[i]['frames_path']}"
+                )
+            stream = io.BytesIO()
+            np.savez(
+                stream,
+                features=v,
+                input=frame_hashes[i],
+                config=config_key,
+                sha256=hashlib.sha256(v.tobytes()).hexdigest(),
+            )
+            atomic_bytes(paths[i], stream.getvalue())
             stored[i] = v
         if (start // batch) % 12 == 0:
             print(
@@ -243,9 +268,9 @@ def profile_saved(args):
     from .vision_models import Annotator
 
     report = json.loads(args.report.read_text())
-    rows = load_rows(args.manifest)
+    rows, manifest_hash = load_rows(args.manifest, args.data_root)
     if (
-        sha(args.manifest) != report["manifest_sha256"]
+        manifest_hash != report["manifest_sha256"]
         or (args.root / "index/CURRENT").read_text().strip() != report["generation"]
     ):
         raise ValueError(
@@ -256,6 +281,12 @@ def profile_saved(args):
     torch.set_num_threads(2)
     for role in ("teacher", "student"):
         annotation = Annotator(args.root / "index", role=role, device=args.device)
+        if annotation.version != report[
+            "generation"
+        ] or annotation.frames_digest != digest([r["frames_sha256"] for r in rows]):
+            raise ValueError(
+                "profile inputs or adapter differ from recorded generation"
+            )
         report[f"{role}_annotation_cost"] = profile_annotation(
             annotation.encoder,
             annotation.adapter,
@@ -273,17 +304,12 @@ def profile_saved(args):
 
 
 def run(args):
-    cfg = json.loads(args.config.read_text())
-    rows = load_rows(args.manifest)
+    config_bytes = args.config.read_bytes()
+    cfg = json.loads(config_bytes)
+    rows, manifest_hash = load_rows(args.manifest, args.data_root)
     args.root.mkdir(parents=True, exist_ok=True)
-    frame_hashes = [sha(scoped(Path.cwd(), r["frames_path"])) for r in rows]
-    if any(
-        r.get("frames_sha256", actual) != actual
-        for r, actual in zip(rows, frame_hashes, strict=True)
-    ):
-        raise ValueError("input frame digest differs from corpus manifest")
-    cfg_digest = sha(args.config)
-    manifest_hash = sha(args.manifest)
+    frame_hashes = [row["frames_sha256"] for row in rows]
+    cfg_digest = hashlib.sha256(config_bytes).hexdigest()
     domains = ["action", "scene"]
     labels = [list(cfg[k]) for k in domains]
     gold = [
@@ -312,11 +338,15 @@ def run(args):
         staging = Path(tmp)
         keep = None
         soft = None
+        encoder_digests = {}
         for role in ("teacher", "student"):
             print("loading", role, flush=True)
             encoder = Encoder(
-                args.root / "models" / role / cfg[role]["revision"], args.device
+                args.root / "models" / role / cfg[role]["revision"],
+                args.device,
+                cfg[role],
             )
+            encoder_digests[role] = encoder.bundle_digest
             metrics[f"{role}_parameter_count"] = sum(
                 p.numel() for p in encoder.model.parameters()
             )
@@ -419,6 +449,7 @@ def run(args):
             "taxonomy": {k: cfg[k] for k in domains},
             "teacher": cfg["teacher"],
             "student": cfg["student"],
+            "encoder_digests": encoder_digests,
             "adapter_rank": cfg["adapter_rank"],
             "label_order": {
                 domain: keys for domain, keys in zip(domains, labels, strict=True)
@@ -499,6 +530,12 @@ def run(args):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--manifest", type=Path, default=Path("work/clips.jsonl"))
+    parser.add_argument(
+        "--data-root",
+        type=Path,
+        default=Path.cwd(),
+        help="root for relative clip paths in the manifest",
+    )
     parser.add_argument("--config", type=Path, default=Path("configs/vision.json"))
     parser.add_argument("--root", type=Path, default=Path("work/vision"))
     parser.add_argument(

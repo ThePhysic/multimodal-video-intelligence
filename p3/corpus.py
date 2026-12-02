@@ -19,7 +19,7 @@ import av
 import numpy as np
 
 from .data_sources import CONFIG, acquire, atomic_bytes, config_at, digest, recordings
-from .artifacts import canonical
+from .artifacts import canonical, scoped
 
 
 VERSION = "kth-uniform-8-64-rgb-bilinear-v1"
@@ -35,10 +35,19 @@ def sample_indices(first: int, last: int) -> list[int]:
 def decode(
     root: Path, recording: dict, reuse: bool, *, artifact_root: Path | None = None
 ) -> dict:
-    source = root / recording["source_path"]
+    source = scoped(root, recording["source_path"])
+    recording_id = recording["recording_id"]
+    if not recording_id or any(ch in recording_id for ch in "/\\:"):
+        raise ValueError("recording_id must be a filename component")
     output = artifact_root or root
     begin = time.perf_counter()
-    sha = digest(source)
+    with source.open("rb") as stream:
+        return _decode_recording(source, stream, recording, reuse, output, begin)
+
+
+def _decode_recording(source, stream_bytes, recording, reuse, output, begin):
+    # Keep the descriptor across hashing and decoding when acquisition replaces a source.
+    sha = hashlib.file_digest(stream_bytes, "sha256").hexdigest()
     hashed = time.perf_counter()
     key = hashlib.sha256(
         canonical([recording, sha, VERSION, av.__version__, np.__version__])
@@ -74,7 +83,8 @@ def decode(
     needed = {i for _, indices in intervals for i in indices}
     samples, times = {}, []
     decode_started = time.perf_counter()
-    with av.open(str(source)) as container:
+    stream_bytes.seek(0)
+    with av.open(stream_bytes) as container:
         stream = container.streams.video[0]
         stream.codec_context.thread_count = 1
         codec = stream.codec_context.name

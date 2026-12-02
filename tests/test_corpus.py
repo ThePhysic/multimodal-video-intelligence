@@ -10,7 +10,7 @@ import pytest
 
 from p3.corpus import build, decode, publish, sample_indices
 from p3.data_sources import CONFIG, atomic_bytes, digest, extract_videos, fetch
-from p3.data_tum import nearest, timed_entries
+from p3.data_tum import nearest, register, timed_entries
 
 
 def recording(root: Path, name: str):
@@ -80,6 +80,27 @@ def test_daft_matches_serial_and_failure_preserves_publication(tmp_path):
     assert manifest.read_bytes() == previous
 
 
+def test_decoder_reads_same_source_snapshot_it_hashed(tmp_path, monkeypatch):
+    item = recording(tmp_path, "source")
+    source = tmp_path / item["source_path"]
+    source_hash = digest(source)
+    replacement = tmp_path / "new-source"
+    replacement.write_bytes(b"new source published during decoding")
+    av_open = av.open
+
+    def swap_then_open(*args, **kwargs):
+        try:
+            replacement.replace(source)
+        except PermissionError:
+            pytest.skip("filesystem prevents replacing an open recording")
+        return av_open(*args, **kwargs)
+
+    monkeypatch.setattr(av, "open", swap_then_open)
+    result = decode(tmp_path, item, False)
+    assert result["source_sha256"] == source_hash and result["rows"]
+    assert source.read_bytes() == b"new source published during decoding"
+
+
 def test_split_and_sampling_contract():
     split = json.loads(CONFIG.read_text())["split_subjects"]
     subjects = sum(split.values(), [])
@@ -116,6 +137,22 @@ def test_acquisition_verifies_before_publication(tmp_path):
     with pytest.raises(ValueError, match="checksum mismatch"):
         fetch(cache, upstream.as_uri(), "0" * 64)
     assert cache.read_bytes() == b"verified bytes"
+
+
+def test_sensor_registration_preserves_rgb_without_optional_streams(tmp_path):
+    from PIL import Image
+
+    base = tmp_path / "source"
+    (base / "rgb").mkdir(parents=True)
+    Image.new("RGB", (3, 2)).save(base / "rgb/one.png")
+    (base / "rgb.txt").write_text("1.0 rgb/one.png\n")
+    (base / "groundtruth.txt").write_text("1.0 0 0 0 0 0 0 1\n" * 2)
+    report = register(tmp_path, base, "source-hash", tolerance_ms=20)
+    assert report["sensor_rows"] == 1 and report["source_mocap"] == 2
+    assert report["matched_depth"] == report["matched_mocap"] == 0
+    row = json.loads((tmp_path / "work/tum-sensors.jsonl").read_text())
+    assert (tmp_path / row["rgb_path"]).is_file()
+    assert row["depth_path"] is None and row["pose_xyz_qxyzw"] is None
 
 
 def test_archive_member_cannot_choose_extraction_path(tmp_path):
