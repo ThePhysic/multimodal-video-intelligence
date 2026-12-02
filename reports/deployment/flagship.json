@@ -1,7 +1,7 @@
 {
   "baseline_prediction": {
     "backend": "torch",
-    "batch_latency_ms": 12.334087999988697,
+    "batch_latency_ms": 54.7683099994174,
     "confidence": 0.7396156191825867,
     "label": "handclapping",
     "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d",
@@ -10,7 +10,8 @@
       0.7396156191825867,
       0.2569718360900879,
       0.0034125212114304304
-    ]
+    ],
+    "runtime_id": "4cc09817ad4ea68cc2258da1dfbe8f6bbb5513f1e35fb3940d95e66de4ac1d43"
   },
   "dataset_sha256_reproduced": "9ccd74ef471b8cb2db5ddaa333d3f63acd280d9e2a48ea84fff417c1a6800ff8",
   "frozen_test": {
@@ -183,7 +184,7 @@
   },
   "updated_prediction": {
     "backend": "onnx",
-    "batch_latency_ms": 42.469808000532794,
+    "batch_latency_ms": 3.9705809995211894,
     "confidence": 0.6908857822418213,
     "label": "handwaving",
     "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0",
@@ -192,6 +193,7 @@
       0.30543962121009827,
       0.6908857822418213,
       0.0036745909601449966
-    ]
+    ],
+    "runtime_id": "9e6e98476725e17bf73806453c5927c32ac9df982a59818b94e8ba3bf09a0156"
   }
 }

@@ -51,7 +51,7 @@ def main():
         image_source = command("exec", container, "python", "-c", digest_script)
         if image_source != hashlib.sha256((root / "p3/sdk.py").read_bytes()).hexdigest():
             raise ValueError("running container SDK differs from the checkout")
-        report = {"image_id": command("image","inspect",image,"--format","{{.Id}}"),
+        report = {"image_id": command("container","inspect",container,"--format","{{.Image}}"), "image_tag":image,
                   "sdk_sha256": image_source, "clip_id":expected["source"]["clip_id"], "ready":ready, "prediction":prediction}
         report["checkout_source_mounted"] = args.mount_source
         output = root / ("work/container-dev.json" if args.mount_source else "reports/deployment/container.json")

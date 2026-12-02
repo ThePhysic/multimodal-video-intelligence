@@ -1,0 +1,38 @@
+{
+  "image_id": "sha256:3c4249468ac25755401e4111856838ea1a70f58adeb13e192950e4ad7f0e7a37",
+  "image_tag": "p3-perception:kth-v1",
+  "sdk_sha256": "0e32dbabd4bf0ba2ccb3bdc32d8b3acab42f0dc6e335639d71d0d0615607d6d0",
+  "clip_id": "person01_handwaving_d4_0356_0490",
+  "ready": {
+    "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0",
+    "runtime": {
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0",
+      "backend": "torch",
+      "precision": "fp32",
+      "device": "cuda",
+      "torch": "2.9.1+cu126",
+      "preprocessing": "RGB sum / 765"
+    },
+    "runtime_id": "242ac1ec089e9363fe4d1e57985794f8d61a4959f9d59d8d76118657ba05f1af",
+    "processed": 0,
+    "predictions": {},
+    "ready": true,
+    "backend": "torch",
+    "errors": 0
+  },
+  "prediction": {
+    "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0",
+    "runtime_id": "242ac1ec089e9363fe4d1e57985794f8d61a4959f9d59d8d76118657ba05f1af",
+    "backend": "torch",
+    "precision": "fp32",
+    "label": "handwaving",
+    "confidence": 0.6908859610557556,
+    "probabilities": [
+      0.30543947219848633,
+      0.6908859610557556,
+      0.0036745883990079165
+    ],
+    "batch_latency_ms": 981.8951839988586
+  },
+  "checkout_source_mounted": false
+}

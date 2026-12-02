@@ -1,0 +1,25 @@
+# Validation
+
+| Check | Evidence |
+|---|---|
+| Fresh local Git clone, Python 3.12 | 28 CPU tests passed. Six optional native/GPU cases or modules were skipped in the CPU environment. Both shipped releases installed and passed their digest checks. |
+| Native/GPU environment | 25 backend tests passed across ONNX Runtime, TensorRT, custom CUDA, buffer guards, concurrent submissions and device selection. CTest exercised the native indexing logic under host address and undefined-behavior sanitizers. [Coverage and limits](../reports/acceleration/README.md) |
+| Full corpus recovery | All six serial/parallel rebuilds and a validating cache replay produced the same manifest. Abrupt worker termination, damaged cached tensors and conflicting sensor timestamps have separate regression tests. [Corpus measurements](../reports/corpus.md) |
+| Chromium workflow | The live UI returned 17 confirmed development failures, played the 5.4-second source interval, and exported a selected clip to an immutable manifest. The browser reported zero JavaScript errors. |
+| Controlled deployment | The registry reproduced the baseline failures on the development split, changed the active model, rolled back, restored the target and traced a prediction to its dataset. [Lifecycle record](../reports/deployment/lifecycle.json) |
+| Packaged GPU service | Docker served the real flagship input over HTTP using the matching SDK source and registered checkpoint baked into the image. The largest probability difference from the ONNX reference was below 0.000001. [Image identity and response](../reports/deployment/container.json) |
+
+The GitHub workflow installs the CPU dependencies on a Linux runner, executes the test suite, builds the C++ SDK, runs its CPU integration case and verifies the targeted model release. Use the separate GPU environment to reproduce TensorRT, GPU telemetry and hardware profiling.
+
+```bash
+python -m pytest -q
+bash scripts/acceleration_build.sh
+P3_NATIVE_TESTS=1 python -m pytest -q tests/test_backend_native.py
+python -m pytest -q tests/test_backend_cuda.py
+```
+
+The build script requires the ONNX Runtime version pinned in the native guide. The real-media experiments require the acquired data. Core regression tests generate small explicitly synthetic fixtures. [Native environment](native-runtime.md) · [CI definition](../.github/workflows/test.yml)
+
+To exercise Chromium, run `python -m p3 view`, install Playwright with Chromium, then run `node scripts/viewer_check.cjs`. The checker opens the local site, selects a real failure, advances the video, exports the clip and saves a local screenshot under `work/browser/`.
+
+To test the built Docker image against the recorded flagship prediction, use a host environment with NumPy and Docker GPU support. Run `python scripts/check_image.py` after the corpus and flagship replay are available. It starts a temporary container on a loopback port, checks readiness, submits the original RGB tensor over HTTP, verifies its probabilities and SDK source identity, and stops the container.
