@@ -26,6 +26,11 @@ class Perception:
         if backend == "torch":
             if precision != "fp32":
                 raise ValueError("torch SDK path uses fp32")
+            if self.device.type == "cuda":
+                # Match the strict FP32 reference used in the backend study. PyTorch
+                # exposes these precision policies at process scope.
+                torch.backends.cuda.matmul.allow_tf32 = False
+                torch.backends.cudnn.allow_tf32 = False
             self.model = load_model(
                 registry.verified(self.record["checkpoint"]), self.device
             )
