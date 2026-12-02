@@ -1,7 +1,41 @@
 {
-  "image_id": "sha256:3c4249468ac25755401e4111856838ea1a70f58adeb13e192950e4ad7f0e7a37",
+  "image_id": "sha256:b69cfc8a41312b2f6d46d53a5d685655bac6263ad8d1ce268165cef87e443050",
   "image_tag": "p3-perception:kth-v1",
-  "sdk_sha256": "0e32dbabd4bf0ba2ccb3bdc32d8b3acab42f0dc6e335639d71d0d0615607d6d0",
+  "sdk_sha256": "76f14e6026d9be7601a343af46c6ab3389994365191b71955b056b6ddd4a87cb",
+  "package_files_sha256": {
+    "lifecycle_study.py": "b1ad644310732c7c5f923d34455a74641262ecdbe26f65712a1bcb3e7d74f8e9",
+    "vision_release.py": "43493d4a2086fdd940931685a3db0073c0a25d9f59c57d343c7b93d99e937183",
+    "vision_study.py": "d32c2c3c43f999b4b8d080a87061a1ef8ad84872ad68f9681d65b15a99494fc7",
+    "__main__.py": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+    "backends_preprocess.cu": "2642c412b89150f990f5a0f03ab5fba2ba766f151974bbb79b6317f62118b84c",
+    "flagship.py": "ae1ddbae2fb8073f1fb10b0a91f928a10c055d5b648a07ea8082b4a4e7ab5fae",
+    "curation.py": "c3b67722c066c26887ded93061dd658e32ee94c273bebdc2a6f24923be25685d",
+    "registry.py": "2e71ff97563ed5a95b1f348158b1dcbc7958b814f0777385589174184467deb1",
+    "sdk.py": "76f14e6026d9be7601a343af46c6ab3389994365191b71955b056b6ddd4a87cb",
+    "corpus.py": "a338afed9108a8807b56378d42278487722cd38bdad4b3674e644821440f405f",
+    "release.py": "c7ef5482bd4890d155624772c1738d5d85229180714d8f7612324cb1bf9ad393",
+    "vision_models.py": "9a31684074e0326331c6b41e074b787b606407b3f194eaf6cb7c65f1a628e9df",
+    "search_training_demo.py": "40babd9f8a9447c60d4681a419c3e0eed559777a751bf6f8595dd559522afefd",
+    "study.py": "9d1cd6097d628d255dfd0d09b01c9251b410e5778e0cf28baeed6b1d5730a9c8",
+    "viewer.py": "147d0a5e24fb88d201d54397404bd7ab6993cfe0f4a899cc8fd583873ea1167a",
+    "vision.py": "165079e9279feb8d3577f7614af73d548fa03ebf835e0f83de194938ee761aa4",
+    "deploy_study.py": "6fdf6b7026a81ec1cb175bcfcebb5780b4ec30fc55c4d33042cb39c16baedc6f",
+    "robot_replay.py": "6703553e4982960c597115ffc6354388506b0aa86d434d11090d13643e23f80b",
+    "adapt.py": "ab9bf69a71d0449174bf717f7e3338e0cdd1e12d2c3687d8bc4a364fb0dc4c4d",
+    "artifacts.py": "240ac9ab9da7508dc40338b39d1bc52014537a1fa26503389bbd538b698a7bbd",
+    "monitor.py": "cbe19ac672ba8759455b3ac84297c41e2ffae151a0577e38716cf7011fb54f87",
+    "backends.py": "4cbb5fc00c93fc0dab3221f31323d684f3a96671abf9864a7bd208e6a0032b07",
+    "cli.py": "00ccfdcc5f2666038e94c6bc5d3416e1a4cf30ebab482bb17ae1affcb4578109",
+    "efficiency.py": "852f1eb1fc50f2b446454d48b7a6e12f0db14488a1cceb1dd2ee3c7d060965be",
+    "backends_cuda.py": "d8032cd4fdd1cae428cf0adec4cc9f8af034817f10d30785a30fdc9a979cfc28",
+    "viewer.html": "e080c5f9181a9d2b4c15a63438b9748e68e58cc41a35191727131ace0cd1efb6",
+    "stream.py": "8696b14586d154697bd06d9243d05f75ce5cae7329f86cc9e511805da26c07d7",
+    "data_tum.py": "577a4842625da76ec322395d1cb73a637f579caf55ab1d571d23061a64656081",
+    "__init__.py": "32ef7cd288a5066454a3b7090113d0ba008c0629eecac3f87d16b83948782165",
+    "service.py": "b79dda357fbb0a50c0fb9dec085abd7bc28bd9a8247ad8bc42d527ed3381e0f8",
+    "data_sources.py": "513a405e2c12623b364c7a9010c75b61b0fa90c4e600d33810bd34fefd4faed8",
+    "perception.py": "51b18a41efe82880c2615e991e133abda164aa75b153919c97434b51a02c715d"
+  },
   "clip_id": "person01_handwaving_d4_0356_0490",
   "ready": {
     "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0",
@@ -9,11 +43,11 @@
       "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0",
       "backend": "torch",
       "precision": "fp32",
-      "device": "cuda",
+      "device": "cuda:0",
       "torch": "2.9.1+cu126",
       "preprocessing": "RGB sum / 765"
     },
-    "runtime_id": "242ac1ec089e9363fe4d1e57985794f8d61a4959f9d59d8d76118657ba05f1af",
+    "runtime_id": "bc60989a88999185872e381bf2a8c843a22f55a0682f149689477482499eaf3d",
     "processed": 0,
     "predictions": {},
     "ready": true,
@@ -22,7 +56,7 @@
   },
   "prediction": {
     "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0",
-    "runtime_id": "242ac1ec089e9363fe4d1e57985794f8d61a4959f9d59d8d76118657ba05f1af",
+    "runtime_id": "bc60989a88999185872e381bf2a8c843a22f55a0682f149689477482499eaf3d",
     "backend": "torch",
     "precision": "fp32",
     "label": "handwaving",
@@ -32,7 +66,7 @@
       0.6908859610557556,
       0.0036745883990079165
     ],
-    "batch_latency_ms": 981.8951839988586
+    "batch_latency_ms": 9.437116999833961
   },
   "checkout_source_mounted": false
 }

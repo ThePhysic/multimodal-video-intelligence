@@ -184,3 +184,14 @@ def test_http_readiness_prediction_and_version_refresh(tmp_path):
         finally:
             server.shutdown()
             thread.join()
+
+
+def test_client_disconnect_while_sending_readiness_response():
+    from unittest.mock import Mock
+    from p3.service import Handler
+
+    handler = Mock()
+    handler.end_headers.side_effect = BrokenPipeError()
+    Handler.reply(handler, 200, {"ready": True})
+    assert handler.close_connection is True
+    handler.wfile.write.assert_not_called()
