@@ -5,6 +5,7 @@ from __future__ import annotations
 import time
 from collections import Counter
 from importlib.metadata import version as package_version
+from threading import Lock
 
 import numpy as np
 import torch
@@ -23,6 +24,8 @@ class Perception:
             torch.device(device),
             precision,
         )
+        if self.device.type == "cuda" and self.device.index is None:
+            self.device = torch.device("cuda", torch.cuda.current_device())
         if backend == "torch":
             if precision != "fp32":
                 raise ValueError("torch SDK path uses fp32")
@@ -76,9 +79,10 @@ class Perception:
         self.runtime_id = digest(self.configuration)
         self.processed = 0
         self.labels = Counter()
+        self.stats_lock = Lock()
 
     @torch.inference_mode()
-    def predict_batch(self, rgb):
+    def _infer_batch(self, rgb):
         array = np.asarray(rgb)
         if (
             array.dtype != np.uint8
@@ -123,18 +127,28 @@ class Perception:
                     "batch_latency_ms": elapsed,
                 }
             )
-            self.labels[label] += 1
-        self.processed += len(array)
+        return results
+
+    def warmup(self):
+        """Exercise the deployed preprocessing, model and postprocessing paths once."""
+        self._infer_batch(np.zeros((1, *SAMPLE_SHAPE), dtype=np.uint8))
+
+    def predict_batch(self, rgb):
+        results = self._infer_batch(rgb)
+        with self.stats_lock:
+            self.labels.update(result["label"] for result in results)
+            self.processed += len(results)
         return results
 
     def predict(self, frames):
         return self.predict_batch(np.asarray(frames)[None])[0]
 
     def stats(self):
-        return {
-            "model_version": self.record["version"],
-            "runtime": self.configuration,
-            "runtime_id": self.runtime_id,
-            "processed": self.processed,
-            "predictions": dict(self.labels),
-        }
+        with self.stats_lock:
+            return {
+                "model_version": self.record["version"],
+                "runtime": dict(self.configuration),
+                "runtime_id": self.runtime_id,
+                "processed": self.processed,
+                "predictions": dict(self.labels),
+            }

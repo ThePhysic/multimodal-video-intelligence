@@ -3,7 +3,7 @@
 from pathlib import Path
 
 from .adapt import adapt
-from .artifacts import read_rows, write_json
+from .artifacts import read_rows, scoped, write_json
 from .curation import export_dataset
 from .perception import read_clip
 from .registry import Registry
@@ -13,7 +13,12 @@ from .vision import SearchIndex
 
 def run(root):
     index = SearchIndex(root / "work/vision/index")
-    catalog = {r["clip_id"]: r for r in read_rows(root / "work/clips.jsonl")}
+    catalog = {
+        r["clip_id"]: r
+        for r in read_rows(
+            root / "work/clips.jsonl", expected_sha256=index.meta["manifest_sha256"]
+        )
+    }
     # Balance predicted action tags; final training labels still come from the publisher.
     queries = [
         "a person putting their hands together repeatedly",
@@ -51,7 +56,11 @@ def run(root):
     )
     sdk = Perception(registry, version=version, backend="onnx")
     sample = next(r for r in catalog.values() if r["split"] == "dev")
-    event = sdk.predict(read_clip(root / sample["frames_path"]).numpy())
+    event = sdk.predict(
+        read_clip(
+            scoped(root, sample["frames_path"]), expected_sha256=sample["frames_sha256"]
+        ).numpy()
+    )
     evidence = {
         "searches": requests,
         "selection_manifest": path.stem,

@@ -31,13 +31,15 @@ class InferenceServer(ThreadingHTTPServer):
     def client(self):
         version = self.registry.get()["version"]
         if self.sdk is None or version != self.sdk.record["version"]:
-            self.sdk = Perception(
+            candidate = Perception(
                 self.registry,
                 version=version,
                 backend=self.backend,
                 device=self.device,
                 precision=self.precision,
             )
+            candidate.warmup()
+            self.sdk = candidate
         return self.sdk
 
     def process_request(self, request, client_address):
@@ -89,7 +91,7 @@ class Handler(BaseHTTPRequestHandler):
                     "errors": self.server.failures,
                 }
             return self.reply(200, data)
-        except (LookupError, OSError, RuntimeError, ValueError) as exc:
+        except (ImportError, LookupError, OSError, RuntimeError, ValueError) as exc:
             return self.reply(503, {"ready": False, "error": str(exc)})
 
     def do_POST(self):
@@ -111,7 +113,7 @@ class Handler(BaseHTTPRequestHandler):
             with self.server.lock:
                 result = self.server.client().predict(pixels)
             return self.reply(200, result)
-        except (LookupError, OSError, RuntimeError, ValueError) as exc:
+        except (ImportError, LookupError, OSError, RuntimeError, ValueError) as exc:
             with self.server.lock:
                 self.server.failures += 1
             return self.reply(503, {"error": str(exc)})

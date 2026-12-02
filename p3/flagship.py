@@ -36,11 +36,13 @@ def run(root):
     rank, hit = next(
         (i, r) for i, r in enumerate(hits, start=1) if r["clip_id"] in failures
     )
-    corpus = {r["clip_id"]: r for r in read_rows(root / "work/clips.jsonl")}
+    if index.meta["manifest_sha256"] != study["source_manifest_sha256"]:
+        raise ValueError("search index and perception study used different corpora")
+    corpus = {r["clip_id"]: r for r in read_rows(root / "work/clips.jsonl", expected_sha256=index.meta["manifest_sha256"])}
     row = corpus[hit["clip_id"]]
     if file_digest(scoped(root, row["source_path"])) != row["source_sha256"]:
         raise ValueError("query source changed")
-    rgb = read_clip(scoped(root, row["frames_path"])).numpy()
+    rgb = read_clip(scoped(root, row["frames_path"]), expected_sha256=row["frames_sha256"]).numpy()
     base_result, new_result = baseline.predict(rgb), deployed.predict(rgb)
     if (
         row["label"] != failure["true_class"]

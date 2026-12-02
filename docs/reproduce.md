@@ -60,6 +60,10 @@ python -m p3 register-run <run-id>
 
 Replace the angle-bracket placeholders with the printed identifiers. A single-action export can exercise the interfaces. Use a training set with class coverage when comparing model quality.
 
+The viewer checks that the index and perception study reference the loaded catalog. Each reviewed export records the search that returned its selected clips. Playback verifies the recording checksum and preserves the presentation time between source frames, including variable-rate video.
+
+Curated training run IDs include the training manifest, development rows, model implementation, device and training settings. Repeating an intact run reuses the recorded result. Repeating a run with a damaged checkpoint or export rebuilds it from verified tensors.
+
 ## Repeat the research
 
 | Experiment | Run from checkout |
@@ -74,6 +78,8 @@ Replace the angle-bracket placeholders with the printed identifiers. A single-ac
 Record the workstation and device state when repeating timings. Compare at the reported batch sizes, precision, window construction and measurement boundaries. Numeric equivalence, accuracy and saved input identities are appropriate reproduction checks. Elapsed times and floating-point ordering can vary across devices.
 
 ## Serve and monitor
+
+On a deployment change, the HTTP service exercises preprocessing, inference and postprocessing before reporting readiness. Warm-up is excluded from the request counters.
 
 ```bash
 python -m p3.service --backend onnx --device cpu

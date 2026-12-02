@@ -23,21 +23,21 @@
   },
   "inference": {
     "backend": "onnx",
-    "batch_latency_ms": 1.7187659996125149,
+    "batch_latency_ms": 1.8893150008807424,
     "clip_id": "person01_handclapping_d1_0001_0102",
     "confidence": 0.3524404764175415,
     "label": "handwaving",
-    "model_version": "014021c1a97eb17f9611b8408da518acf949c3d4af9439fa138ae284b8e42461",
+    "model_version": "0277dcd3f75cadffca56177d178742502024bccce2419c3942a0aa17d2584751",
     "precision": "fp32",
     "probabilities": [
       0.3181573152542114,
       0.3524404764175415,
       0.3294021785259247
     ],
-    "runtime_id": "4816c43f9de518fe438bae33120af8c8a0b650b7c895a051757113afae187489",
+    "runtime_id": "87aa38d70e4b61a96b9a8cbbcf732d2183e038939192b66a099ae47d018fab8a",
     "source_sha256": "16fdebdce7888030dbbd04b0500b5b5e127b7787c6020ad006bea7cbb63a4eb3"
   },
-  "registered_version": "014021c1a97eb17f9611b8408da518acf949c3d4af9439fa138ae284b8e42461",
+  "registered_version": "0277dcd3f75cadffca56177d178742502024bccce2419c3942a0aa17d2584751",
   "searches": [
     {
       "limit": 8,
@@ -60,5 +60,5 @@
   ],
   "selection_manifest": "49c47be5035f3afea1c283cd748822c64ddf405b5d1a0fe638adde6f6cf75222",
   "training_clips": 24,
-  "training_run": "a1b3a1358868368a05e29a449a6511f05bf32a810e5a75fdf9a3b2f90d56156d"
+  "training_run": "ece7b6040dd86d263353e5a1c7e6f989405ecd29a7dd3163ca3105171393094c"
 }

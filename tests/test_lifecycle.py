@@ -169,13 +169,15 @@ def test_http_readiness_prediction_and_version_refresh(tmp_path):
             for arm in ("baseline", "targeted"):
                 version = reg.register(*fixture_model(tmp_path, arm))
                 reg.promote(version)
-                assert json.load(urlopen(url + "/ready"))["model_version"] == version
+                ready = json.load(urlopen(url + "/ready"))
+                assert ready["model_version"] == version and ready["processed"] == 0
                 req = Request(
                     url + "/predict",
                     data=bytes(8 * 64 * 64 * 3),
                     headers={"Content-Type": "application/octet-stream"},
                 )
                 assert json.load(urlopen(req))["model_version"] == version
+                assert json.load(urlopen(url + "/ready"))["processed"] == 1
             with pytest.raises(HTTPError) as error:
                 urlopen(Request(url + "/predict", data=b"short"))
             assert error.value.code == 400

@@ -49,6 +49,8 @@ class Registry:
         study_path: Path,
         manifest_path: Path,
         onnx: Path | None = None,
+        *,
+        expected_arm: str | None = None,
     ):
         from .curation import check_splits
 
@@ -60,12 +62,26 @@ class Registry:
             self.store / checkpoint_hash, map_location="cpu", weights_only=True
         )
         reference = load_model(self.store / checkpoint_hash)
+        if any(
+            not torch.isfinite(t).all()
+            for t in reference.state_dict().values()
+            if t.is_floating_point()
+        ):
+            raise ValueError("checkpoint contains non-finite model parameters")
         arm = saved["training_arm"]
+        if expected_arm is not None and arm != expected_arm:
+            raise ValueError(f"checkpoint differs from the expected {expected_arm} arm")
         manifest = json.loads((self.store / manifest_hash).read_text())
         manifest_id = manifest.pop("sha256")
-        if manifest_id != digest(manifest) or manifest_id != saved["dataset_digest"]:
+        if (
+            manifest.get("schema") != "p3.clip-dataset/v1"
+            or manifest_id != digest(manifest)
+            or manifest_id != saved["dataset_digest"]
+        ):
             raise ValueError("checkpoint dataset does not match supplied manifest")
         check_splits(manifest["clips"])
+        if any(row["split"] != "train" for row in manifest["clips"]):
+            raise ValueError("model registration requires a training-only dataset")
         if (
             study["checkpoints"][arm] != checkpoint_hash
             or study["manifests"][arm] != manifest_id
@@ -87,21 +103,30 @@ class Registry:
         }
         if onnx:
             import numpy as np
-            import onnxruntime as ort
+            from .backends import OnnxBackend
 
             engine_id = self._store(onnx)
-            options = ort.SessionOptions()
-            options.intra_op_num_threads = 1
-            session = ort.InferenceSession(
-                str(self.store / engine_id), options, providers=["CPUExecutionProvider"]
-            )
-            pixels = torch.rand(
-                (2, 8, 64, 64), generator=torch.Generator().manual_seed(901)
-            )
-            with torch.inference_mode():
-                expected = reference(pixels).numpy()
-            actual = session.run(["logits"], {"clips": pixels.numpy()})[0]
-            np.testing.assert_allclose(actual, expected, rtol=1e-4, atol=1e-5)
+            if (
+                arm in ("targeted", "curated")
+                and study.get("onnx_sha256", engine_id) != engine_id
+            ):
+                raise ValueError("ONNX export does not match the training study")
+            backend = OnnxBackend(self.store / engine_id)
+            rng = torch.Generator().manual_seed(901)
+            for batch in (1, 2):
+                pixels = torch.rand((batch, 8, 64, 64), generator=rng)
+                with torch.inference_mode():
+                    expected = reference(pixels).numpy()
+                actual = backend.predict(pixels.numpy())
+                if (
+                    actual.shape != expected.shape
+                    or not np.isfinite(actual).all()
+                    or not np.isfinite(expected).all()
+                    or not np.allclose(actual, expected, rtol=1e-4, atol=1e-5)
+                ):
+                    raise ValueError(
+                        "ONNX export differs from the perception checkpoint"
+                    )
             record["onnx"] = engine_id
         version = digest(record)
         with closing(self.connect()) as db, db:

@@ -4,7 +4,7 @@ import argparse
 import json
 from pathlib import Path
 
-from .artifacts import read_rows
+from .artifacts import publication_lock, read_rows
 
 
 def parser():
@@ -97,7 +97,7 @@ def execute(args):
         hits = index.search(args.query, **filters)
         if name == "search":
             return hits
-        lookup = {r["clip_id"]: r for r in read_rows(root / "work/clips.jsonl")}
+        lookup = {r["clip_id"]: r for r in read_rows(root / "work/clips.jsonl", expected_sha256=index.meta["manifest_sha256"])}
         selection = {
             "method": "hybrid search",
             "query": args.query,
@@ -139,25 +139,30 @@ def execute(args):
 
     reg = Registry(root / "work/registry")
     if name == "register-run":
+        from .adapt import verify_run
         if len(args.run) != 64 or any(c not in "0123456789abcdef" for c in args.run):
             raise ValueError("invalid training run ID")
         path = root / "work/experiments" / args.run
-        return {
-            "version": reg.register(
+        with publication_lock(path.parent):
+            verify_run(path, args.run)
+            version = reg.register(
                 path / "model.pt",
                 path / "study.json",
                 path / "manifest.json",
                 path / "model.onnx",
+                expected_arm="curated",
             )
-        }
+        return {"version": version}
     if name == "register":
         study = root / "reports/perception/study.json"
         dataset = json.loads(study.read_text())["manifests"][args.arm]
+        if len(dataset) != 64 or any(c not in "0123456789abcdef" for c in dataset):
+            raise ValueError("invalid training dataset identifier")
         model = root / "work/models" / f"{args.arm}.pt"
         onnx = model.with_suffix(".onnx") if args.arm == "targeted" else None
         return {
             "version": reg.register(
-                model, study, root / "work/datasets" / f"{dataset}.json", onnx
+                model, study, root / "work/datasets" / f"{dataset}.json", onnx, expected_arm=args.arm
             )
         }
     if name in ("promote", "rollback"):
@@ -182,8 +187,9 @@ def execute(args):
             if len(matches) != 1:
                 raise ValueError("unknown observed clip")
             result["observation"] = matches[0]
+            identity = ("clip_id", "source_sha256", "frames_sha256")
             result["observation_in_training"] = any(
-                r["clip_id"] == args.clip_id for r in manifest["clips"]
+                all(r[key] == matches[0][key] for key in identity) for r in manifest["clips"]
             )
         return result
     from .sdk import Perception
@@ -196,9 +202,7 @@ def execute(args):
         precision=args.precision,
     )
     if name == "health":
-        import numpy as np
-
-        sdk.predict(np.zeros((8, 64, 64, 3), dtype=np.uint8))
+        sdk.warmup()
         return {
             "ready": True,
             "backend": sdk.backend,

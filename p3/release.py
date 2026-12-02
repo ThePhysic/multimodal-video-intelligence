@@ -2,59 +2,91 @@
 
 import argparse
 import gzip
+import hashlib
 import json
 import tempfile
 from pathlib import Path
 
-from .artifacts import atomic_bytes, file_digest, scoped, write_json
+from .artifacts import publication_lock, publish_files
 from .registry import Registry
+
+
+ARMS = ("baseline", "random", "targeted")
+MEMBERS = {"study.json.gz", "targeted.onnx"} | {
+    arm + suffix for arm in ARMS for suffix in (".pt", ".json.gz")
+}
+
+
+def _register_snapshot(registry, study, arm, payload):
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp = Path(tmp)
+        (tmp / "study.json").write_bytes(study)
+        (tmp / "manifest.json").write_bytes(gzip.decompress(payload[arm + ".json.gz"]))
+        (tmp / "model.pt").write_bytes(payload[arm + ".pt"])
+        onnx = None
+        if arm == "targeted":
+            onnx = tmp / "model.onnx"
+            onnx.write_bytes(payload["targeted.onnx"])
+        return registry.register(
+            tmp / "model.pt",
+            tmp / "study.json",
+            tmp / "manifest.json",
+            onnx,
+            expected_arm=arm,
+        )
 
 
 def pack(root):
     study = root / "reports/perception/study.json"
-    report = json.loads(study.read_text())
+    study_bytes = study.read_bytes()
+    report = json.loads(study_bytes)
     destination = root / "release/kth-v1"
-    entries = {}
-    for arm, key in report["manifests"].items():
+    payload = {
+        "study.json.gz": gzip.compress(study_bytes, mtime=0),
+        "targeted.onnx": (root / "work/models/targeted.onnx").read_bytes(),
+    }
+    for arm in ARMS:
+        key = report["manifests"][arm]
+        if len(key) != 64 or any(c not in "0123456789abcdef" for c in key):
+            raise ValueError("invalid training dataset identifier")
         checkpoint = root / "work/models" / f"{arm}.pt"
-        if file_digest(checkpoint) != report["checkpoints"][arm]:
-            raise ValueError(f"{arm} checkpoint does not match the study")
-        atomic_bytes(destination / checkpoint.name, checkpoint.read_bytes())
+        payload[checkpoint.name] = checkpoint.read_bytes()
         data = root / "work/datasets" / f"{key}.json"
-        atomic_bytes(
-            destination / f"{arm}.json.gz", gzip.compress(data.read_bytes(), mtime=0)
-        )
-    atomic_bytes(
-        destination / "study.json.gz", gzip.compress(study.read_bytes(), mtime=0)
-    )
-    atomic_bytes(
-        destination / "targeted.onnx", (root / "work/models/targeted.onnx").read_bytes()
-    )
-    for path in sorted(destination.iterdir()):
-        if path.name != "checksums.json":
-            entries[path.name] = file_digest(path)
-    write_json(destination / "checksums.json", entries)
+        payload[arm + ".json.gz"] = gzip.compress(data.read_bytes(), mtime=0)
+    # Validate all arms and the actual exported graph before replacing any release file.
+    with tempfile.TemporaryDirectory() as tmp:
+        registry = Registry(Path(tmp))
+        for arm in ARMS:
+            _register_snapshot(registry, study_bytes, arm, payload)
+    with publication_lock(root / "work"):
+        if study.read_bytes() != study_bytes:
+            raise ValueError("study changed during release packaging")
+        checks = {k: hashlib.sha256(v).hexdigest() for k, v in payload.items()}
+        payload["checksums.json"] = (
+            json.dumps(checks, indent=2, sort_keys=True) + "\n"
+        ).encode()
+        publish_files({destination / name: data for name, data in payload.items()})
 
 
 def register(root, arm):
+    if arm not in ARMS:
+        raise ValueError("unknown release arm")
     directory = root / "release/kth-v1"
     checksums = json.loads((directory / "checksums.json").read_text())
+    if set(checksums) != MEMBERS:
+        raise ValueError("incomplete or unexpected release checksum inventory")
+    payload = {}
     for name, value in checksums.items():
-        if file_digest(scoped(directory, name)) != value:
+        content = (directory / name).read_bytes()
+        if hashlib.sha256(content).hexdigest() != value:
             raise ValueError(f"reference artifact checksum mismatch: {name}")
-    reg = Registry(root / "work/registry")
-    with tempfile.TemporaryDirectory() as tmp:
-        tmp = Path(tmp)
-        for name in ("study", arm):
-            (tmp / (name + ".json")).write_bytes(
-                gzip.decompress((directory / (name + ".json.gz")).read_bytes())
-            )
-        return reg.register(
-            directory / f"{arm}.pt",
-            tmp / "study.json",
-            tmp / f"{arm}.json",
-            directory / "targeted.onnx" if arm == "targeted" else None,
-        )
+        payload[name] = content
+    return _register_snapshot(
+        Registry(root / "work/registry"),
+        gzip.decompress(payload["study.json.gz"]),
+        arm,
+        payload,
+    )
 
 
 if __name__ == "__main__":

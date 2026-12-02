@@ -1,26 +1,34 @@
 """Replay registered deployments and attach reference labels retrospectively."""
 
+import hashlib
 import json
 from collections import Counter
 from pathlib import Path
 
 import numpy as np
 
-from .artifacts import file_digest, read_rows, scoped
-from .curation import export_dataset
+from .artifacts import exclusive_text_output, read_rows, scoped
+from .curation import check_splits, export_dataset
 from .perception import CLASSES, read_clip
 
 
-def replay_split(sdk, root: Path, split: str, output: Path):
-    rows = [r for r in read_rows(root / "work/clips.jsonl") if r["split"] == split]
+def replay_split(sdk, root: Path, split: str, output: Path, *, expected_catalog=None):
+    corpus = read_rows(root / "work/clips.jsonl", expected_sha256=expected_catalog)
+    check_splits(corpus)
+    rows = [r for r in corpus if r["split"] == split]
     if not rows:
         raise ValueError("no matching observations")
-    output.parent.mkdir(parents=True, exist_ok=True)
-    with output.open("x", encoding="utf-8") as log:
+    with exclusive_text_output(output) as log:
         for i in range(0, len(rows), 16):
             batch = rows[i : i + 16]
             pixels = np.stack(
-                [read_clip(scoped(root, r["frames_path"])).numpy() for r in batch]
+                [
+                    read_clip(
+                        scoped(root, r["frames_path"]),
+                        expected_sha256=r["frames_sha256"],
+                    ).numpy()
+                    for r in batch
+                ]
             )
             for row, prediction in zip(batch, sdk.predict_batch(pixels), strict=True):
                 log.write(
@@ -29,6 +37,8 @@ def replay_split(sdk, root: Path, split: str, output: Path):
                             "clip_id": row["clip_id"],
                             "source_sha256": row["source_sha256"],
                             "start_s": row["start_s"],
+                            "end_s": row["end_s"],
+                            "frames_sha256": row["frames_sha256"],
                             **prediction,
                         }
                     )
@@ -58,8 +68,12 @@ def compare_distributions(previous, current):
 
 
 def reconcile(root, log, *, export_failures=False):
-    corpus = {r["clip_id"]: r for r in read_rows(root / "work/clips.jsonl")}
-    observations = read_rows(log)
+    rows = read_rows(root / "work/clips.jsonl")
+    check_splits(rows)
+    corpus = {r["clip_id"]: r for r in rows}
+    content = log.read_bytes()
+    log_sha256 = hashlib.sha256(content).hexdigest()
+    observations = [json.loads(line) for line in content.splitlines() if line.strip()]
     if not observations:
         raise ValueError("no observations to reconcile")
     versions = {r["model_version"] for r in observations}
@@ -69,7 +83,12 @@ def reconcile(root, log, *, export_failures=False):
     failures = []
     for obs in observations:
         row = corpus[obs["clip_id"]]
-        if obs["source_sha256"] != row["source_sha256"] or obs["label"] not in CLASSES:
+        if (
+            obs["source_sha256"] != row["source_sha256"]
+            or obs["start_s"] != row["start_s"]
+            or any(obs[k] != row[k] for k in ("end_s", "frames_sha256") if k in obs)
+            or obs["label"] not in CLASSES
+        ):
             raise ValueError("observation and corpus disagree")
         if row["label"] != obs["label"]:
             failures.append(row)
@@ -79,7 +98,7 @@ def reconcile(root, log, *, export_failures=False):
         "accuracy": 1 - len(failures) / len(observations),
         "errors": len(failures),
         "label_source": "publisher",
-        "observation_log_sha256": file_digest(log),
+        "observation_log_sha256": log_sha256,
         "failure_ids": [r["clip_id"] for r in failures],
     }
     if export_failures and failures:
@@ -91,7 +110,7 @@ def reconcile(root, log, *, export_failures=False):
             {
                 "method": "confirmed deployment errors",
                 "model_version": result["model_version"],
-                "observations_sha256": file_digest(log),
+                "observations_sha256": log_sha256,
                 "purpose": "development queries; preserve original split",
             },
         )
