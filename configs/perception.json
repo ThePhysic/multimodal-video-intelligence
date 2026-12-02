@@ -1,0 +1,15 @@
+{
+  "protocol": "kth-person-disjoint-action-v1",
+  "classes": ["handclapping", "handwaving", "walking"],
+  "base_subjects": ["person11", "person12", "person13", "person14"],
+  "pool_subjects": ["person15", "person16", "person17", "person18"],
+  "selection_seed": 451,
+  "training_seed": 829,
+  "budget_clips": 48,
+  "batch_size": 32,
+  "base_epochs": 20,
+  "update_epochs": 12,
+  "learning_rate": 0.002,
+  "bootstrap_seed": 71,
+  "bootstrap_draws": 2000
+}
