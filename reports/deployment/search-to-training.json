@@ -1,0 +1,64 @@
+{
+  "dev_metrics": {
+    "accuracy": 0.4244791666666667,
+    "clips": 384,
+    "confusion_true_by_pred": [
+      [
+        0,
+        128,
+        0
+      ],
+      [
+        0,
+        128,
+        0
+      ],
+      [
+        0,
+        93,
+        35
+      ]
+    ],
+    "split": "dev"
+  },
+  "inference": {
+    "backend": "onnx",
+    "batch_latency_ms": 1.7187659996125149,
+    "clip_id": "person01_handclapping_d1_0001_0102",
+    "confidence": 0.3524404764175415,
+    "label": "handwaving",
+    "model_version": "014021c1a97eb17f9611b8408da518acf949c3d4af9439fa138ae284b8e42461",
+    "precision": "fp32",
+    "probabilities": [
+      0.3181573152542114,
+      0.3524404764175415,
+      0.3294021785259247
+    ],
+    "runtime_id": "4816c43f9de518fe438bae33120af8c8a0b650b7c895a051757113afae187489",
+    "source_sha256": "16fdebdce7888030dbbd04b0500b5b5e127b7787c6020ad006bea7cbb63a4eb3"
+  },
+  "registered_version": "014021c1a97eb17f9611b8408da518acf949c3d4af9439fa138ae284b8e42461",
+  "searches": [
+    {
+      "limit": 8,
+      "predicted_action": "handclapping",
+      "split": "train",
+      "text": "a person putting their hands together repeatedly"
+    },
+    {
+      "limit": 8,
+      "predicted_action": "handwaving",
+      "split": "train",
+      "text": "someone waving their arms"
+    },
+    {
+      "limit": 8,
+      "predicted_action": "walking",
+      "split": "train",
+      "text": "someone walking"
+    }
+  ],
+  "selection_manifest": "49c47be5035f3afea1c283cd748822c64ddf405b5d1a0fe638adde6f6cf75222",
+  "training_clips": 24,
+  "training_run": "a1b3a1358868368a05e29a449a6511f05bf32a810e5a75fdf9a3b2f90d56156d"
+}

@@ -1,0 +1,10 @@
+{
+  "baseline.json.gz": "4deac0885b165c5c4bf47d0b1ef21e0e49f85a20eee414406dcb9f23f60f25d5",
+  "baseline.pt": "9552a65c1bb2c9b4d715a269a8f3d6e7520bbb39eca2e92030bc3c07a59f2f86",
+  "random.json.gz": "bea9af7de5599b97a6e12ad96601fa4ca89eb4081b719591bd7baf6edea86cad",
+  "random.pt": "7a86e5eab368ba1731c3f0a7618559ad7ba4de1d476a22c5e1c1c16c0f8e6760",
+  "study.json.gz": "c3f2b5648fac111983a488767f681f40aaef4bcf45c8b29a826741babf13431e",
+  "targeted.json.gz": "556089503d066343a4e60abe0801f6a8b4fce4b40f004674fdf5d4983f31b386",
+  "targeted.onnx": "6fdc213cf870b4d36e2e8150c2b2abeb61e09ca3a74272b55e8db4b155d73fbc",
+  "targeted.pt": "9736c608c23906b92940628b4d4a780b34bf3ce313840974987270f24a87bc84"
+}

@@ -41,9 +41,14 @@ def export_dataset(root: Path, rows, selection, *, parent=None) -> Path:
         "schema": "p3.clip-dataset/v1",
         "license": "KTH Action Database, non-commercial use",
         "label_origin": "KTH publisher, person-disjoint protocol",
-        "selection": selection, "parent": parent, "clips": clips,
-        "quality": {"count": len(rows), "by_label": dict(Counter(row["label"] for row in rows)),
-                    "subjects": sorted({row["subject"] for row in rows})},
+        "selection": selection,
+        "parent": parent,
+        "clips": clips,
+        "quality": {
+            "count": len(rows),
+            "by_label": dict(Counter(row["label"] for row in rows)),
+            "subjects": sorted({row["subject"] for row in rows}),
+        },
     }
     identity = digest(payload)
     path = root / "work" / "datasets" / f"{identity}.json"

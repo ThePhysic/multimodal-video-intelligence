@@ -1,0 +1,152 @@
+{
+  "active": {
+    "architecture": "temporal-cnn-v1",
+    "arm": "targeted",
+    "checkpoint": "9736c608c23906b92940628b4d4a780b34bf3ce313840974987270f24a87bc84",
+    "classes": [
+      "handclapping",
+      "handwaving",
+      "walking"
+    ],
+    "dataset_id": "9ccd74ef471b8cb2db5ddaa333d3f63acd280d9e2a48ea84fff417c1a6800ff8",
+    "input": "RGB uint8 [batch,8,64,64,3]",
+    "license": "KTH Action Database, non-commercial use",
+    "manifest": "9f59280f871c22a22939f7329c24f58321f8c39673a1cf1937ce26d3a2c62266",
+    "metrics": {
+      "accuracy": 0.9143518518518519,
+      "confusion_true_by_pred": [
+        [
+          136,
+          8,
+          0
+        ],
+        [
+          28,
+          116,
+          0
+        ],
+        [
+          0,
+          1,
+          143
+        ]
+      ],
+      "failure_class_recall": 0.8055555555555556
+    },
+    "onnx": "6fdc213cf870b4d36e2e8150c2b2abeb61e09ca3a74272b55e8db4b155d73fbc",
+    "schema": "p3.model/v1",
+    "study": "08ffc131882cb74bc1a92ed4ba1135c57ce08f3e348ab2af77fbf5ea1b70e3fc",
+    "version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+  },
+  "baseline": {
+    "accuracy": 0.9375,
+    "errors": 24,
+    "evaluated": 384,
+    "failure_ids": [
+      "person01_handclapping_d2_0163_0282",
+      "person01_handwaving_d1_0221_0360",
+      "person01_handwaving_d2_0001_0115",
+      "person01_handwaving_d2_0566_0656",
+      "person01_handwaving_d3_0001_0112",
+      "person01_handwaving_d3_0113_0252",
+      "person01_handwaving_d4_0356_0490",
+      "person04_handclapping_d3_0001_0100",
+      "person04_handclapping_d3_0101_0200",
+      "person19_handclapping_d2_0343_0450",
+      "person19_handwaving_d2_0001_0144",
+      "person20_handwaving_d2_0255_0365",
+      "person20_handwaving_d4_0271_0385",
+      "person21_handclapping_d2_0395_0558",
+      "person21_handwaving_d4_0146_0240",
+      "person23_handwaving_d4_0001_0136",
+      "person23_handwaving_d4_0137_0266",
+      "person23_handwaving_d4_0267_0436",
+      "person23_handwaving_d4_0437_0526",
+      "person24_handclapping_d2_0093_0208",
+      "person25_handclapping_d2_0211_0364",
+      "person25_handwaving_d2_0111_0260",
+      "person25_handwaving_d2_0261_0372",
+      "person25_handwaving_d3_0301_0384"
+    ],
+    "label_source": "publisher",
+    "manifest": "b963d7c77253be10b1932f56c90d47a018279044ff82b2fa537c374365ddd00c",
+    "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d",
+    "observation_log_sha256": "e2734c6bebdef96d88698f1e84e9b0ecc244fdefdb21d8a50ee23db144211d19"
+  },
+  "prediction_drift_same_development_inputs": {
+    "classes": [
+      "handclapping",
+      "handwaving",
+      "walking"
+    ],
+    "current": [
+      0.3125,
+      0.3567708333333333,
+      0.3307291666666667
+    ],
+    "prediction_js_divergence_bits": 0.0025150940384725384,
+    "previous": [
+      0.359375,
+      0.3072916666666667,
+      0.3333333333333333
+    ]
+  },
+  "representative_event": {
+    "backend": "onnx",
+    "batch_latency_ms": 34.74861799986684,
+    "clip_id": "person01_handclapping_d1_0001_0102",
+    "confidence": 0.8210618495941162,
+    "label": "handclapping",
+    "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0",
+    "precision": "fp32",
+    "probabilities": [
+      0.8210618495941162,
+      0.1773090660572052,
+      0.001629084930755198
+    ],
+    "runtime_id": "9e6e98476725e17bf73806453c5927c32ac9df982a59818b94e8ba3bf09a0156",
+    "source_sha256": "16fdebdce7888030dbbd04b0500b5b5e127b7787c6020ad006bea7cbb63a4eb3",
+    "start_s": 0.0
+  },
+  "rolled_back_to": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d",
+  "targeted": {
+    "accuracy": 0.9713541666666666,
+    "errors": 11,
+    "evaluated": 384,
+    "failure_ids": [
+      "person01_handclapping_d2_0001_0162",
+      "person01_handclapping_d2_0163_0282",
+      "person01_handclapping_d2_0358_0472",
+      "person01_handclapping_d3_0126_0225",
+      "person01_handclapping_d3_0226_0330",
+      "person01_handclapping_d4_0001_0110",
+      "person01_handclapping_d4_0111_0216",
+      "person04_handclapping_d3_0001_0100",
+      "person19_handclapping_d2_0343_0450",
+      "person20_walking_d2_0001_0162",
+      "person23_handwaving_d4_0437_0526"
+    ],
+    "label_source": "publisher",
+    "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0",
+    "observation_log_sha256": "3cf1e39286604edc5d0e6d7693487e1c7f010e3c1cb1e10fb8f4564bdd3c8d78"
+  },
+  "verified_development_queries": [
+    "person01_handwaving_d1_0221_0360",
+    "person01_handwaving_d2_0001_0115",
+    "person01_handwaving_d2_0566_0656",
+    "person01_handwaving_d3_0001_0112",
+    "person01_handwaving_d3_0113_0252",
+    "person01_handwaving_d4_0356_0490",
+    "person19_handwaving_d2_0001_0144",
+    "person20_handwaving_d2_0255_0365",
+    "person20_handwaving_d4_0271_0385",
+    "person21_handwaving_d4_0146_0240",
+    "person23_handwaving_d4_0001_0136",
+    "person23_handwaving_d4_0137_0266",
+    "person23_handwaving_d4_0267_0436",
+    "person23_handwaving_d4_0437_0526",
+    "person25_handwaving_d2_0111_0260",
+    "person25_handwaving_d2_0261_0372",
+    "person25_handwaving_d3_0301_0384"
+  ]
+}

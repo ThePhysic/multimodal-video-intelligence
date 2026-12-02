@@ -1,0 +1,5378 @@
+[
+  {
+    "baseline": {
+      "confidence": 0.9626875519752502,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_handclapping_d1_0001_0102",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.8210618495941162,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.897382915019989,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_handclapping_d1_0103_0182",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.7878046035766602,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.919830858707428,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_handclapping_d1_0183_0260",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.8092918395996094,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7671610116958618,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_handclapping_d1_0261_0378",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.8922764658927917,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9110782146453857,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_handclapping_d2_0001_0162",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.8807234168052673,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6578977108001709,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_handclapping_d2_0163_0282",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9892444610595703,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6217862367630005,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_handclapping_d2_0358_0472",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.914822518825531,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9884181618690491,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_handclapping_d2_0473_0550",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9828929305076599,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9401609897613525,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_handclapping_d3_0001_0125",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.7650058269500732,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9206042885780334,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_handclapping_d3_0126_0225",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.506147563457489,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9538462162017822,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_handclapping_d3_0226_0330",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.5477138161659241,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9697709679603577,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_handclapping_d3_0331_0428",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9350805878639221,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.5279166102409363,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_handclapping_d4_0001_0110",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9034875631332397,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9041145443916321,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_handclapping_d4_0111_0216",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.6780583262443542,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9706459045410156,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_handclapping_d4_0217_0292",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.8905231952667236,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9728506207466125,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_handclapping_d4_0293_0390",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9518535137176514,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8008868098258972,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_handwaving_d1_0001_0112",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9924705028533936,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8954226970672607,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_handwaving_d1_0113_0220",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.998327910900116,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.5354715585708618,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_handwaving_d1_0221_0360",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9740628600120544,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.5220085382461548,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_handwaving_d1_0361_0468",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9811371564865112,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.529752790927887,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_handwaving_d2_0001_0115",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.8172369599342346,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9850967526435852,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_handwaving_d2_0116_0215",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9998518228530884,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9350180625915527,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_handwaving_d2_0216_0315",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9997517466545105,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7528300285339355,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_handwaving_d2_0566_0656",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.5635602474212646,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7326583862304688,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_handwaving_d3_0001_0112",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.877046525478363,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6258018016815186,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_handwaving_d3_0113_0252",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9332066774368286,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7920830845832825,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_handwaving_d3_0253_0356",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9905462265014648,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6068574786186218,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_handwaving_d3_0357_0456",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9878959655761719,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.638725757598877,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_handwaving_d4_0001_0135",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9966168999671936,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.548961877822876,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_handwaving_d4_0136_0248",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9552743434906006,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7308152914047241,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_handwaving_d4_0249_0355",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9415218830108643,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7396156191825867,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_handwaving_d4_0356_0490",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.6908857822418213,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.999951958656311,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_walking_d1_0001_0075",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999986886978149,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9998412132263184,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_walking_d1_0152_0225",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999890327453613,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9999668598175049,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_walking_d1_0325_0400",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999995231628418,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9997428059577942,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_walking_d1_0480_0555",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999786615371704,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9960883855819702,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_walking_d2_0001_0120",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9998050332069397,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9990442395210266,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_walking_d2_0170_0288",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9997642636299133,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9908291101455688,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_walking_d2_0370_0495",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9994439482688904,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9989006519317627,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_walking_d2_0550_0675",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.99954754114151,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9979512095451355,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_walking_d3_0001_0090",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9998217225074768,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9991061091423035,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_walking_d3_0172_0250",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9998314380645752,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9987119436264038,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_walking_d3_0352_0430",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999713897705078,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9985476136207581,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_walking_d3_0875_0950",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9998700618743896,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9996697902679443,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_walking_d4_0001_0115",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999898672103882,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.998969554901123,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_walking_d4_0155_0260",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.998976469039917,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9995231628417969,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_walking_d4_0280_0385",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999703168869019,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9989064931869507,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person01_walking_d4_0440_0565",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9997501969337463,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9951419830322266,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_handclapping_d1_0001_0106",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9998966455459595,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9962235689163208,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_handclapping_d1_0107_0235",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9994530081748962,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9969140291213989,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_handclapping_d1_0236_0315",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9998984336853027,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9946931004524231,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_handclapping_d1_0316_0393",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9998865127563477,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.4845685362815857,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_handclapping_d2_0001_0085",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9457565546035767,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9629336595535278,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_handclapping_d2_0086_0195",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9927778840065002,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7934967279434204,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_handclapping_d2_0196_0328",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.5161464214324951,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9973702430725098,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_handclapping_d2_0329_0460",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9998294115066528,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9058437943458557,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_handclapping_d3_0001_0100",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9301832914352417,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6254135966300964,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_handclapping_d3_0101_0200",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.8029550313949585,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8508924245834351,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_handclapping_d3_0201_0280",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9830479621887207,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7689933180809021,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_handclapping_d3_0281_0382",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.8960957527160645,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9967593550682068,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_handclapping_d4_0001_0112",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9994606375694275,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9971563816070557,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_handclapping_d4_0113_0224",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9999080896377563,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9610334038734436,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_handclapping_d4_0225_0360",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9990361928939819,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9596608877182007,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_handclapping_d4_0361_0418",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9915716648101807,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9999436140060425,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_handwaving_d1_0001_0110",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999995231628418,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9984305500984192,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_handwaving_d1_0111_0255",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999960660934448,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9998370409011841,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_handwaving_d1_0380_0534",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999995231628418,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9978025555610657,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_handwaving_d1_0535_0732",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.999995231628418,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9998428821563721,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_handwaving_d2_0001_0124",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999998807907104,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9997413754463196,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_handwaving_d2_0125_0252",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999972581863403,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9997132420539856,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_handwaving_d2_0253_0422",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999977350234985,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9966642260551453,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_handwaving_d2_0423_0562",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999562501907349,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9999406337738037,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_handwaving_d3_0001_0112",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999992847442627,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9994507431983948,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_handwaving_d3_0113_0264",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.999988317489624,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9995896220207214,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_handwaving_d3_0265_0380",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999960660934448,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9988873600959778,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_handwaving_d3_0381_0538",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999892711639404,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.999138355255127,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_handwaving_d4_0001_0132",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999895095825195,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9981100559234619,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_handwaving_d4_0133_0258",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9998903274536133,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9989733695983887,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_handwaving_d4_0259_0380",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999628067016602,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8635517358779907,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_handwaving_d4_0381_0460",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9988825917243958,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9998517036437988,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_walking_d1_0001_0085",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999949932098389,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9998906850814819,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_walking_d1_0108_0196",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999474287033081,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9999401569366455,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_walking_d1_0268_0356",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999966621398926,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9998971223831177,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_walking_d1_0382_0470",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9998965263366699,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9973044395446777,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_walking_d2_0001_0155",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9997751116752625,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8095824122428894,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_walking_d2_0212_0380",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9874606728553772,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9980362057685852,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_walking_d2_0485_0630",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999101161956787,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8861708045005798,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_walking_d2_0680_0840",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9886913299560547,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9988794922828674,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_walking_d3_0001_0074",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9995038509368896,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9939976930618286,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_walking_d3_0128_0215",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9987038373947144,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9962249994277954,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_walking_d3_0272_0350",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9983310103416443,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9956737160682678,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_walking_d3_0394_0480",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9989610910415649,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9995039701461792,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_walking_d4_0001_0100",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999499320983887,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9998804330825806,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_walking_d4_0112_0205",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999885559082031,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9997513890266418,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_walking_d4_0218_0310",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999914169311523,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9998144507408142,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person04_walking_d4_0328_0418",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999791383743286,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9959909319877625,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_handclapping_d1_0001_0088",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9994829893112183,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9964213371276855,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_handclapping_d1_0089_0200",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9991998076438904,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9884122014045715,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_handclapping_d1_0201_0290",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9990969896316528,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9932637214660645,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_handclapping_d1_0291_0412",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9996823072433472,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.5755054354667664,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_handclapping_d2_0001_0084",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.8709489703178406,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9956448078155518,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_handclapping_d2_0085_0181",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9987043142318726,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8416230082511902,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_handclapping_d2_0230_0342",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9723449945449829,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7927129864692688,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_handclapping_d2_0343_0450",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.999503493309021,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9848087430000305,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_handclapping_d3_0001_0115",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9965720176696777,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.995947539806366,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_handclapping_d3_0116_0212",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9998146891593933,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9973303079605103,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_handclapping_d3_0213_0335",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9999412298202515,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9959505796432495,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_handclapping_d3_0336_0460",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9997308850288391,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.974073588848114,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_handclapping_d4_0001_0102",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9994997978210449,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9773807525634766,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_handclapping_d4_0103_0203",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9985644221305847,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9622968435287476,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_handclapping_d4_0204_0282",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9972183704376221,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9699466824531555,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_handclapping_d4_0283_0384",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9960873126983643,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9625722169876099,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_handwaving_d1_0001_0140",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9988515377044678,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9239305257797241,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_handwaving_d1_0141_0290",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9984519481658936,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8371102213859558,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_handwaving_d1_0291_0444",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9974370002746582,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9852880835533142,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_handwaving_d1_0445_0655",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9994298815727234,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.594994306564331,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_handwaving_d2_0001_0144",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9879533052444458,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8657293915748596,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_handwaving_d2_0212_0340",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.5206418037414551,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8707849979400635,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_handwaving_d2_0341_0485",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.999947190284729,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9965100884437561,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_handwaving_d2_0486_0630",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9995429515838623,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9950390458106995,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_handwaving_d3_0001_0128",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9998685121536255,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9991452693939209,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_handwaving_d3_0129_0312",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999648332595825,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9974537491798401,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_handwaving_d3_0313_0450",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999890327453613,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9045428037643433,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_handwaving_d3_0451_0638",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9977151155471802,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9796417951583862,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_handwaving_d4_0001_0155",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9997900128364563,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9947182536125183,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_handwaving_d4_0156_0330",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9998511075973511,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9976248145103455,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_handwaving_d4_0331_0466",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9998838901519775,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9921769499778748,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_handwaving_d4_0467_0599",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.999940037727356,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9998668432235718,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_walking_d1_0001_0085",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999948740005493,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.999788224697113,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_walking_d1_0125_0215",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999728202819824,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9999656677246094,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_walking_d1_0285_0370",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999986886978149,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9999632835388184,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_walking_d1_0435_0525",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.999997615814209,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9954172372817993,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_walking_d2_0001_0125",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9975559711456299,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9572107195854187,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_walking_d2_0200_0358",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9970030188560486,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9941540360450745,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_walking_d2_0405_0550",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.987415611743927,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9228386282920837,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_walking_d2_0655_0805",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9953992962837219,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9999741315841675,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_walking_d3_0001_0080",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999984502792358,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9999572038650513,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_walking_d3_0136_0220",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999980926513672,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9999312162399292,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_walking_d3_0298_0380",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999903440475464,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9999721050262451,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_walking_d3_0442_0525",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999988079071045,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9994082450866699,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_walking_d4_0001_0128",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999719858169556,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9991782307624817,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_walking_d4_0188_0315",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999191761016846,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9975433349609375,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_walking_d4_0324_0428",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9998824596405029,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9999023675918579,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person19_walking_d4_0452_0570",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.99998939037323,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9747743606567383,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_handclapping_d1_0001_0130",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9834438562393188,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9918922185897827,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_handclapping_d1_0131_0242",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9996283054351807,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9874761700630188,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_handclapping_d1_0243_0360",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9997348189353943,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9964099526405334,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_handclapping_d1_0361_0422",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9998194575309753,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9158034920692444,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_handclapping_d2_0001_0132",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9246221780776978,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9689143896102905,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_handclapping_d2_0133_0249",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9965000152587891,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9979307651519775,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_handclapping_d2_0250_0335",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9998041987419128,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8179182410240173,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_handclapping_d2_0336_0427",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9761491417884827,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9976571798324585,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_handclapping_d3_0001_0125",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9991692304611206,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9911154508590698,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_handclapping_d3_0126_0225",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9994102716445923,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9973745346069336,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_handclapping_d3_0226_0360",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9999061822891235,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9963566064834595,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_handclapping_d3_0361_0505",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9999072551727295,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9955480098724365,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_handclapping_d4_0001_0128",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9976738095283508,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9930207133293152,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_handclapping_d4_0129_0262",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9966936111450195,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.993492066860199,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_handclapping_d4_0263_0358",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9971848130226135,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9907069206237793,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_handclapping_d4_0359_0486",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9966976642608643,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9941071271896362,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_handwaving_d1_0001_0125",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.999924898147583,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9913908243179321,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_handwaving_d1_0126_0265",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9995198249816895,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9876036047935486,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_handwaving_d1_0266_0400",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.999792754650116,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9667571783065796,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_handwaving_d1_0401_0535",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9994136095046997,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7341760993003845,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_handwaving_d2_0001_0108",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9806415438652039,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.799765944480896,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_handwaving_d2_0109_0254",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9515775442123413,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.5048069953918457,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_handwaving_d2_0255_0365",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.8304222226142883,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8989198803901672,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_handwaving_d2_0366_0510",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9889561533927917,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9983646273612976,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_handwaving_d3_0001_0115",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999356269836426,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9985629916191101,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_handwaving_d3_0116_0232",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999700784683228,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9950024485588074,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_handwaving_d3_0233_0350",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9997826218605042,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9986433386802673,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_handwaving_d3_0351_0510",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999902248382568,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8823296427726746,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_handwaving_d4_0001_0114",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9919224977493286,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7907959818840027,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_handwaving_d4_0115_0270",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9898980855941772,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.5178908109664917,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_handwaving_d4_0271_0385",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9757710099220276,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.5491690039634705,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_handwaving_d4_0386_0502",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9745454788208008,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9990100860595703,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_walking_d1_0001_0090",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9998784065246582,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9957597851753235,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_walking_d1_0150_0258",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9992353916168213,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9987906813621521,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_walking_d1_0350_0445",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9997377991676331,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9976125955581665,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_walking_d1_0540_0635",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9998356103897095,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6381708383560181,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_walking_d2_0001_0162",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.5397064685821533,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6690323948860168,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_walking_d2_0295_0455",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9484053254127502,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8905739188194275,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_walking_d2_0512_0655",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.924303412437439,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6842172145843506,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_walking_d2_0735_0888",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9664984345436096,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9993821382522583,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_walking_d3_0001_0080",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.999937891960144,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9995891451835632,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_walking_d3_0105_0180",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9998782873153687,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9990277290344238,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_walking_d3_0295_0370",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999637603759766,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9992280006408691,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_walking_d3_0420_0495",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9997325539588928,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9636117219924927,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_walking_d4_0001_0105",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9928943514823914,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9997072815895081,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_walking_d4_0150_0245",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999675750732422,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9747896790504456,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_walking_d4_0258_0355",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9931948184967041,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9922146201133728,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person20_walking_d4_0365_0480",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9991315007209778,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9971702694892883,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_handclapping_d1_0001_0118",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.999887228012085,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9998693466186523,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_handclapping_d1_0119_0224",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9999986886978149,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9992021918296814,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_handclapping_d1_0225_0365",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.999991774559021,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9927855730056763,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_handclapping_d1_0266_0500",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9980728626251221,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9429522752761841,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_handclapping_d2_0001_0115",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9976904392242432,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9991911053657532,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_handclapping_d2_0116_0230",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9999850988388062,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8827177286148071,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_handclapping_d2_0231_0394",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9969712495803833,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.5588619709014893,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_handclapping_d2_0395_0558",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.8478752970695496,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6810664534568787,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_handclapping_d3_0001_0116",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.8919594883918762,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9660897850990295,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_handclapping_d3_0117_0210",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9750815629959106,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8930197954177856,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_handclapping_d3_0211_0302",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9296292662620544,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.954344630241394,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_handclapping_d3_0303_0428",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9841898083686829,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.97736656665802,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_handclapping_d4_0001_0112",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9929535984992981,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9708192944526672,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_handclapping_d4_0155_0295",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9832987189292908,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9958090782165527,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_handclapping_d4_0296_0442",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9984267950057983,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9929854273796082,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_handclapping_d4_0443_0550",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9995731711387634,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9999938011169434,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_handwaving_d1_0001_0130",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 1.0,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9999866485595703,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_handwaving_d1_0131_0284",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999998807907104,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.999658465385437,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_handwaving_d1_0285_0438",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999996423721313,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9999475479125977,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_handwaving_d1_0439_0605",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999998807907104,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9999091625213623,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_handwaving_d2_0001_0155",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999985694885254,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9978871941566467,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_handwaving_d2_0156_0355",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9992555975914001,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9690496325492859,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_handwaving_d2_0356_0510",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.999294638633728,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9978051781654358,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_handwaving_d2_0511_0664",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999884366989136,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9955286383628845,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_handwaving_d3_0001_0158",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9998476505279541,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9979853630065918,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_handwaving_d3_0159_0272",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999608993530273,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9978893399238586,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_handwaving_d3_0273_0424",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999427795410156,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9841594696044922,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_handwaving_d3_0425_0535",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9998283386230469,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9863405227661133,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_handwaving_d4_0001_0145",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9997261166572571,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6463122367858887,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_handwaving_d4_0146_0240",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9202855229377747,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9873782992362976,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_handwaving_d4_0330_0464",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9994286894798279,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9983283877372742,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_handwaving_d4_0465_0638",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999641180038452,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9999798536300659,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_walking_d1_0001_0082",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999997615814209,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9999642372131348,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_walking_d1_0188_0270",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999960660934448,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9999743700027466,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_walking_d1_0436_0514",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999991655349731,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9998493194580078,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_walking_d1_0648_0740",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999921321868896,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9996874332427979,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_walking_d2_0001_0132",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999823570251465,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9218343496322632,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_walking_d2_0195_0350",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.986868143081665,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9957450032234192,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_walking_d2_0550_0725",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9993906021118164,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9765322208404541,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_walking_d2_0768_0930",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9983207583427429,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9956254959106445,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_walking_d3_0001_0070",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.999508261680603,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9535037875175476,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_walking_d3_0195_0260",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9884420037269592,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9906003475189209,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_walking_d3_0506_0575",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9988242983818054,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9727171659469604,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_walking_d3_0700_0775",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9944751858711243,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9988906979560852,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_walking_d4_0001_0130",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9990285634994507,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9994335770606995,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_walking_d4_0172_0288",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999878406524658,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9990472197532654,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_walking_d4_0298_0400",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.999803364276886,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9997414946556091,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person21_walking_d4_0490_0612",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999843835830688,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9823954701423645,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_handclapping_d1_0001_0126",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9973661303520203,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9925612807273865,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_handclapping_d1_0127_0222",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9997826218605042,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9952482581138611,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_handclapping_d1_0223_0346",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9994390606880188,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9976314306259155,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_handclapping_d1_0347_0440",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9999487400054932,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.917804479598999,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_handclapping_d2_0001_0100",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9967251420021057,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9994789958000183,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_handclapping_d2_0101_0235",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9997400641441345,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9928408861160278,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_handclapping_d2_0236_0366",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9999603033065796,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9978858828544617,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_handclapping_d2_0367_0458",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9998953342437744,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9874064326286316,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_handclapping_d3_0001_0142",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9991596937179565,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9919718503952026,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_handclapping_d3_0143_0258",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9992238283157349,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9791814088821411,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_handclapping_d3_0259_0370",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.999541163444519,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9819393754005432,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_handclapping_d3_0371_0482",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9985199570655823,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9930055737495422,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_handclapping_d4_0001_0118",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9970415234565735,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9928253889083862,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_handclapping_d4_0119_0266",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9966979026794434,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9917904138565063,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_handclapping_d4_0267_0340",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9965004920959473,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9973956346511841,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_handclapping_d4_0341_0444",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9993494153022766,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9985929131507874,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_handwaving_d1_0001_0126",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999685287475586,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9971285462379456,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_handwaving_d1_0127_0256",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999799728393555,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9994267225265503,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_handwaving_d1_0257_0392",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999891519546509,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.987453818321228,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_handwaving_d1_0393_0576",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9997465014457703,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9535651803016663,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_handwaving_d2_0001_0122",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9982712268829346,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9965353012084961,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_handwaving_d2_0123_0244",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9992853999137878,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9999279975891113,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_handwaving_d2_0245_0370",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999971389770508,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9883629679679871,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_handwaving_d2_0535_0658",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9998922348022461,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9978204965591431,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_handwaving_d3_0001_0122",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999834299087524,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9999109506607056,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_handwaving_d3_0123_0284",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999988079071045,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.998126208782196,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_handwaving_d3_0285_0366",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.999980092048645,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9999181032180786,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_handwaving_d3_0367_0484",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999991655349731,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8279253840446472,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_handwaving_d4_0001_0136",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.752655565738678,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.748308002948761,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_handwaving_d4_0137_0266",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.7586759328842163,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8987770676612854,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_handwaving_d4_0267_0436",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.515787661075592,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9242244958877563,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_handwaving_d4_0437_0526",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.5356414914131165,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9600816965103149,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_walking_d1_0001_0080",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.992782473564148,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9992714524269104,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_walking_d1_0156_0250",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9996582269668579,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9993560910224915,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_walking_d1_0346_0440",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.999970555305481,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9995701909065247,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_walking_d1_0498_0590",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999628067016602,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9741078019142151,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_walking_d2_0001_0174",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9717144966125488,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6949874758720398,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_walking_d2_0230_0426",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.985090970993042,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.954537570476532,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_walking_d2_0442_0634",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9588503837585449,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8981462717056274,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_walking_d2_0672_0850",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.995880126953125,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9989081621170044,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_walking_d3_0001_0084",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999364614486694,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9994297623634338,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_walking_d3_0128_0212",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999105930328369,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.999752938747406,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_walking_d3_0342_0424",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999769926071167,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.99967360496521,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_walking_d3_0480_0555",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999675750732422,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9738575220108032,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_walking_d4_0001_0094",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9941084384918213,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.995716392993927,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_walking_d4_0134_0234",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9989053010940552,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9891260862350464,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_walking_d4_0242_0330",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9900416731834412,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9978659749031067,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person23_walking_d4_0380_0478",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9989088773727417,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9930014610290527,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_handclapping_d1_0001_0094",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9984207153320312,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9966351389884949,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_handclapping_d1_0095_0192",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9997332692146301,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9881843328475952,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_handclapping_d1_0193_0310",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.997376561164856,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9967513084411621,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_handclapping_d1_0311_0380",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.999535083770752,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9058509469032288,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_handclapping_d2_0001_0092",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9957751631736755,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.552614688873291,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_handclapping_d2_0093_0208",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9684678316116333,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9958219528198242,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_handclapping_d2_0209_0280",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9996076226234436,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8591281771659851,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_handclapping_d2_0281_0385",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9960525035858154,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9724571704864502,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_handclapping_d3_0001_0090",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9998887777328491,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6886737942695618,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_handclapping_d3_0091_0200",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9990484118461609,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9350845813751221,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_handclapping_d3_0201_0314",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9998525381088257,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9624906182289124,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_handclapping_d3_0315_0402",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9998167157173157,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9972353577613831,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_handclapping_d4_0001_0086",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9999606609344482,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.995363712310791,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_handclapping_d4_0087_0194",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9998070597648621,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9978082776069641,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_handclapping_d4_0195_0262",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9999592304229736,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9968231916427612,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_handclapping_d4_0263_0350",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9999517202377319,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9961819648742676,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_handwaving_d1_0001_0138",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999030828475952,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9947038292884827,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_handwaving_d1_0139_0270",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9998706579208374,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9912791848182678,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_handwaving_d1_0271_0454",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.999931812286377,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.992712676525116,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_handwaving_d1_0455_0588",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9998984336853027,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9940432906150818,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_handwaving_d2_0001_0140",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9985039234161377,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9869924783706665,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_handwaving_d2_0141_0278",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999545812606812,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7718701958656311,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_handwaving_d2_0279_0417",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9835113286972046,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7824827432632446,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_handwaving_d2_0418_0510",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9818615913391113,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9991840720176697,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_handwaving_d3_0001_0126",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999877214431763,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9995852112770081,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_handwaving_d3_0127_0258",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999879598617554,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9982942938804626,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_handwaving_d3_0259_0345",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999591112136841,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9916964769363403,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_handwaving_d3_0346_0520",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999902248382568,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9971504807472229,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_handwaving_d4_0001_0134",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999555349349976,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9952427744865417,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_handwaving_d4_0135_0265",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999591112136841,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9784340262413025,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_handwaving_d4_0266_0352",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9987542629241943,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9963129162788391,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_handwaving_d4_0353_0525",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9999547004699707,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9996159076690674,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_walking_d1_0001_0080",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999815225601196,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9998908042907715,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_walking_d1_0172_0248",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999927282333374,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9995394945144653,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_walking_d1_0420_0500",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999645948410034,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9999136924743652,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_walking_d1_0592_0664",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999916553497314,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.999040424823761,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_walking_d2_0001_0184",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.999765932559967,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9772419929504395,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_walking_d2_0272_0448",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9977783560752869,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9989081621170044,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_walking_d2_0544_0712",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9997743964195251,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9869198799133301,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_walking_d2_0797_0960",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9982330799102783,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9998049139976501,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_walking_d3_0001_0080",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999872446060181,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9998863935470581,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_walking_d3_0165_0245",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999154806137085,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9997767806053162,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_walking_d3_0324_0402",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999904632568359,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9998782873153687,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_walking_d3_0500_0580",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999696016311646,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9947815537452698,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_walking_d4_0001_0088",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9991901516914368,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9966297745704651,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_walking_d4_0104_0196",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9998039603233337,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9863836765289307,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_walking_d4_0206_0290",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9970192909240723,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9986792206764221,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person24_walking_d4_0305_0395",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9998929500579834,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9708016514778137,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_handclapping_d1_0001_0104",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9942861199378967,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.996380627155304,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_handclapping_d1_0105_0208",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9993395209312439,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9958921670913696,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_handclapping_d1_0209_0340",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9988985061645508,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.995055079460144,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_handclapping_d1_0341_0418",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9984873533248901,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9884992241859436,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_handclapping_d2_0001_0124",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9958072900772095,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9474719762802124,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_handclapping_d2_0125_0210",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9952279329299927,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.58697110414505,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_handclapping_d2_0211_0364",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.803115963935852,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9869362711906433,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_handclapping_d2_0365_0485",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.988000214099884,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9895562529563904,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_handclapping_d3_0001_0106",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9974939823150635,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9853524565696716,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_handclapping_d3_0107_0188",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9907283782958984,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9504740238189697,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_handclapping_d3_0189_0323",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9918409585952759,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9882839918136597,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_handclapping_d3_0324_0438",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9959663152694702,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9008256196975708,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_handclapping_d4_0001_0126",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9905747771263123,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9917206764221191,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_handclapping_d4_0127_0284",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9951099753379822,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9909738898277283,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_handclapping_d4_0285_0374",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9987345337867737,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9862034320831299,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_handclapping_d4_0375_0500",
+    "label": "handclapping",
+    "targeted": {
+      "confidence": 0.9990288019180298,
+      "label": "handclapping",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.5266942977905273,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_handwaving_d1_0001_0120",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9576442241668701,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6811830997467041,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_handwaving_d1_0121_0280",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9870915412902832,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7541295886039734,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_handwaving_d1_0281_0360",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9909233450889587,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.5093544125556946,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_handwaving_d1_0361_0475",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9594596028327942,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8863587379455566,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_handwaving_d2_0001_0110",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9839334487915039,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8279818892478943,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_handwaving_d2_0111_0260",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.8780609369277954,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7020360231399536,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_handwaving_d2_0261_0372",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.7326611876487732,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.5812870264053345,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_handwaving_d2_0373_0484",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9989394545555115,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8621156811714172,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_handwaving_d3_0001_0130",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.997346043586731,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9675416350364685,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_handwaving_d3_0131_0300",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9983536005020142,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6019030809402466,
+      "label": "handclapping",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_handwaving_d3_0301_0384",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9815804362297058,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9847399592399597,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_handwaving_d3_0385_0510",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9997238516807556,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9893432855606079,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_handwaving_d4_0001_0118",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9998657703399658,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9732711911201477,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_handwaving_d4_0119_0274",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9995772242546082,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8829991221427917,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_handwaving_d4_0275_0358",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9962617754936218,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9899399876594543,
+      "label": "handwaving",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_handwaving_d4_0359_0480",
+    "label": "handwaving",
+    "targeted": {
+      "confidence": 0.9998654127120972,
+      "label": "handwaving",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9999469518661499,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_walking_d1_0001_0100",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999984502792358,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9999629259109497,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_walking_d1_0162_0256",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999985694885254,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9999700784683228,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_walking_d1_0300_0400",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999995231628418,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9999533891677856,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_walking_d1_0474_0572",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999984502792358,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9723821878433228,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_walking_d2_0001_0162",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9895474910736084,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9794210195541382,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_walking_d2_0192_0350",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9986886382102966,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9962661862373352,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_walking_d2_0454_0632",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9991590976715088,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9943447113037109,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_walking_d2_0640_0800",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9997332692146301,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9875405430793762,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_walking_d3_0001_0106",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9992610812187195,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9650112986564636,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_walking_d3_0132_0235",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9943302869796753,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9954856038093567,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_walking_d3_0280_0380",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9996756315231323,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9253450036048889,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_walking_d3_0410_0520",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9820215702056885,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9840023517608643,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_walking_d4_0001_0100",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9981310963630676,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9952806830406189,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_walking_d4_0178_0295",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9997571110725403,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9302098155021667,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_walking_d4_0296_0398",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9934137463569641,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9980921149253845,
+      "label": "walking",
+      "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d"
+    },
+    "clip_id": "person25_walking_d4_0488_0592",
+    "label": "walking",
+    "targeted": {
+      "confidence": 0.9999510049819946,
+      "label": "walking",
+      "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+    }
+  }
+]

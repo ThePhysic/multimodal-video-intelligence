@@ -1,0 +1,8 @@
+# Install torch==2.9.1+cu126 from PyTorch's cu126 wheel index first.
+numpy==2.2.6
+av==16.0.1
+pillow==11.3.0
+onnx==1.19.1
+onnxruntime==1.23.2
+pytest==8.4.2
+matplotlib==3.10.7

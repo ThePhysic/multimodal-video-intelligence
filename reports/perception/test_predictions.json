@@ -1,0 +1,7778 @@
+[
+  {
+    "baseline": {
+      "confidence": 0.8675426244735718,
+      "label": "handclapping"
+    },
+    "clip_id": "person02_handclapping_d1_0001_0102",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.7505653500556946,
+      "label": "handclapping"
+    },
+    "recording_id": "person02_handclapping_d1",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.9551674127578735,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6343028545379639,
+      "label": "handclapping"
+    },
+    "clip_id": "person02_handclapping_d1_0103_0216",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.7889785766601562,
+      "label": "handwaving"
+    },
+    "recording_id": "person02_handclapping_d1",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.6434912085533142,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9756067991256714,
+      "label": "handclapping"
+    },
+    "clip_id": "person02_handclapping_d1_0217_0308",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.7385010123252869,
+      "label": "handclapping"
+    },
+    "recording_id": "person02_handclapping_d1",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.7560250163078308,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9880335330963135,
+      "label": "handclapping"
+    },
+    "clip_id": "person02_handclapping_d1_0309_0398",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9199950695037842,
+      "label": "handclapping"
+    },
+    "recording_id": "person02_handclapping_d1",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.9820939898490906,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9975009560585022,
+      "label": "handclapping"
+    },
+    "clip_id": "person02_handclapping_d2_0001_0116",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9750381112098694,
+      "label": "handclapping"
+    },
+    "recording_id": "person02_handclapping_d2",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.8885244131088257,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.5866912007331848,
+      "label": "handclapping"
+    },
+    "clip_id": "person02_handclapping_d2_0117_0202",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.40164873003959656,
+      "label": "handwaving"
+    },
+    "recording_id": "person02_handclapping_d2",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.9149656295776367,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.5420988202095032,
+      "label": "handwaving"
+    },
+    "clip_id": "person02_handclapping_d2_0203_0300",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.6659907102584839,
+      "label": "handwaving"
+    },
+    "recording_id": "person02_handclapping_d2",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.384773313999176,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9660363793373108,
+      "label": "handwaving"
+    },
+    "clip_id": "person02_handclapping_d2_0301_0390",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9983972907066345,
+      "label": "handwaving"
+    },
+    "recording_id": "person02_handclapping_d2",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.9917734265327454,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8852373957633972,
+      "label": "handclapping"
+    },
+    "clip_id": "person02_handclapping_d3_0001_0092",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.6318349838256836,
+      "label": "handclapping"
+    },
+    "recording_id": "person02_handclapping_d3",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.8857361674308777,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9572013020515442,
+      "label": "handclapping"
+    },
+    "clip_id": "person02_handclapping_d3_0093_0195",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9645428657531738,
+      "label": "handclapping"
+    },
+    "recording_id": "person02_handclapping_d3",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.9971756935119629,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.915270209312439,
+      "label": "handclapping"
+    },
+    "clip_id": "person02_handclapping_d3_0196_0266",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9529467225074768,
+      "label": "handclapping"
+    },
+    "recording_id": "person02_handclapping_d3",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.9921896457672119,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.907129168510437,
+      "label": "handclapping"
+    },
+    "clip_id": "person02_handclapping_d3_0267_0385",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.8327703475952148,
+      "label": "handclapping"
+    },
+    "recording_id": "person02_handclapping_d3",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.9712060689926147,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9580773115158081,
+      "label": "handclapping"
+    },
+    "clip_id": "person02_handclapping_d4_0001_0100",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9457072019577026,
+      "label": "handclapping"
+    },
+    "recording_id": "person02_handclapping_d4",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.9485149383544922,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7811760306358337,
+      "label": "handclapping"
+    },
+    "clip_id": "person02_handclapping_d4_0101_0235",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.8817676305770874,
+      "label": "handwaving"
+    },
+    "recording_id": "person02_handclapping_d4",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.7497987747192383,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9433448314666748,
+      "label": "handclapping"
+    },
+    "clip_id": "person02_handclapping_d4_0236_0312",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9810956120491028,
+      "label": "handclapping"
+    },
+    "recording_id": "person02_handclapping_d4",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.9821398854255676,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9827540516853333,
+      "label": "handclapping"
+    },
+    "clip_id": "person02_handclapping_d4_0313_0386",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9934123158454895,
+      "label": "handclapping"
+    },
+    "recording_id": "person02_handclapping_d4",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.9876824021339417,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9538893699645996,
+      "label": "handwaving"
+    },
+    "clip_id": "person02_handwaving_d1_0001_0115",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9996790885925293,
+      "label": "handwaving"
+    },
+    "recording_id": "person02_handwaving_d1",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.9998602867126465,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9889631271362305,
+      "label": "handwaving"
+    },
+    "clip_id": "person02_handwaving_d1_0222_0298",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.99968421459198,
+      "label": "handwaving"
+    },
+    "recording_id": "person02_handwaving_d1",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.9992280006408691,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7553905844688416,
+      "label": "handwaving"
+    },
+    "clip_id": "person02_handwaving_d1_0320_0432",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.997633695602417,
+      "label": "handwaving"
+    },
+    "recording_id": "person02_handwaving_d1",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.9768334627151489,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8487994074821472,
+      "label": "handwaving"
+    },
+    "clip_id": "person02_handwaving_d1_0433_0550",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9979173541069031,
+      "label": "handwaving"
+    },
+    "recording_id": "person02_handwaving_d1",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.9942769408226013,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.823478639125824,
+      "label": "handclapping"
+    },
+    "clip_id": "person02_handwaving_d2_0001_0082",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9618071913719177,
+      "label": "handwaving"
+    },
+    "recording_id": "person02_handwaving_d2",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.786095380783081,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8656869530677795,
+      "label": "handclapping"
+    },
+    "clip_id": "person02_handwaving_d2_0083_0186",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.5028254985809326,
+      "label": "handclapping"
+    },
+    "recording_id": "person02_handwaving_d2",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.6769266724586487,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8603926301002502,
+      "label": "handwaving"
+    },
+    "clip_id": "person02_handwaving_d2_0187_0260",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.999659538269043,
+      "label": "handwaving"
+    },
+    "recording_id": "person02_handwaving_d2",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.9992333650588989,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.535166323184967,
+      "label": "handclapping"
+    },
+    "clip_id": "person02_handwaving_d2_0356_0440",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9869530200958252,
+      "label": "handwaving"
+    },
+    "recording_id": "person02_handwaving_d2",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.914496123790741,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9076781272888184,
+      "label": "handwaving"
+    },
+    "clip_id": "person02_handwaving_d3_0001_0086",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9998852014541626,
+      "label": "handwaving"
+    },
+    "recording_id": "person02_handwaving_d3",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.9999113082885742,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6951335668563843,
+      "label": "handclapping"
+    },
+    "clip_id": "person02_handwaving_d3_0087_0210",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9736562967300415,
+      "label": "handwaving"
+    },
+    "recording_id": "person02_handwaving_d3",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.993689775466919,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6116292476654053,
+      "label": "handclapping"
+    },
+    "clip_id": "person02_handwaving_d3_0211_0298",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9712474346160889,
+      "label": "handwaving"
+    },
+    "recording_id": "person02_handwaving_d3",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.9959087371826172,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8241759538650513,
+      "label": "handwaving"
+    },
+    "clip_id": "person02_handwaving_d3_0299_0360",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9940709471702576,
+      "label": "handwaving"
+    },
+    "recording_id": "person02_handwaving_d3",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.9943775534629822,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.860224187374115,
+      "label": "handwaving"
+    },
+    "clip_id": "person02_handwaving_d4_0001_0104",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9982067346572876,
+      "label": "handwaving"
+    },
+    "recording_id": "person02_handwaving_d4",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.9990678429603577,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6197594404220581,
+      "label": "handwaving"
+    },
+    "clip_id": "person02_handwaving_d4_0105_0204",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9989407658576965,
+      "label": "handwaving"
+    },
+    "recording_id": "person02_handwaving_d4",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.9985210299491882,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9662807583808899,
+      "label": "handwaving"
+    },
+    "clip_id": "person02_handwaving_d4_0205_0290",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9996824264526367,
+      "label": "handwaving"
+    },
+    "recording_id": "person02_handwaving_d4",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.9995332956314087,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.5122947096824646,
+      "label": "handclapping"
+    },
+    "clip_id": "person02_handwaving_d4_0291_0390",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9865951538085938,
+      "label": "handwaving"
+    },
+    "recording_id": "person02_handwaving_d4",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.9880837798118591,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9997209906578064,
+      "label": "walking"
+    },
+    "clip_id": "person02_walking_d1_0001_0072",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999912977218628,
+      "label": "walking"
+    },
+    "recording_id": "person02_walking_d1",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.9999793767929077,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9982553124427795,
+      "label": "walking"
+    },
+    "clip_id": "person02_walking_d1_0150_0228",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9997515082359314,
+      "label": "walking"
+    },
+    "recording_id": "person02_walking_d1",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.9998061060905457,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9997039437294006,
+      "label": "walking"
+    },
+    "clip_id": "person02_walking_d1_0230_0295",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999961853027344,
+      "label": "walking"
+    },
+    "recording_id": "person02_walking_d1",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.999984860420227,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9990741014480591,
+      "label": "walking"
+    },
+    "clip_id": "person02_walking_d1_0372_0450",
+    "label": "walking",
+    "random": {
+      "confidence": 0.999840497970581,
+      "label": "walking"
+    },
+    "recording_id": "person02_walking_d1",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.9997621178627014,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7092774510383606,
+      "label": "walking"
+    },
+    "clip_id": "person02_walking_d2_0001_0208",
+    "label": "walking",
+    "random": {
+      "confidence": 0.7602521181106567,
+      "label": "handwaving"
+    },
+    "recording_id": "person02_walking_d2",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.6160525679588318,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.743226170539856,
+      "label": "walking"
+    },
+    "clip_id": "person02_walking_d2_0292_0495",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9709398746490479,
+      "label": "walking"
+    },
+    "recording_id": "person02_walking_d2",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.956815242767334,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9419010281562805,
+      "label": "walking"
+    },
+    "clip_id": "person02_walking_d2_0660_0856",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9706506133079529,
+      "label": "walking"
+    },
+    "recording_id": "person02_walking_d2",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.9611534476280212,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.44115814566612244,
+      "label": "walking"
+    },
+    "clip_id": "person02_walking_d2_0870_1060",
+    "label": "walking",
+    "random": {
+      "confidence": 0.895394504070282,
+      "label": "walking"
+    },
+    "recording_id": "person02_walking_d2",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.8657496571540833,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9994857311248779,
+      "label": "walking"
+    },
+    "clip_id": "person02_walking_d3_0001_0086",
+    "label": "walking",
+    "random": {
+      "confidence": 0.999990701675415,
+      "label": "walking"
+    },
+    "recording_id": "person02_walking_d3",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.9999749660491943,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9995655417442322,
+      "label": "walking"
+    },
+    "clip_id": "person02_walking_d3_0172_0258",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999493360519409,
+      "label": "walking"
+    },
+    "recording_id": "person02_walking_d3",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.9999334812164307,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9993414282798767,
+      "label": "walking"
+    },
+    "clip_id": "person02_walking_d3_0280_0372",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999701976776123,
+      "label": "walking"
+    },
+    "recording_id": "person02_walking_d3",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.999956488609314,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9994094371795654,
+      "label": "walking"
+    },
+    "clip_id": "person02_walking_d3_0458_0542",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9995515942573547,
+      "label": "walking"
+    },
+    "recording_id": "person02_walking_d3",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.9995995163917542,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9987545013427734,
+      "label": "walking"
+    },
+    "clip_id": "person02_walking_d4_0001_0107",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999353885650635,
+      "label": "walking"
+    },
+    "recording_id": "person02_walking_d4",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.9995415210723877,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9940924048423767,
+      "label": "walking"
+    },
+    "clip_id": "person02_walking_d4_0120_0210",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9995670914649963,
+      "label": "walking"
+    },
+    "recording_id": "person02_walking_d4",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.999000608921051,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9998897314071655,
+      "label": "walking"
+    },
+    "clip_id": "person02_walking_d4_0236_0336",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999948740005493,
+      "label": "walking"
+    },
+    "recording_id": "person02_walking_d4",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.9999681711196899,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9832969903945923,
+      "label": "walking"
+    },
+    "clip_id": "person02_walking_d4_0362_0460",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9955660700798035,
+      "label": "walking"
+    },
+    "recording_id": "person02_walking_d4",
+    "subject": "person02",
+    "targeted": {
+      "confidence": 0.9894249439239502,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9745249152183533,
+      "label": "handclapping"
+    },
+    "clip_id": "person03_handclapping_d1_0001_0112",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9668448567390442,
+      "label": "handclapping"
+    },
+    "recording_id": "person03_handclapping_d1",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9766814708709717,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.983433723449707,
+      "label": "handclapping"
+    },
+    "clip_id": "person03_handclapping_d1_0113_0268",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9818075895309448,
+      "label": "handclapping"
+    },
+    "recording_id": "person03_handclapping_d1",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9954742789268494,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9560946226119995,
+      "label": "handclapping"
+    },
+    "clip_id": "person03_handclapping_d1_0269_0385",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9251102209091187,
+      "label": "handclapping"
+    },
+    "recording_id": "person03_handclapping_d1",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9636258482933044,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6352185010910034,
+      "label": "handclapping"
+    },
+    "clip_id": "person03_handclapping_d1_0386_0480",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.5976166129112244,
+      "label": "handwaving"
+    },
+    "recording_id": "person03_handclapping_d1",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.636427640914917,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.783608615398407,
+      "label": "handclapping"
+    },
+    "clip_id": "person03_handclapping_d2_0001_0115",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.7485349774360657,
+      "label": "handclapping"
+    },
+    "recording_id": "person03_handclapping_d2",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.932123601436615,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9963794350624084,
+      "label": "handclapping"
+    },
+    "clip_id": "person03_handclapping_d2_0116_0227",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9909964799880981,
+      "label": "handclapping"
+    },
+    "recording_id": "person03_handclapping_d2",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9469814896583557,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9630914926528931,
+      "label": "handclapping"
+    },
+    "clip_id": "person03_handclapping_d2_0228_0314",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.6581698656082153,
+      "label": "handclapping"
+    },
+    "recording_id": "person03_handclapping_d2",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.8904469609260559,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9988800883293152,
+      "label": "handclapping"
+    },
+    "clip_id": "person03_handclapping_d2_0315_0428",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9987732768058777,
+      "label": "handclapping"
+    },
+    "recording_id": "person03_handclapping_d2",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9999353885650635,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9684411287307739,
+      "label": "handclapping"
+    },
+    "clip_id": "person03_handclapping_d3_0001_0142",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9298562407493591,
+      "label": "handclapping"
+    },
+    "recording_id": "person03_handclapping_d3",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9882410168647766,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.985258162021637,
+      "label": "handclapping"
+    },
+    "clip_id": "person03_handclapping_d3_0143_0228",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9874148964881897,
+      "label": "handclapping"
+    },
+    "recording_id": "person03_handclapping_d3",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9995624423027039,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.99757319688797,
+      "label": "handclapping"
+    },
+    "clip_id": "person03_handclapping_d3_0229_0345",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9925051927566528,
+      "label": "handclapping"
+    },
+    "recording_id": "person03_handclapping_d3",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9965879917144775,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6447057127952576,
+      "label": "handclapping"
+    },
+    "clip_id": "person03_handclapping_d3_0346_0460",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.5632233023643494,
+      "label": "handclapping"
+    },
+    "recording_id": "person03_handclapping_d3",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9807623028755188,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9971223473548889,
+      "label": "handclapping"
+    },
+    "clip_id": "person03_handclapping_d4_0001_0112",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9976716637611389,
+      "label": "handclapping"
+    },
+    "recording_id": "person03_handclapping_d4",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9988683462142944,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9849947094917297,
+      "label": "handclapping"
+    },
+    "clip_id": "person03_handclapping_d4_0113_0230",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.994314968585968,
+      "label": "handclapping"
+    },
+    "recording_id": "person03_handclapping_d4",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9970748424530029,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.965628981590271,
+      "label": "handclapping"
+    },
+    "clip_id": "person03_handclapping_d4_0231_0346",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9895275235176086,
+      "label": "handclapping"
+    },
+    "recording_id": "person03_handclapping_d4",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9985783100128174,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9955664277076721,
+      "label": "handclapping"
+    },
+    "clip_id": "person03_handclapping_d4_0347_0432",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.998745322227478,
+      "label": "handclapping"
+    },
+    "recording_id": "person03_handclapping_d4",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.999711811542511,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9724846482276917,
+      "label": "handwaving"
+    },
+    "clip_id": "person03_handwaving_d1_0001_0134",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9987983703613281,
+      "label": "handwaving"
+    },
+    "recording_id": "person03_handwaving_d1",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9973479509353638,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7363576889038086,
+      "label": "handclapping"
+    },
+    "clip_id": "person03_handwaving_d1_0135_0266",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9713437557220459,
+      "label": "handwaving"
+    },
+    "recording_id": "person03_handwaving_d1",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9798884987831116,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.5893054008483887,
+      "label": "handclapping"
+    },
+    "clip_id": "person03_handwaving_d1_0267_0400",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9886391162872314,
+      "label": "handwaving"
+    },
+    "recording_id": "person03_handwaving_d1",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.988836407661438,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9260672330856323,
+      "label": "handwaving"
+    },
+    "clip_id": "person03_handwaving_d1_0401_0570",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9955493211746216,
+      "label": "handwaving"
+    },
+    "recording_id": "person03_handwaving_d1",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9975720047950745,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.5582985281944275,
+      "label": "handclapping"
+    },
+    "clip_id": "person03_handwaving_d2_0001_0130",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9570993185043335,
+      "label": "handwaving"
+    },
+    "recording_id": "person03_handwaving_d2",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.8764498233795166,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9751008152961731,
+      "label": "handwaving"
+    },
+    "clip_id": "person03_handwaving_d2_0131_0254",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9992501139640808,
+      "label": "handwaving"
+    },
+    "recording_id": "person03_handwaving_d2",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9989225268363953,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.976729691028595,
+      "label": "handwaving"
+    },
+    "clip_id": "person03_handwaving_d2_0255_0335",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9994094371795654,
+      "label": "handwaving"
+    },
+    "recording_id": "person03_handwaving_d2",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9965766072273254,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.855285108089447,
+      "label": "handwaving"
+    },
+    "clip_id": "person03_handwaving_d2_0336_0455",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9964583516120911,
+      "label": "handwaving"
+    },
+    "recording_id": "person03_handwaving_d2",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9832078218460083,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9175117611885071,
+      "label": "handwaving"
+    },
+    "clip_id": "person03_handwaving_d3_0001_0136",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9944983124732971,
+      "label": "handwaving"
+    },
+    "recording_id": "person03_handwaving_d3",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.99397873878479,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9994839429855347,
+      "label": "handwaving"
+    },
+    "clip_id": "person03_handwaving_d3_0137_0275",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.99998939037323,
+      "label": "handwaving"
+    },
+    "recording_id": "person03_handwaving_d3",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9999841451644897,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9996201992034912,
+      "label": "handwaving"
+    },
+    "clip_id": "person03_handwaving_d3_0276_0405",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.999996542930603,
+      "label": "handwaving"
+    },
+    "recording_id": "person03_handwaving_d3",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9999899864196777,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9599631428718567,
+      "label": "handwaving"
+    },
+    "clip_id": "person03_handwaving_d3_0406_0492",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9985781908035278,
+      "label": "handwaving"
+    },
+    "recording_id": "person03_handwaving_d3",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.998455286026001,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9966270923614502,
+      "label": "handwaving"
+    },
+    "clip_id": "person03_handwaving_d4_0001_0128",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9998432397842407,
+      "label": "handwaving"
+    },
+    "recording_id": "person03_handwaving_d4",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9998552799224854,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8777415752410889,
+      "label": "handwaving"
+    },
+    "clip_id": "person03_handwaving_d4_0214_0340",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9977978467941284,
+      "label": "handwaving"
+    },
+    "recording_id": "person03_handwaving_d4",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9983721375465393,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9349423050880432,
+      "label": "handwaving"
+    },
+    "clip_id": "person03_handwaving_d4_0341_0465",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9968184232711792,
+      "label": "handwaving"
+    },
+    "recording_id": "person03_handwaving_d4",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9990255832672119,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9822767376899719,
+      "label": "handwaving"
+    },
+    "clip_id": "person03_handwaving_d4_0466_0585",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9991509914398193,
+      "label": "handwaving"
+    },
+    "recording_id": "person03_handwaving_d4",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9991843104362488,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9964709281921387,
+      "label": "walking"
+    },
+    "clip_id": "person03_walking_d1_0001_0104",
+    "label": "walking",
+    "random": {
+      "confidence": 0.999876856803894,
+      "label": "walking"
+    },
+    "recording_id": "person03_walking_d1",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9997441172599792,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9940045475959778,
+      "label": "walking"
+    },
+    "clip_id": "person03_walking_d1_0228_0330",
+    "label": "walking",
+    "random": {
+      "confidence": 0.999542236328125,
+      "label": "walking"
+    },
+    "recording_id": "person03_walking_d1",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9994671940803528,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9965394735336304,
+      "label": "walking"
+    },
+    "clip_id": "person03_walking_d1_0425_0526",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999138116836548,
+      "label": "walking"
+    },
+    "recording_id": "person03_walking_d1",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9998134970664978,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9909160733222961,
+      "label": "walking"
+    },
+    "clip_id": "person03_walking_d1_0550_0640",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9989270567893982,
+      "label": "walking"
+    },
+    "recording_id": "person03_walking_d1",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9984831213951111,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8520788550376892,
+      "label": "walking"
+    },
+    "clip_id": "person03_walking_d2_0001_0226",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9854593276977539,
+      "label": "walking"
+    },
+    "recording_id": "person03_walking_d2",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9795596599578857,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7863689661026001,
+      "label": "walking"
+    },
+    "clip_id": "person03_walking_d2_0238_0468",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9708936810493469,
+      "label": "walking"
+    },
+    "recording_id": "person03_walking_d2",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9821774959564209,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7312257289886475,
+      "label": "walking"
+    },
+    "clip_id": "person03_walking_d2_0478_0685",
+    "label": "walking",
+    "random": {
+      "confidence": 0.947526216506958,
+      "label": "walking"
+    },
+    "recording_id": "person03_walking_d2",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9373035430908203,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7137706279754639,
+      "label": "walking"
+    },
+    "clip_id": "person03_walking_d2_0765_0960",
+    "label": "walking",
+    "random": {
+      "confidence": 0.8832205533981323,
+      "label": "walking"
+    },
+    "recording_id": "person03_walking_d2",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9197825193405151,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.963187038898468,
+      "label": "walking"
+    },
+    "clip_id": "person03_walking_d3_0001_0128",
+    "label": "walking",
+    "random": {
+      "confidence": 0.996944010257721,
+      "label": "walking"
+    },
+    "recording_id": "person03_walking_d3",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9905072450637817,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.997962474822998,
+      "label": "walking"
+    },
+    "clip_id": "person03_walking_d3_0754_0834",
+    "label": "walking",
+    "random": {
+      "confidence": 0.999810516834259,
+      "label": "walking"
+    },
+    "recording_id": "person03_walking_d3",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9996657371520996,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.996145486831665,
+      "label": "walking"
+    },
+    "clip_id": "person03_walking_d3_0890_0975",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9998792409896851,
+      "label": "walking"
+    },
+    "recording_id": "person03_walking_d3",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9998083710670471,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9956705570220947,
+      "label": "walking"
+    },
+    "clip_id": "person03_walking_d3_1032_1120",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9989644289016724,
+      "label": "walking"
+    },
+    "recording_id": "person03_walking_d3",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9986928105354309,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8488966226577759,
+      "label": "walking"
+    },
+    "clip_id": "person03_walking_d4_0001_0092",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9882243871688843,
+      "label": "walking"
+    },
+    "recording_id": "person03_walking_d4",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9747870564460754,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9897414445877075,
+      "label": "walking"
+    },
+    "clip_id": "person03_walking_d4_0118_0216",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9990513920783997,
+      "label": "walking"
+    },
+    "recording_id": "person03_walking_d4",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9987993240356445,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.950249969959259,
+      "label": "walking"
+    },
+    "clip_id": "person03_walking_d4_0232_0338",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9946681261062622,
+      "label": "walking"
+    },
+    "recording_id": "person03_walking_d4",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9915081262588501,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9966512322425842,
+      "label": "walking"
+    },
+    "clip_id": "person03_walking_d4_0338_0432",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9997374415397644,
+      "label": "walking"
+    },
+    "recording_id": "person03_walking_d4",
+    "subject": "person03",
+    "targeted": {
+      "confidence": 0.9994526505470276,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9630160927772522,
+      "label": "handclapping"
+    },
+    "clip_id": "person05_handclapping_d1_0001_0128",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9795002937316895,
+      "label": "handclapping"
+    },
+    "recording_id": "person05_handclapping_d1",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.9828802943229675,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9746518135070801,
+      "label": "handclapping"
+    },
+    "clip_id": "person05_handclapping_d1_0129_0220",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9665589928627014,
+      "label": "handclapping"
+    },
+    "recording_id": "person05_handclapping_d1",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.9792366027832031,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9837734699249268,
+      "label": "handclapping"
+    },
+    "clip_id": "person05_handclapping_d1_0221_0330",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9816151261329651,
+      "label": "handclapping"
+    },
+    "recording_id": "person05_handclapping_d1",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.9835109710693359,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9410766959190369,
+      "label": "handclapping"
+    },
+    "clip_id": "person05_handclapping_d1_0331_0422",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9294077754020691,
+      "label": "handclapping"
+    },
+    "recording_id": "person05_handclapping_d1",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.9257940649986267,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.707858681678772,
+      "label": "handclapping"
+    },
+    "clip_id": "person05_handclapping_d2_0001_0102",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.7725974321365356,
+      "label": "handwaving"
+    },
+    "recording_id": "person05_handclapping_d2",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.5497375726699829,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6443544626235962,
+      "label": "handwaving"
+    },
+    "clip_id": "person05_handclapping_d2_0103_0234",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9229380488395691,
+      "label": "handwaving"
+    },
+    "recording_id": "person05_handclapping_d2",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.5228897929191589,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8650798201560974,
+      "label": "handclapping"
+    },
+    "clip_id": "person05_handclapping_d2_0235_0350",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9638848304748535,
+      "label": "handwaving"
+    },
+    "recording_id": "person05_handclapping_d2",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.5710498690605164,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7831167578697205,
+      "label": "handclapping"
+    },
+    "clip_id": "person05_handclapping_d2_0351_0428",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.8123013973236084,
+      "label": "handwaving"
+    },
+    "recording_id": "person05_handclapping_d2",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.5340683460235596,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8588297963142395,
+      "label": "handclapping"
+    },
+    "clip_id": "person05_handclapping_d3_0001_0124",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.6682496070861816,
+      "label": "handclapping"
+    },
+    "recording_id": "person05_handclapping_d3",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.6752203106880188,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9937376976013184,
+      "label": "handclapping"
+    },
+    "clip_id": "person05_handclapping_d3_0125_0224",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9960293769836426,
+      "label": "handclapping"
+    },
+    "recording_id": "person05_handclapping_d3",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.995685338973999,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9619004726409912,
+      "label": "handclapping"
+    },
+    "clip_id": "person05_handclapping_d3_0225_0310",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9397196769714355,
+      "label": "handclapping"
+    },
+    "recording_id": "person05_handclapping_d3",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.9841348528862,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.992461621761322,
+      "label": "handclapping"
+    },
+    "clip_id": "person05_handclapping_d3_0311_0435",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9911817312240601,
+      "label": "handclapping"
+    },
+    "recording_id": "person05_handclapping_d3",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.9906722903251648,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.988760232925415,
+      "label": "handclapping"
+    },
+    "clip_id": "person05_handclapping_d4_0001_0100",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9906221032142639,
+      "label": "handclapping"
+    },
+    "recording_id": "person05_handclapping_d4",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.9862798452377319,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.990918755531311,
+      "label": "handclapping"
+    },
+    "clip_id": "person05_handclapping_d4_0101_0198",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9941658973693848,
+      "label": "handclapping"
+    },
+    "recording_id": "person05_handclapping_d4",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.9848446249961853,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9624930024147034,
+      "label": "handclapping"
+    },
+    "clip_id": "person05_handclapping_d4_0199_0328",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9674183130264282,
+      "label": "handclapping"
+    },
+    "recording_id": "person05_handclapping_d4",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.9610829949378967,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9868364334106445,
+      "label": "handclapping"
+    },
+    "clip_id": "person05_handclapping_d4_0329_0455",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.990545392036438,
+      "label": "handclapping"
+    },
+    "recording_id": "person05_handclapping_d4",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.9676305651664734,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8117449283599854,
+      "label": "handclapping"
+    },
+    "clip_id": "person05_handwaving_d1_0001_0140",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.7970767021179199,
+      "label": "handwaving"
+    },
+    "recording_id": "person05_handwaving_d1",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.7167974710464478,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9427456259727478,
+      "label": "handclapping"
+    },
+    "clip_id": "person05_handwaving_d1_0141_0246",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.6600228548049927,
+      "label": "handclapping"
+    },
+    "recording_id": "person05_handwaving_d1",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.8300610780715942,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9615334272384644,
+      "label": "handclapping"
+    },
+    "clip_id": "person05_handwaving_d1_0247_0352",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.8689424395561218,
+      "label": "handclapping"
+    },
+    "recording_id": "person05_handwaving_d1",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.9762937426567078,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9935352802276611,
+      "label": "handclapping"
+    },
+    "clip_id": "person05_handwaving_d1_0353_0460",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9469039440155029,
+      "label": "handclapping"
+    },
+    "recording_id": "person05_handwaving_d1",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.9918162226676941,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6714317798614502,
+      "label": "handwaving"
+    },
+    "clip_id": "person05_handwaving_d2_0001_0136",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.8877476453781128,
+      "label": "handwaving"
+    },
+    "recording_id": "person05_handwaving_d2",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.5817352533340454,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9522901773452759,
+      "label": "handclapping"
+    },
+    "clip_id": "person05_handwaving_d2_0137_0232",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.8416392207145691,
+      "label": "handclapping"
+    },
+    "recording_id": "person05_handwaving_d2",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.9366249442100525,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7931997179985046,
+      "label": "handclapping"
+    },
+    "clip_id": "person05_handwaving_d2_0233_0366",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.4930347800254822,
+      "label": "handwaving"
+    },
+    "recording_id": "person05_handwaving_d2",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.8007364273071289,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.5627198219299316,
+      "label": "handclapping"
+    },
+    "clip_id": "person05_handwaving_d2_0367_0468",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.8497456908226013,
+      "label": "handwaving"
+    },
+    "recording_id": "person05_handwaving_d2",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.8851085305213928,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.930566132068634,
+      "label": "handclapping"
+    },
+    "clip_id": "person05_handwaving_d3_0001_0128",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.7304143309593201,
+      "label": "handclapping"
+    },
+    "recording_id": "person05_handwaving_d3",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.8265564441680908,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9813337922096252,
+      "label": "handclapping"
+    },
+    "clip_id": "person05_handwaving_d3_0129_0224",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9594622254371643,
+      "label": "handclapping"
+    },
+    "recording_id": "person05_handwaving_d3",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.9864795804023743,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9866005778312683,
+      "label": "handclapping"
+    },
+    "clip_id": "person05_handwaving_d3_0225_0322",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9412267208099365,
+      "label": "handclapping"
+    },
+    "recording_id": "person05_handwaving_d3",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.9943398833274841,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9859400987625122,
+      "label": "handclapping"
+    },
+    "clip_id": "person05_handwaving_d3_0323_0452",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9633816480636597,
+      "label": "handclapping"
+    },
+    "recording_id": "person05_handwaving_d3",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.9981250166893005,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9288915991783142,
+      "label": "handclapping"
+    },
+    "clip_id": "person05_handwaving_d4_0001_0138",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.5429574847221375,
+      "label": "handclapping"
+    },
+    "recording_id": "person05_handwaving_d4",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.49958598613739014,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8885548114776611,
+      "label": "handclapping"
+    },
+    "clip_id": "person05_handwaving_d4_0139_0236",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.6639830470085144,
+      "label": "handclapping"
+    },
+    "recording_id": "person05_handwaving_d4",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.7358537912368774,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8472161889076233,
+      "label": "handclapping"
+    },
+    "clip_id": "person05_handwaving_d4_0237_0332",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.6538213491439819,
+      "label": "handclapping"
+    },
+    "recording_id": "person05_handwaving_d4",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.8258620500564575,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9400553107261658,
+      "label": "handclapping"
+    },
+    "clip_id": "person05_handwaving_d4_0333_0432",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.8336260318756104,
+      "label": "handclapping"
+    },
+    "recording_id": "person05_handwaving_d4",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.8941317200660706,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9899706244468689,
+      "label": "walking"
+    },
+    "clip_id": "person05_walking_d1_0001_0075",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9998164772987366,
+      "label": "walking"
+    },
+    "recording_id": "person05_walking_d1",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.999300479888916,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9837497472763062,
+      "label": "walking"
+    },
+    "clip_id": "person05_walking_d1_0140_0215",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9938622713088989,
+      "label": "walking"
+    },
+    "recording_id": "person05_walking_d1",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.994961142539978,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9969437718391418,
+      "label": "walking"
+    },
+    "clip_id": "person05_walking_d1_0312_0382",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999039173126221,
+      "label": "walking"
+    },
+    "recording_id": "person05_walking_d1",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.9996964931488037,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9885258674621582,
+      "label": "walking"
+    },
+    "clip_id": "person05_walking_d1_0452_0535",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9981977343559265,
+      "label": "walking"
+    },
+    "recording_id": "person05_walking_d1",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.9980806112289429,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9795581698417664,
+      "label": "walking"
+    },
+    "clip_id": "person05_walking_d2_0001_0115",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9992362260818481,
+      "label": "walking"
+    },
+    "recording_id": "person05_walking_d2",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.9987640380859375,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9601519107818604,
+      "label": "walking"
+    },
+    "clip_id": "person05_walking_d2_0208_0318",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9920733571052551,
+      "label": "walking"
+    },
+    "recording_id": "person05_walking_d2",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.9881524443626404,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9827187061309814,
+      "label": "walking"
+    },
+    "clip_id": "person05_walking_d2_0365_0480",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9993976354598999,
+      "label": "walking"
+    },
+    "recording_id": "person05_walking_d2",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.9980966448783875,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9494913816452026,
+      "label": "walking"
+    },
+    "clip_id": "person05_walking_d2_0560_0675",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9875825047492981,
+      "label": "walking"
+    },
+    "recording_id": "person05_walking_d2",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.974523663520813,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9998062252998352,
+      "label": "walking"
+    },
+    "clip_id": "person05_walking_d3_0001_0085",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999966621398926,
+      "label": "walking"
+    },
+    "recording_id": "person05_walking_d3",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.9999920129776001,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9999020099639893,
+      "label": "walking"
+    },
+    "clip_id": "person05_walking_d3_0172_0258",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999974966049194,
+      "label": "walking"
+    },
+    "recording_id": "person05_walking_d3",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.9999920129776001,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9997345805168152,
+      "label": "walking"
+    },
+    "clip_id": "person05_walking_d3_0318_0395",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999979734420776,
+      "label": "walking"
+    },
+    "recording_id": "person05_walking_d3",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.999995231628418,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9997350573539734,
+      "label": "walking"
+    },
+    "clip_id": "person05_walking_d3_0475_0552",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999951124191284,
+      "label": "walking"
+    },
+    "recording_id": "person05_walking_d3",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.9999607801437378,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9802140593528748,
+      "label": "walking"
+    },
+    "clip_id": "person05_walking_d4_0001_0102",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9975135326385498,
+      "label": "walking"
+    },
+    "recording_id": "person05_walking_d4",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.9960691928863525,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9983622431755066,
+      "label": "walking"
+    },
+    "clip_id": "person05_walking_d4_0142_0240",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999358654022217,
+      "label": "walking"
+    },
+    "recording_id": "person05_walking_d4",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.9998984336853027,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9925762414932251,
+      "label": "walking"
+    },
+    "clip_id": "person05_walking_d4_0252_0348",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9990780353546143,
+      "label": "walking"
+    },
+    "recording_id": "person05_walking_d4",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.9987528324127197,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9959086179733276,
+      "label": "walking"
+    },
+    "clip_id": "person05_walking_d4_0408_0515",
+    "label": "walking",
+    "random": {
+      "confidence": 0.999881386756897,
+      "label": "walking"
+    },
+    "recording_id": "person05_walking_d4",
+    "subject": "person05",
+    "targeted": {
+      "confidence": 0.9999047517776489,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9742110371589661,
+      "label": "handclapping"
+    },
+    "clip_id": "person06_handclapping_d1_0001_0108",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9681726694107056,
+      "label": "handclapping"
+    },
+    "recording_id": "person06_handclapping_d1",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9888618588447571,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9371088743209839,
+      "label": "handclapping"
+    },
+    "clip_id": "person06_handclapping_d1_0109_0222",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9804859161376953,
+      "label": "handclapping"
+    },
+    "recording_id": "person06_handclapping_d1",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9969465136528015,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.949277937412262,
+      "label": "handclapping"
+    },
+    "clip_id": "person06_handclapping_d1_0223_0308",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9885228872299194,
+      "label": "handclapping"
+    },
+    "recording_id": "person06_handclapping_d1",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9964383840560913,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.965934157371521,
+      "label": "handclapping"
+    },
+    "clip_id": "person06_handclapping_d1_0309_0416",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9845024943351746,
+      "label": "handclapping"
+    },
+    "recording_id": "person06_handclapping_d1",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9950526356697083,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9310480356216431,
+      "label": "handclapping"
+    },
+    "clip_id": "person06_handclapping_d2_0001_0095",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9614086747169495,
+      "label": "handclapping"
+    },
+    "recording_id": "person06_handclapping_d2",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9918864369392395,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7262237668037415,
+      "label": "handclapping"
+    },
+    "clip_id": "person06_handclapping_d2_0096_0208",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.569564163684845,
+      "label": "handwaving"
+    },
+    "recording_id": "person06_handclapping_d2",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.8689621686935425,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9925670623779297,
+      "label": "handclapping"
+    },
+    "clip_id": "person06_handclapping_d2_0276_0345",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.98119056224823,
+      "label": "handclapping"
+    },
+    "recording_id": "person06_handclapping_d2",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9882206916809082,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9968780279159546,
+      "label": "handwaving"
+    },
+    "clip_id": "person06_handclapping_d2_0355_0462",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9999746084213257,
+      "label": "handwaving"
+    },
+    "recording_id": "person06_handclapping_d2",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9999183416366577,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9564404487609863,
+      "label": "handclapping"
+    },
+    "clip_id": "person06_handclapping_d3_0001_0100",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9830831289291382,
+      "label": "handclapping"
+    },
+    "recording_id": "person06_handclapping_d3",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9802758693695068,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9794051647186279,
+      "label": "handclapping"
+    },
+    "clip_id": "person06_handclapping_d3_0101_0190",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9900416731834412,
+      "label": "handclapping"
+    },
+    "recording_id": "person06_handclapping_d3",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9951655864715576,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6646469831466675,
+      "label": "handclapping"
+    },
+    "clip_id": "person06_handclapping_d3_0191_0260",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9541260004043579,
+      "label": "handclapping"
+    },
+    "recording_id": "person06_handclapping_d3",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9860779047012329,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6560125350952148,
+      "label": "handclapping"
+    },
+    "clip_id": "person06_handclapping_d3_0261_0378",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.5679646730422974,
+      "label": "handwaving"
+    },
+    "recording_id": "person06_handclapping_d3",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9619581699371338,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9198822975158691,
+      "label": "handclapping"
+    },
+    "clip_id": "person06_handclapping_d4_0001_0088",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9609774947166443,
+      "label": "handclapping"
+    },
+    "recording_id": "person06_handclapping_d4",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9892261624336243,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.776918351650238,
+      "label": "handclapping"
+    },
+    "clip_id": "person06_handclapping_d4_0089_0196",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.8542214035987854,
+      "label": "handclapping"
+    },
+    "recording_id": "person06_handclapping_d4",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9896529316902161,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.969487190246582,
+      "label": "handclapping"
+    },
+    "clip_id": "person06_handclapping_d4_0197_0282",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9894673228263855,
+      "label": "handclapping"
+    },
+    "recording_id": "person06_handclapping_d4",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9949892163276672,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9724037051200867,
+      "label": "handclapping"
+    },
+    "clip_id": "person06_handclapping_d4_0283_0372",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.988532304763794,
+      "label": "handclapping"
+    },
+    "recording_id": "person06_handclapping_d4",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9979528188705444,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8839017748832703,
+      "label": "handwaving"
+    },
+    "clip_id": "person06_handwaving_d1_0001_0110",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9974620342254639,
+      "label": "handwaving"
+    },
+    "recording_id": "person06_handwaving_d1",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9955530762672424,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8853505849838257,
+      "label": "handclapping"
+    },
+    "clip_id": "person06_handwaving_d1_0111_0264",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.7728254795074463,
+      "label": "handwaving"
+    },
+    "recording_id": "person06_handwaving_d1",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.7271286249160767,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.5322278738021851,
+      "label": "handclapping"
+    },
+    "clip_id": "person06_handwaving_d1_0265_0382",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9754090905189514,
+      "label": "handwaving"
+    },
+    "recording_id": "person06_handwaving_d1",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9862260222434998,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6193375587463379,
+      "label": "handwaving"
+    },
+    "clip_id": "person06_handwaving_d1_0383_0460",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9393816590309143,
+      "label": "handwaving"
+    },
+    "recording_id": "person06_handwaving_d1",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9794905781745911,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6188845038414001,
+      "label": "handwaving"
+    },
+    "clip_id": "person06_handwaving_d2_0001_0140",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9609652757644653,
+      "label": "handwaving"
+    },
+    "recording_id": "person06_handwaving_d2",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9482904672622681,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9879819750785828,
+      "label": "handwaving"
+    },
+    "clip_id": "person06_handwaving_d2_0141_0238",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9986141920089722,
+      "label": "handwaving"
+    },
+    "recording_id": "person06_handwaving_d2",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9954209923744202,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8755843639373779,
+      "label": "handwaving"
+    },
+    "clip_id": "person06_handwaving_d2_0239_0372",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.963180661201477,
+      "label": "handwaving"
+    },
+    "recording_id": "person06_handwaving_d2",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9618285894393921,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9751230478286743,
+      "label": "handclapping"
+    },
+    "clip_id": "person06_handwaving_d2_0373_0478",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.4958052337169647,
+      "label": "handwaving"
+    },
+    "recording_id": "person06_handwaving_d2",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.4939223825931549,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9982213377952576,
+      "label": "handwaving"
+    },
+    "clip_id": "person06_handwaving_d3_0001_0108",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9999773502349854,
+      "label": "handwaving"
+    },
+    "recording_id": "person06_handwaving_d3",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.999969482421875,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9961638450622559,
+      "label": "handwaving"
+    },
+    "clip_id": "person06_handwaving_d3_0109_0214",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9999641180038452,
+      "label": "handwaving"
+    },
+    "recording_id": "person06_handwaving_d3",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9999494552612305,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.992394208908081,
+      "label": "handwaving"
+    },
+    "clip_id": "person06_handwaving_d3_0215_0358",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9999138116836548,
+      "label": "handwaving"
+    },
+    "recording_id": "person06_handwaving_d3",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9998434782028198,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9984392523765564,
+      "label": "handwaving"
+    },
+    "clip_id": "person06_handwaving_d3_0359_0432",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9999840259552002,
+      "label": "handwaving"
+    },
+    "recording_id": "person06_handwaving_d3",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9999232292175293,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9798449873924255,
+      "label": "handwaving"
+    },
+    "clip_id": "person06_handwaving_d4_0001_0112",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9993292093276978,
+      "label": "handwaving"
+    },
+    "recording_id": "person06_handwaving_d4",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9995130300521851,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9959546327590942,
+      "label": "handwaving"
+    },
+    "clip_id": "person06_handwaving_d4_0113_0256",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.999808132648468,
+      "label": "handwaving"
+    },
+    "recording_id": "person06_handwaving_d4",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9999254941940308,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9969581365585327,
+      "label": "handwaving"
+    },
+    "clip_id": "person06_handwaving_d4_0257_0359",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9999567270278931,
+      "label": "handwaving"
+    },
+    "recording_id": "person06_handwaving_d4",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9999606609344482,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9911252856254578,
+      "label": "handwaving"
+    },
+    "clip_id": "person06_handwaving_d4_0360_0430",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9998123049736023,
+      "label": "handwaving"
+    },
+    "recording_id": "person06_handwaving_d4",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.999790608882904,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9980712532997131,
+      "label": "walking"
+    },
+    "clip_id": "person06_walking_d1_0001_0072",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999524354934692,
+      "label": "walking"
+    },
+    "recording_id": "person06_walking_d1",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9999123811721802,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9983059167861938,
+      "label": "walking"
+    },
+    "clip_id": "person06_walking_d1_0126_0192",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999271631240845,
+      "label": "walking"
+    },
+    "recording_id": "person06_walking_d1",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9999303817749023,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9979645013809204,
+      "label": "walking"
+    },
+    "clip_id": "person06_walking_d1_0240_0308",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999573230743408,
+      "label": "walking"
+    },
+    "recording_id": "person06_walking_d1",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9999481439590454,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9983116388320923,
+      "label": "walking"
+    },
+    "clip_id": "person06_walking_d1_0350_0420",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999234676361084,
+      "label": "walking"
+    },
+    "recording_id": "person06_walking_d1",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.999866247177124,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9946233034133911,
+      "label": "walking"
+    },
+    "clip_id": "person06_walking_d2_0001_0180",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9996534585952759,
+      "label": "walking"
+    },
+    "recording_id": "person06_walking_d2",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9996330738067627,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9967795014381409,
+      "label": "walking"
+    },
+    "clip_id": "person06_walking_d2_0243_0390",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9997965693473816,
+      "label": "walking"
+    },
+    "recording_id": "person06_walking_d2",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9997246861457825,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9974331259727478,
+      "label": "walking"
+    },
+    "clip_id": "person06_walking_d2_0528_0668",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999128580093384,
+      "label": "walking"
+    },
+    "recording_id": "person06_walking_d2",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9998179078102112,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9975409507751465,
+      "label": "walking"
+    },
+    "clip_id": "person06_walking_d2_0732_0868",
+    "label": "walking",
+    "random": {
+      "confidence": 0.999645471572876,
+      "label": "walking"
+    },
+    "recording_id": "person06_walking_d2",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9996026158332825,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.999525785446167,
+      "label": "walking"
+    },
+    "clip_id": "person06_walking_d3_0001_0068",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999959468841553,
+      "label": "walking"
+    },
+    "recording_id": "person06_walking_d3",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9999854564666748,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9996415376663208,
+      "label": "walking"
+    },
+    "clip_id": "person06_walking_d3_0102_0166",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999562501907349,
+      "label": "walking"
+    },
+    "recording_id": "person06_walking_d3",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9999452829360962,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9989504218101501,
+      "label": "walking"
+    },
+    "clip_id": "person06_walking_d3_0238_0306",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999815225601196,
+      "label": "walking"
+    },
+    "recording_id": "person06_walking_d3",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9999654293060303,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9990878105163574,
+      "label": "walking"
+    },
+    "clip_id": "person06_walking_d3_0340_0408",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999275207519531,
+      "label": "walking"
+    },
+    "recording_id": "person06_walking_d3",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9999344348907471,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9919965863227844,
+      "label": "walking"
+    },
+    "clip_id": "person06_walking_d4_0001_0100",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9997100234031677,
+      "label": "walking"
+    },
+    "recording_id": "person06_walking_d4",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9993591904640198,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9920833110809326,
+      "label": "walking"
+    },
+    "clip_id": "person06_walking_d4_0132_0230",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9992125034332275,
+      "label": "walking"
+    },
+    "recording_id": "person06_walking_d4",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9986730813980103,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9887472987174988,
+      "label": "walking"
+    },
+    "clip_id": "person06_walking_d4_0240_0332",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9997382760047913,
+      "label": "walking"
+    },
+    "recording_id": "person06_walking_d4",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9985743761062622,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9955690503120422,
+      "label": "walking"
+    },
+    "clip_id": "person06_walking_d4_0382_0478",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9997062087059021,
+      "label": "walking"
+    },
+    "recording_id": "person06_walking_d4",
+    "subject": "person06",
+    "targeted": {
+      "confidence": 0.9991692304611206,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9528480172157288,
+      "label": "handclapping"
+    },
+    "clip_id": "person07_handclapping_d1_0001_0128",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9811559915542603,
+      "label": "handclapping"
+    },
+    "recording_id": "person07_handclapping_d1",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.9974230527877808,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9798213243484497,
+      "label": "handclapping"
+    },
+    "clip_id": "person07_handclapping_d1_0129_0220",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9917080998420715,
+      "label": "handclapping"
+    },
+    "recording_id": "person07_handclapping_d1",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.9967353940010071,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.949394941329956,
+      "label": "handclapping"
+    },
+    "clip_id": "person07_handclapping_d1_0221_0346",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9830257296562195,
+      "label": "handclapping"
+    },
+    "recording_id": "person07_handclapping_d1",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.9949110150337219,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9323159456253052,
+      "label": "handclapping"
+    },
+    "clip_id": "person07_handclapping_d1_0347_0446",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.985521137714386,
+      "label": "handclapping"
+    },
+    "recording_id": "person07_handclapping_d1",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.9905863404273987,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6612327098846436,
+      "label": "handclapping"
+    },
+    "clip_id": "person07_handclapping_d2_0001_0102",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.7310347557067871,
+      "label": "handclapping"
+    },
+    "recording_id": "person07_handclapping_d2",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.9075273275375366,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9910309314727783,
+      "label": "handclapping"
+    },
+    "clip_id": "person07_handclapping_d2_0103_0248",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9731001853942871,
+      "label": "handclapping"
+    },
+    "recording_id": "person07_handclapping_d2",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.9907451868057251,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9856510758399963,
+      "label": "handclapping"
+    },
+    "clip_id": "person07_handclapping_d2_0249_0368",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9646120667457581,
+      "label": "handclapping"
+    },
+    "recording_id": "person07_handclapping_d2",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.9455373883247375,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9093580842018127,
+      "label": "handclapping"
+    },
+    "clip_id": "person07_handclapping_d2_0369_0518",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9739688634872437,
+      "label": "handclapping"
+    },
+    "recording_id": "person07_handclapping_d2",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.9998385906219482,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9429032802581787,
+      "label": "handclapping"
+    },
+    "clip_id": "person07_handclapping_d3_0001_0132",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.984150767326355,
+      "label": "handclapping"
+    },
+    "recording_id": "person07_handclapping_d3",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.9981733560562134,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9552677273750305,
+      "label": "handclapping"
+    },
+    "clip_id": "person07_handclapping_d3_0133_0233",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9769310355186462,
+      "label": "handclapping"
+    },
+    "recording_id": "person07_handclapping_d3",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.994550883769989,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8215316534042358,
+      "label": "handclapping"
+    },
+    "clip_id": "person07_handclapping_d3_0234_0332",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9336990118026733,
+      "label": "handclapping"
+    },
+    "recording_id": "person07_handclapping_d3",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.9827468395233154,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9062798619270325,
+      "label": "handclapping"
+    },
+    "clip_id": "person07_handclapping_d3_0333_0500",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.5680896043777466,
+      "label": "handclapping"
+    },
+    "recording_id": "person07_handclapping_d3",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.9115282893180847,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9903554916381836,
+      "label": "handclapping"
+    },
+    "clip_id": "person07_handclapping_d4_0001_0158",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.997211754322052,
+      "label": "handclapping"
+    },
+    "recording_id": "person07_handclapping_d4",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.9985448122024536,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.980651319026947,
+      "label": "handclapping"
+    },
+    "clip_id": "person07_handclapping_d4_0159_0268",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9976363182067871,
+      "label": "handclapping"
+    },
+    "recording_id": "person07_handclapping_d4",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.9988521337509155,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9812598824501038,
+      "label": "handclapping"
+    },
+    "clip_id": "person07_handclapping_d4_0269_0405",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9933411478996277,
+      "label": "handclapping"
+    },
+    "recording_id": "person07_handclapping_d4",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.995997428894043,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9776871800422668,
+      "label": "handclapping"
+    },
+    "clip_id": "person07_handclapping_d4_0406_0550",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9895703792572021,
+      "label": "handclapping"
+    },
+    "recording_id": "person07_handclapping_d4",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.991364598274231,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9682965874671936,
+      "label": "handwaving"
+    },
+    "clip_id": "person07_handwaving_d1_0001_0226",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9980680346488953,
+      "label": "handwaving"
+    },
+    "recording_id": "person07_handwaving_d1",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.9981510043144226,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7601380348205566,
+      "label": "handwaving"
+    },
+    "clip_id": "person07_handwaving_d1_0227_0375",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9670926332473755,
+      "label": "handwaving"
+    },
+    "recording_id": "person07_handwaving_d1",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.9784933924674988,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9062726497650146,
+      "label": "handwaving"
+    },
+    "clip_id": "person07_handwaving_d1_0376_0614",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9906007051467896,
+      "label": "handwaving"
+    },
+    "recording_id": "person07_handwaving_d1",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.9838868975639343,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6519585251808167,
+      "label": "handwaving"
+    },
+    "clip_id": "person07_handwaving_d1_0615_0782",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9697117805480957,
+      "label": "handwaving"
+    },
+    "recording_id": "person07_handwaving_d1",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.9582817554473877,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9839837551116943,
+      "label": "handwaving"
+    },
+    "clip_id": "person07_handwaving_d2_0001_0204",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9998539686203003,
+      "label": "handwaving"
+    },
+    "recording_id": "person07_handwaving_d2",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.9996699094772339,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9975758194923401,
+      "label": "handwaving"
+    },
+    "clip_id": "person07_handwaving_d2_0205_0422",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9999618530273438,
+      "label": "handwaving"
+    },
+    "recording_id": "person07_handwaving_d2",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.998980700969696,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.988297164440155,
+      "label": "handwaving"
+    },
+    "clip_id": "person07_handwaving_d2_0423_0590",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9998711347579956,
+      "label": "handwaving"
+    },
+    "recording_id": "person07_handwaving_d2",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.9991173148155212,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9956276416778564,
+      "label": "handwaving"
+    },
+    "clip_id": "person07_handwaving_d2_0591_0752",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9998019337654114,
+      "label": "handwaving"
+    },
+    "recording_id": "person07_handwaving_d2",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.9988295435905457,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9521158337593079,
+      "label": "handwaving"
+    },
+    "clip_id": "person07_handwaving_d3_0001_0150",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9997325539588928,
+      "label": "handwaving"
+    },
+    "recording_id": "person07_handwaving_d3",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.9986055493354797,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9968137145042419,
+      "label": "handwaving"
+    },
+    "clip_id": "person07_handwaving_d3_0151_0316",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9998701810836792,
+      "label": "handwaving"
+    },
+    "recording_id": "person07_handwaving_d3",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.9998579025268555,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7532294988632202,
+      "label": "handclapping"
+    },
+    "clip_id": "person07_handwaving_d3_0317_0428",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.8055134415626526,
+      "label": "handwaving"
+    },
+    "recording_id": "person07_handwaving_d3",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.695466935634613,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9988828301429749,
+      "label": "handwaving"
+    },
+    "clip_id": "person07_handwaving_d3_0429_0595",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9999526739120483,
+      "label": "handwaving"
+    },
+    "recording_id": "person07_handwaving_d3",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.9999442100524902,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8915854096412659,
+      "label": "handwaving"
+    },
+    "clip_id": "person07_handwaving_d4_0001_0216",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9899325370788574,
+      "label": "handwaving"
+    },
+    "recording_id": "person07_handwaving_d4",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.9847399592399597,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8762571811676025,
+      "label": "handwaving"
+    },
+    "clip_id": "person07_handwaving_d4_0217_0404",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9792815446853638,
+      "label": "handwaving"
+    },
+    "recording_id": "person07_handwaving_d4",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.991355836391449,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.739618718624115,
+      "label": "handwaving"
+    },
+    "clip_id": "person07_handwaving_d4_0405_0585",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9710500240325928,
+      "label": "handwaving"
+    },
+    "recording_id": "person07_handwaving_d4",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.934007465839386,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6580262184143066,
+      "label": "handwaving"
+    },
+    "clip_id": "person07_handwaving_d4_0586_0780",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9158076047897339,
+      "label": "handwaving"
+    },
+    "recording_id": "person07_handwaving_d4",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.9308262467384338,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9998089671134949,
+      "label": "walking"
+    },
+    "clip_id": "person07_walking_d1_0001_0064",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999984502792358,
+      "label": "walking"
+    },
+    "recording_id": "person07_walking_d1",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.9999964237213135,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9998273253440857,
+      "label": "walking"
+    },
+    "clip_id": "person07_walking_d1_0148_0215",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999889135360718,
+      "label": "walking"
+    },
+    "recording_id": "person07_walking_d1",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.9999622106552124,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9998644590377808,
+      "label": "walking"
+    },
+    "clip_id": "person07_walking_d1_0288_0350",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999986886978149,
+      "label": "walking"
+    },
+    "recording_id": "person07_walking_d1",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.9999945163726807,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.999968409538269,
+      "label": "walking"
+    },
+    "clip_id": "person07_walking_d1_0412_0475",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999988079071045,
+      "label": "walking"
+    },
+    "recording_id": "person07_walking_d1",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.9999983310699463,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9948331117630005,
+      "label": "walking"
+    },
+    "clip_id": "person07_walking_d2_0001_0098",
+    "label": "walking",
+    "random": {
+      "confidence": 0.998786985874176,
+      "label": "walking"
+    },
+    "recording_id": "person07_walking_d2",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.9986194372177124,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9909225106239319,
+      "label": "walking"
+    },
+    "clip_id": "person07_walking_d2_0186_0284",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9996984004974365,
+      "label": "walking"
+    },
+    "recording_id": "person07_walking_d2",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.9992654919624329,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9962252378463745,
+      "label": "walking"
+    },
+    "clip_id": "person07_walking_d2_0342_0448",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9994698166847229,
+      "label": "walking"
+    },
+    "recording_id": "person07_walking_d2",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.9991543292999268,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9934792518615723,
+      "label": "walking"
+    },
+    "clip_id": "person07_walking_d2_0528_0636",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9997376799583435,
+      "label": "walking"
+    },
+    "recording_id": "person07_walking_d2",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.9994766116142273,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9982799291610718,
+      "label": "walking"
+    },
+    "clip_id": "person07_walking_d3_0001_0088",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999327659606934,
+      "label": "walking"
+    },
+    "recording_id": "person07_walking_d3",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.9999088048934937,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9995269775390625,
+      "label": "walking"
+    },
+    "clip_id": "person07_walking_d3_0112_0194",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999492168426514,
+      "label": "walking"
+    },
+    "recording_id": "person07_walking_d3",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.9999071359634399,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9991492033004761,
+      "label": "walking"
+    },
+    "clip_id": "person07_walking_d3_0298_0386",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999755620956421,
+      "label": "walking"
+    },
+    "recording_id": "person07_walking_d3",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.9999244213104248,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9997268319129944,
+      "label": "walking"
+    },
+    "clip_id": "person07_walking_d3_0414_0495",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999555349349976,
+      "label": "walking"
+    },
+    "recording_id": "person07_walking_d3",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.9999011754989624,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9885677099227905,
+      "label": "walking"
+    },
+    "clip_id": "person07_walking_d4_0001_0110",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9997506737709045,
+      "label": "walking"
+    },
+    "recording_id": "person07_walking_d4",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.9989872574806213,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9959338307380676,
+      "label": "walking"
+    },
+    "clip_id": "person07_walking_d4_0164_0250",
+    "label": "walking",
+    "random": {
+      "confidence": 0.998028576374054,
+      "label": "walking"
+    },
+    "recording_id": "person07_walking_d4",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.997958779335022,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.912484347820282,
+      "label": "walking"
+    },
+    "clip_id": "person07_walking_d4_0296_0386",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9984762072563171,
+      "label": "walking"
+    },
+    "recording_id": "person07_walking_d4",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.9951609969139099,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9964082837104797,
+      "label": "walking"
+    },
+    "clip_id": "person07_walking_d4_0442_0550",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9994404911994934,
+      "label": "walking"
+    },
+    "recording_id": "person07_walking_d4",
+    "subject": "person07",
+    "targeted": {
+      "confidence": 0.998805046081543,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9676143527030945,
+      "label": "handclapping"
+    },
+    "clip_id": "person08_handclapping_d1_0001_0108",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9679117202758789,
+      "label": "handclapping"
+    },
+    "recording_id": "person08_handclapping_d1",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.9858443737030029,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.986344575881958,
+      "label": "handclapping"
+    },
+    "clip_id": "person08_handclapping_d1_0109_0190",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9941717982292175,
+      "label": "handclapping"
+    },
+    "recording_id": "person08_handclapping_d1",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.9944082498550415,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9895106554031372,
+      "label": "handclapping"
+    },
+    "clip_id": "person08_handclapping_d1_0191_0296",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9946088790893555,
+      "label": "handclapping"
+    },
+    "recording_id": "person08_handclapping_d1",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.9969624876976013,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9879316687583923,
+      "label": "handclapping"
+    },
+    "clip_id": "person08_handclapping_d1_0349_0458",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9928096532821655,
+      "label": "handclapping"
+    },
+    "recording_id": "person08_handclapping_d1",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.9953566193580627,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9949847459793091,
+      "label": "handclapping"
+    },
+    "clip_id": "person08_handclapping_d2_0001_0108",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9930088520050049,
+      "label": "handclapping"
+    },
+    "recording_id": "person08_handclapping_d2",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.9922153353691101,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9729069471359253,
+      "label": "handclapping"
+    },
+    "clip_id": "person08_handclapping_d2_0109_0181",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9439964294433594,
+      "label": "handclapping"
+    },
+    "recording_id": "person08_handclapping_d2",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.9760802984237671,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9222586154937744,
+      "label": "handclapping"
+    },
+    "clip_id": "person08_handclapping_d2_0182_0308",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.7376771569252014,
+      "label": "handclapping"
+    },
+    "recording_id": "person08_handclapping_d2",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.9472519755363464,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9925130605697632,
+      "label": "handclapping"
+    },
+    "clip_id": "person08_handclapping_d2_0309_0386",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9948766827583313,
+      "label": "handclapping"
+    },
+    "recording_id": "person08_handclapping_d2",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.9971504807472229,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9772762656211853,
+      "label": "handclapping"
+    },
+    "clip_id": "person08_handclapping_d3_0001_0100",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9699798822402954,
+      "label": "handclapping"
+    },
+    "recording_id": "person08_handclapping_d3",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.9836382865905762,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6995505094528198,
+      "label": "handclapping"
+    },
+    "clip_id": "person08_handclapping_d3_0101_0162",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.6818214058876038,
+      "label": "handclapping"
+    },
+    "recording_id": "person08_handclapping_d3",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.9491878747940063,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9854670763015747,
+      "label": "handclapping"
+    },
+    "clip_id": "person08_handclapping_d3_0210_0314",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9820169806480408,
+      "label": "handclapping"
+    },
+    "recording_id": "person08_handclapping_d3",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.994415283203125,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8858639597892761,
+      "label": "handclapping"
+    },
+    "clip_id": "person08_handclapping_d3_0315_0442",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.5020858645439148,
+      "label": "handwaving"
+    },
+    "recording_id": "person08_handclapping_d3",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.9543591737747192,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9912781119346619,
+      "label": "handclapping"
+    },
+    "clip_id": "person08_handclapping_d4_0001_0100",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9951861500740051,
+      "label": "handclapping"
+    },
+    "recording_id": "person08_handclapping_d4",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.996044397354126,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9700229167938232,
+      "label": "handclapping"
+    },
+    "clip_id": "person08_handclapping_d4_0101_0232",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9475836157798767,
+      "label": "handclapping"
+    },
+    "recording_id": "person08_handclapping_d4",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.9616188406944275,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9683526158332825,
+      "label": "handclapping"
+    },
+    "clip_id": "person08_handclapping_d4_0233_0340",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9818021655082703,
+      "label": "handclapping"
+    },
+    "recording_id": "person08_handclapping_d4",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.9876278638839722,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9906812310218811,
+      "label": "handclapping"
+    },
+    "clip_id": "person08_handclapping_d4_0341_0416",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9962522387504578,
+      "label": "handclapping"
+    },
+    "recording_id": "person08_handclapping_d4",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.9973506927490234,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.925923228263855,
+      "label": "handclapping"
+    },
+    "clip_id": "person08_handwaving_d1_0001_0118",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.5541142821311951,
+      "label": "handclapping"
+    },
+    "recording_id": "person08_handwaving_d1",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.5226161479949951,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9567646384239197,
+      "label": "handclapping"
+    },
+    "clip_id": "person08_handwaving_d1_0119_0242",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.6388131976127625,
+      "label": "handclapping"
+    },
+    "recording_id": "person08_handwaving_d1",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.627307116985321,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9382311105728149,
+      "label": "handclapping"
+    },
+    "clip_id": "person08_handwaving_d1_0243_0322",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.7202049493789673,
+      "label": "handclapping"
+    },
+    "recording_id": "person08_handwaving_d1",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.6898937225341797,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9497964382171631,
+      "label": "handclapping"
+    },
+    "clip_id": "person08_handwaving_d1_0323_0502",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9101080894470215,
+      "label": "handclapping"
+    },
+    "recording_id": "person08_handwaving_d1",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.8905158042907715,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8965235948562622,
+      "label": "handclapping"
+    },
+    "clip_id": "person08_handwaving_d2_0001_0108",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.6968877911567688,
+      "label": "handclapping"
+    },
+    "recording_id": "person08_handwaving_d2",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.6431811451911926,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8682208061218262,
+      "label": "handclapping"
+    },
+    "clip_id": "person08_handwaving_d2_0109_0216",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.6853419542312622,
+      "label": "handwaving"
+    },
+    "recording_id": "person08_handwaving_d2",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.6713986992835999,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9066532850265503,
+      "label": "handclapping"
+    },
+    "clip_id": "person08_handwaving_d2_0217_0358",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.8055724501609802,
+      "label": "handclapping"
+    },
+    "recording_id": "person08_handwaving_d2",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.8249893188476562,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9055851101875305,
+      "label": "handclapping"
+    },
+    "clip_id": "person08_handwaving_d2_0359_0430",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.7172757983207703,
+      "label": "handclapping"
+    },
+    "recording_id": "person08_handwaving_d2",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.7586669921875,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8049787878990173,
+      "label": "handwaving"
+    },
+    "clip_id": "person08_handwaving_d3_0001_0116",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9936182498931885,
+      "label": "handwaving"
+    },
+    "recording_id": "person08_handwaving_d3",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.990688681602478,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.5867252349853516,
+      "label": "handwaving"
+    },
+    "clip_id": "person08_handwaving_d3_0117_0240",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9008628726005554,
+      "label": "handwaving"
+    },
+    "recording_id": "person08_handwaving_d3",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.764523446559906,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.5886074900627136,
+      "label": "handwaving"
+    },
+    "clip_id": "person08_handwaving_d3_0340_0500",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9965047836303711,
+      "label": "handwaving"
+    },
+    "recording_id": "person08_handwaving_d3",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.9899898767471313,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.96323162317276,
+      "label": "handwaving"
+    },
+    "clip_id": "person08_handwaving_d3_0501_0575",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9996674060821533,
+      "label": "handwaving"
+    },
+    "recording_id": "person08_handwaving_d3",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.9988946318626404,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7613781094551086,
+      "label": "handclapping"
+    },
+    "clip_id": "person08_handwaving_d4_0001_0116",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.6308490633964539,
+      "label": "handwaving"
+    },
+    "recording_id": "person08_handwaving_d4",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.8456111550331116,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7210309505462646,
+      "label": "handclapping"
+    },
+    "clip_id": "person08_handwaving_d4_0117_0230",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.732593297958374,
+      "label": "handwaving"
+    },
+    "recording_id": "person08_handwaving_d4",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.9478924870491028,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7714151740074158,
+      "label": "handclapping"
+    },
+    "clip_id": "person08_handwaving_d4_0231_0398",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.6233519911766052,
+      "label": "handwaving"
+    },
+    "recording_id": "person08_handwaving_d4",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.8953356146812439,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7715688943862915,
+      "label": "handclapping"
+    },
+    "clip_id": "person08_handwaving_d4_0399_0478",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.5128177404403687,
+      "label": "handclapping"
+    },
+    "recording_id": "person08_handwaving_d4",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.48631495237350464,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9955354928970337,
+      "label": "walking"
+    },
+    "clip_id": "person08_walking_d1_0001_0078",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9998157620429993,
+      "label": "walking"
+    },
+    "recording_id": "person08_walking_d1",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.999393105506897,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9898866415023804,
+      "label": "walking"
+    },
+    "clip_id": "person08_walking_d1_0185_0258",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9987200498580933,
+      "label": "walking"
+    },
+    "recording_id": "person08_walking_d1",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.9987269043922424,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9979830980300903,
+      "label": "walking"
+    },
+    "clip_id": "person08_walking_d1_0326_0398",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999312162399292,
+      "label": "walking"
+    },
+    "recording_id": "person08_walking_d1",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.9998506307601929,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9851433634757996,
+      "label": "walking"
+    },
+    "clip_id": "person08_walking_d1_0478_0552",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9977737069129944,
+      "label": "walking"
+    },
+    "recording_id": "person08_walking_d1",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.9981575608253479,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7334288358688354,
+      "label": "walking"
+    },
+    "clip_id": "person08_walking_d2_0001_0128",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9776621460914612,
+      "label": "walking"
+    },
+    "recording_id": "person08_walking_d2",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.9765580296516418,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6970699429512024,
+      "label": "walking"
+    },
+    "clip_id": "person08_walking_d2_0200_0330",
+    "label": "walking",
+    "random": {
+      "confidence": 0.904492199420929,
+      "label": "walking"
+    },
+    "recording_id": "person08_walking_d2",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.917178213596344,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8427004814147949,
+      "label": "walking"
+    },
+    "clip_id": "person08_walking_d2_0408_0542",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9893456101417542,
+      "label": "walking"
+    },
+    "recording_id": "person08_walking_d2",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.9895315170288086,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7698090672492981,
+      "label": "walking"
+    },
+    "clip_id": "person08_walking_d2_0622_0750",
+    "label": "walking",
+    "random": {
+      "confidence": 0.94675213098526,
+      "label": "walking"
+    },
+    "recording_id": "person08_walking_d2",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.9427120089530945,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9998760223388672,
+      "label": "walking"
+    },
+    "clip_id": "person08_walking_d3_0001_0085",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999986886978149,
+      "label": "walking"
+    },
+    "recording_id": "person08_walking_d3",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.9999953508377075,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9997554421424866,
+      "label": "walking"
+    },
+    "clip_id": "person08_walking_d3_0180_0255",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999620914459229,
+      "label": "walking"
+    },
+    "recording_id": "person08_walking_d3",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.9999599456787109,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9998195767402649,
+      "label": "walking"
+    },
+    "clip_id": "person08_walking_d3_0340_0428",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999940395355225,
+      "label": "walking"
+    },
+    "recording_id": "person08_walking_d3",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.999984860420227,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9999221563339233,
+      "label": "walking"
+    },
+    "clip_id": "person08_walking_d3_0502_0585",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999936819076538,
+      "label": "walking"
+    },
+    "recording_id": "person08_walking_d3",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.9999918937683105,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9716942310333252,
+      "label": "walking"
+    },
+    "clip_id": "person08_walking_d4_0001_0132",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9920791983604431,
+      "label": "walking"
+    },
+    "recording_id": "person08_walking_d4",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.9901581406593323,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9957564473152161,
+      "label": "walking"
+    },
+    "clip_id": "person08_walking_d4_0190_0308",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9996870756149292,
+      "label": "walking"
+    },
+    "recording_id": "person08_walking_d4",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.99959796667099,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9865966439247131,
+      "label": "walking"
+    },
+    "clip_id": "person08_walking_d4_0338_0448",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9985729455947876,
+      "label": "walking"
+    },
+    "recording_id": "person08_walking_d4",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.9968223571777344,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9946212768554688,
+      "label": "walking"
+    },
+    "clip_id": "person08_walking_d4_0500_0625",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9996516704559326,
+      "label": "walking"
+    },
+    "recording_id": "person08_walking_d4",
+    "subject": "person08",
+    "targeted": {
+      "confidence": 0.9997649788856506,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9861896634101868,
+      "label": "handclapping"
+    },
+    "clip_id": "person09_handclapping_d1_0001_0092",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9957619309425354,
+      "label": "handclapping"
+    },
+    "recording_id": "person09_handclapping_d1",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.9996230602264404,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9944250583648682,
+      "label": "handclapping"
+    },
+    "clip_id": "person09_handclapping_d1_0093_0188",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9954558610916138,
+      "label": "handclapping"
+    },
+    "recording_id": "person09_handclapping_d1",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.9989666938781738,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9663918614387512,
+      "label": "handclapping"
+    },
+    "clip_id": "person09_handclapping_d1_0189_0308",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9885687828063965,
+      "label": "handclapping"
+    },
+    "recording_id": "person09_handclapping_d1",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.9985206723213196,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9503676295280457,
+      "label": "handclapping"
+    },
+    "clip_id": "person09_handclapping_d1_0309_0382",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.911446213722229,
+      "label": "handclapping"
+    },
+    "recording_id": "person09_handclapping_d1",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.9972833395004272,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9959145188331604,
+      "label": "handclapping"
+    },
+    "clip_id": "person09_handclapping_d2_0001_0090",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9936710596084595,
+      "label": "handclapping"
+    },
+    "recording_id": "person09_handclapping_d2",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.9983670115470886,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9961308240890503,
+      "label": "handclapping"
+    },
+    "clip_id": "person09_handclapping_d2_0091_0161",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9850569367408752,
+      "label": "handclapping"
+    },
+    "recording_id": "person09_handclapping_d2",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.9964002370834351,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9823145866394043,
+      "label": "handclapping"
+    },
+    "clip_id": "person09_handclapping_d2_0162_0232",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9667809009552002,
+      "label": "handclapping"
+    },
+    "recording_id": "person09_handclapping_d2",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.998485267162323,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.770912230014801,
+      "label": "handclapping"
+    },
+    "clip_id": "person09_handclapping_d2_0233_0358",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.6269658207893372,
+      "label": "handclapping"
+    },
+    "recording_id": "person09_handclapping_d2",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.9928263425827026,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9921491146087646,
+      "label": "handclapping"
+    },
+    "clip_id": "person09_handclapping_d3_0001_0085",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9952186942100525,
+      "label": "handclapping"
+    },
+    "recording_id": "person09_handclapping_d3",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.9981348514556885,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9573909640312195,
+      "label": "handclapping"
+    },
+    "clip_id": "person09_handclapping_d3_0086_0195",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.8375679850578308,
+      "label": "handclapping"
+    },
+    "recording_id": "person09_handclapping_d3",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.9845426678657532,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9971575736999512,
+      "label": "handclapping"
+    },
+    "clip_id": "person09_handclapping_d3_0196_0264",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9948424696922302,
+      "label": "handclapping"
+    },
+    "recording_id": "person09_handclapping_d3",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.9995518326759338,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9447851181030273,
+      "label": "handclapping"
+    },
+    "clip_id": "person09_handclapping_d3_0265_0356",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.8986791372299194,
+      "label": "handclapping"
+    },
+    "recording_id": "person09_handclapping_d3",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.9460896849632263,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9929306507110596,
+      "label": "handclapping"
+    },
+    "clip_id": "person09_handclapping_d4_0001_0090",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.996411144733429,
+      "label": "handclapping"
+    },
+    "recording_id": "person09_handclapping_d4",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.9978746175765991,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.994021475315094,
+      "label": "handclapping"
+    },
+    "clip_id": "person09_handclapping_d4_0091_0178",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9948086738586426,
+      "label": "handclapping"
+    },
+    "recording_id": "person09_handclapping_d4",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.9966474175453186,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9768104553222656,
+      "label": "handclapping"
+    },
+    "clip_id": "person09_handclapping_d4_0179_0296",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9834908843040466,
+      "label": "handclapping"
+    },
+    "recording_id": "person09_handclapping_d4",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.973872184753418,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9920086860656738,
+      "label": "handclapping"
+    },
+    "clip_id": "person09_handclapping_d4_0297_0390",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9932875037193298,
+      "label": "handclapping"
+    },
+    "recording_id": "person09_handclapping_d4",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.9947655200958252,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9662011861801147,
+      "label": "handwaving"
+    },
+    "clip_id": "person09_handwaving_d1_0001_0108",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.999659538269043,
+      "label": "handwaving"
+    },
+    "recording_id": "person09_handwaving_d1",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.9998154044151306,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9252750873565674,
+      "label": "handwaving"
+    },
+    "clip_id": "person09_handwaving_d1_0109_0222",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9986756443977356,
+      "label": "handwaving"
+    },
+    "recording_id": "person09_handwaving_d1",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.9994668364524841,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9431986808776855,
+      "label": "handwaving"
+    },
+    "clip_id": "person09_handwaving_d1_0223_0372",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9991889595985413,
+      "label": "handwaving"
+    },
+    "recording_id": "person09_handwaving_d1",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.9994865655899048,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6222289204597473,
+      "label": "handwaving"
+    },
+    "clip_id": "person09_handwaving_d1_0373_0450",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9912524819374084,
+      "label": "handwaving"
+    },
+    "recording_id": "person09_handwaving_d1",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.9740455746650696,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9814466238021851,
+      "label": "handclapping"
+    },
+    "clip_id": "person09_handwaving_d2_0001_0108",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.5055006146430969,
+      "label": "handclapping"
+    },
+    "recording_id": "person09_handwaving_d2",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.7187435030937195,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.98940509557724,
+      "label": "handclapping"
+    },
+    "clip_id": "person09_handwaving_d2_0109_0238",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.760009765625,
+      "label": "handclapping"
+    },
+    "recording_id": "person09_handwaving_d2",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.6128235459327698,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8415920734405518,
+      "label": "handclapping"
+    },
+    "clip_id": "person09_handwaving_d2_0239_0340",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.5360745191574097,
+      "label": "handclapping"
+    },
+    "recording_id": "person09_handwaving_d2",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.913219690322876,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6637862324714661,
+      "label": "handclapping"
+    },
+    "clip_id": "person09_handwaving_d2_0341_0446",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9910026788711548,
+      "label": "handwaving"
+    },
+    "recording_id": "person09_handwaving_d2",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.9750750660896301,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.704696774482727,
+      "label": "handwaving"
+    },
+    "clip_id": "person09_handwaving_d3_0001_0092",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9965946078300476,
+      "label": "handwaving"
+    },
+    "recording_id": "person09_handwaving_d3",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.9957232475280762,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7736445665359497,
+      "label": "handwaving"
+    },
+    "clip_id": "person09_handwaving_d3_0093_0188",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9985219836235046,
+      "label": "handwaving"
+    },
+    "recording_id": "person09_handwaving_d3",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.9980940222740173,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.5826911926269531,
+      "label": "handclapping"
+    },
+    "clip_id": "person09_handwaving_d3_0189_0312",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9571391940116882,
+      "label": "handwaving"
+    },
+    "recording_id": "person09_handwaving_d3",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.9469059705734253,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7670434713363647,
+      "label": "handclapping"
+    },
+    "clip_id": "person09_handwaving_d3_0313_0408",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9675483107566833,
+      "label": "handwaving"
+    },
+    "recording_id": "person09_handwaving_d3",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.9783938527107239,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7976825833320618,
+      "label": "handclapping"
+    },
+    "clip_id": "person09_handwaving_d4_0001_0097",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.6773011684417725,
+      "label": "handwaving"
+    },
+    "recording_id": "person09_handwaving_d4",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.8593524098396301,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6859821677207947,
+      "label": "handclapping"
+    },
+    "clip_id": "person09_handwaving_d4_0098_0202",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.6086947917938232,
+      "label": "handwaving"
+    },
+    "recording_id": "person09_handwaving_d4",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.8772775530815125,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6104835271835327,
+      "label": "handclapping"
+    },
+    "clip_id": "person09_handwaving_d4_0203_0270",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.5600171089172363,
+      "label": "handwaving"
+    },
+    "recording_id": "person09_handwaving_d4",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.6132240295410156,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.760842502117157,
+      "label": "handclapping"
+    },
+    "clip_id": "person09_handwaving_d4_0271_0405",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.6205666065216064,
+      "label": "handwaving"
+    },
+    "recording_id": "person09_handwaving_d4",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.7202974557876587,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9997962117195129,
+      "label": "walking"
+    },
+    "clip_id": "person09_walking_d1_0001_0065",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999967813491821,
+      "label": "walking"
+    },
+    "recording_id": "person09_walking_d1",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.9999741315841675,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9980631470680237,
+      "label": "walking"
+    },
+    "clip_id": "person09_walking_d1_0208_0275",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9988460540771484,
+      "label": "walking"
+    },
+    "recording_id": "person09_walking_d1",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.998873770236969,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9991340041160583,
+      "label": "walking"
+    },
+    "clip_id": "person09_walking_d1_0390_0460",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999626874923706,
+      "label": "walking"
+    },
+    "recording_id": "person09_walking_d1",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.9999051094055176,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9998063445091248,
+      "label": "walking"
+    },
+    "clip_id": "person09_walking_d1_0618_0685",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999709129333496,
+      "label": "walking"
+    },
+    "recording_id": "person09_walking_d1",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.9999709129333496,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9234530925750732,
+      "label": "walking"
+    },
+    "clip_id": "person09_walking_d2_0001_0106",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9528247117996216,
+      "label": "walking"
+    },
+    "recording_id": "person09_walking_d2",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.9517134428024292,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.916825532913208,
+      "label": "walking"
+    },
+    "clip_id": "person09_walking_d2_0250_0368",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9956220984458923,
+      "label": "walking"
+    },
+    "recording_id": "person09_walking_d2",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.9931302666664124,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9815318584442139,
+      "label": "walking"
+    },
+    "clip_id": "person09_walking_d2_0425_0544",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9956015348434448,
+      "label": "walking"
+    },
+    "recording_id": "person09_walking_d2",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.9903399348258972,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.937953531742096,
+      "label": "walking"
+    },
+    "clip_id": "person09_walking_d2_0686_0805",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9966664910316467,
+      "label": "walking"
+    },
+    "recording_id": "person09_walking_d2",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.9919482469558716,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9973924160003662,
+      "label": "walking"
+    },
+    "clip_id": "person09_walking_d3_0001_0064",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9998687505722046,
+      "label": "walking"
+    },
+    "recording_id": "person09_walking_d3",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.9998335838317871,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9989991784095764,
+      "label": "walking"
+    },
+    "clip_id": "person09_walking_d3_0195_0256",
+    "label": "walking",
+    "random": {
+      "confidence": 0.999836802482605,
+      "label": "walking"
+    },
+    "recording_id": "person09_walking_d3",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.9997641444206238,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9992297887802124,
+      "label": "walking"
+    },
+    "clip_id": "person09_walking_d3_0375_0442",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999725818634033,
+      "label": "walking"
+    },
+    "recording_id": "person09_walking_d3",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.9999417066574097,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9991322159767151,
+      "label": "walking"
+    },
+    "clip_id": "person09_walking_d3_0576_0640",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999526739120483,
+      "label": "walking"
+    },
+    "recording_id": "person09_walking_d3",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.9998798370361328,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9973424077033997,
+      "label": "walking"
+    },
+    "clip_id": "person09_walking_d4_0001_0090",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9998623132705688,
+      "label": "walking"
+    },
+    "recording_id": "person09_walking_d4",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.9994710087776184,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9978840947151184,
+      "label": "walking"
+    },
+    "clip_id": "person09_walking_d4_0118_0208",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999816417694092,
+      "label": "walking"
+    },
+    "recording_id": "person09_walking_d4",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.9999127388000488,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9897676110267639,
+      "label": "walking"
+    },
+    "clip_id": "person09_walking_d4_0218_0302",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9990654587745667,
+      "label": "walking"
+    },
+    "recording_id": "person09_walking_d4",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.9960434436798096,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9981433153152466,
+      "label": "walking"
+    },
+    "clip_id": "person09_walking_d4_0334_0422",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999784231185913,
+      "label": "walking"
+    },
+    "recording_id": "person09_walking_d4",
+    "subject": "person09",
+    "targeted": {
+      "confidence": 0.9998841285705566,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9917003512382507,
+      "label": "handclapping"
+    },
+    "clip_id": "person10_handclapping_d1_0001_0108",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.993474543094635,
+      "label": "handclapping"
+    },
+    "recording_id": "person10_handclapping_d1",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.9946179986000061,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9940090179443359,
+      "label": "handclapping"
+    },
+    "clip_id": "person10_handclapping_d1_0109_0200",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9943575263023376,
+      "label": "handclapping"
+    },
+    "recording_id": "person10_handclapping_d1",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.9944683313369751,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9872374534606934,
+      "label": "handclapping"
+    },
+    "clip_id": "person10_handclapping_d1_0201_0260",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9941515326499939,
+      "label": "handclapping"
+    },
+    "recording_id": "person10_handclapping_d1",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.9971827268600464,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9907622933387756,
+      "label": "handclapping"
+    },
+    "clip_id": "person10_handclapping_d1_0261_0284",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9945659637451172,
+      "label": "handclapping"
+    },
+    "recording_id": "person10_handclapping_d1",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.9962239265441895,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9572845697402954,
+      "label": "handclapping"
+    },
+    "clip_id": "person10_handclapping_d2_0001_0064",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.7992943525314331,
+      "label": "handclapping"
+    },
+    "recording_id": "person10_handclapping_d2",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.9093076586723328,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9977473616600037,
+      "label": "handclapping"
+    },
+    "clip_id": "person10_handclapping_d2_0065_0162",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9971863627433777,
+      "label": "handclapping"
+    },
+    "recording_id": "person10_handclapping_d2",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.9983932375907898,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.5963566303253174,
+      "label": "handclapping"
+    },
+    "clip_id": "person10_handclapping_d2_0163_0255",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.6199818253517151,
+      "label": "handwaving"
+    },
+    "recording_id": "person10_handclapping_d2",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.6069751381874084,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8700979948043823,
+      "label": "handclapping"
+    },
+    "clip_id": "person10_handclapping_d2_0256_0359",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.6745268106460571,
+      "label": "handwaving"
+    },
+    "recording_id": "person10_handclapping_d2",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.615362286567688,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.5728158354759216,
+      "label": "handclapping"
+    },
+    "clip_id": "person10_handclapping_d3_0001_0108",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.5820664763450623,
+      "label": "handwaving"
+    },
+    "recording_id": "person10_handclapping_d3",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.7641024589538574,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9789471626281738,
+      "label": "handclapping"
+    },
+    "clip_id": "person10_handclapping_d3_0109_0202",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9849336743354797,
+      "label": "handclapping"
+    },
+    "recording_id": "person10_handclapping_d3",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.9836069345474243,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9811999201774597,
+      "label": "handclapping"
+    },
+    "clip_id": "person10_handclapping_d3_0203_0308",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9098703861236572,
+      "label": "handclapping"
+    },
+    "recording_id": "person10_handclapping_d3",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.8874320983886719,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9883334636688232,
+      "label": "handclapping"
+    },
+    "clip_id": "person10_handclapping_d3_0309_0395",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.990656852722168,
+      "label": "handclapping"
+    },
+    "recording_id": "person10_handclapping_d3",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.9784456491470337,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9903690218925476,
+      "label": "handclapping"
+    },
+    "clip_id": "person10_handclapping_d4_0001_0092",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9902787804603577,
+      "label": "handclapping"
+    },
+    "recording_id": "person10_handclapping_d4",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.9854927659034729,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9924397468566895,
+      "label": "handclapping"
+    },
+    "clip_id": "person10_handclapping_d4_0093_0182",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9955474138259888,
+      "label": "handclapping"
+    },
+    "recording_id": "person10_handclapping_d4",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.9872495532035828,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9946507811546326,
+      "label": "handclapping"
+    },
+    "clip_id": "person10_handclapping_d4_0183_0257",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9935994148254395,
+      "label": "handclapping"
+    },
+    "recording_id": "person10_handclapping_d4",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.994917631149292,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9912765026092529,
+      "label": "handclapping"
+    },
+    "clip_id": "person10_handclapping_d4_0258_0336",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9923323392868042,
+      "label": "handclapping"
+    },
+    "recording_id": "person10_handclapping_d4",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.9782050251960754,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9962612986564636,
+      "label": "handwaving"
+    },
+    "clip_id": "person10_handwaving_d1_0001_0122",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9999755620956421,
+      "label": "handwaving"
+    },
+    "recording_id": "person10_handwaving_d1",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.9999743700027466,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9821402430534363,
+      "label": "handwaving"
+    },
+    "clip_id": "person10_handwaving_d1_0123_0242",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9998606443405151,
+      "label": "handwaving"
+    },
+    "recording_id": "person10_handwaving_d1",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.9997005462646484,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9942734837532043,
+      "label": "handwaving"
+    },
+    "clip_id": "person10_handwaving_d1_0243_0402",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9999765157699585,
+      "label": "handwaving"
+    },
+    "recording_id": "person10_handwaving_d1",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.9999884366989136,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9971917271614075,
+      "label": "handwaving"
+    },
+    "clip_id": "person10_handwaving_d1_0403_0524",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.999977707862854,
+      "label": "handwaving"
+    },
+    "recording_id": "person10_handwaving_d1",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.999893069267273,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9823601245880127,
+      "label": "handwaving"
+    },
+    "clip_id": "person10_handwaving_d2_0001_0098",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9986171722412109,
+      "label": "handwaving"
+    },
+    "recording_id": "person10_handwaving_d2",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.9993972778320312,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9907267093658447,
+      "label": "handwaving"
+    },
+    "clip_id": "person10_handwaving_d2_0099_0216",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9999366998672485,
+      "label": "handwaving"
+    },
+    "recording_id": "person10_handwaving_d2",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.9999316930770874,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9105172157287598,
+      "label": "handwaving"
+    },
+    "clip_id": "person10_handwaving_d2_0217_0370",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.992355465888977,
+      "label": "handwaving"
+    },
+    "recording_id": "person10_handwaving_d2",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.9962857961654663,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.972299337387085,
+      "label": "handwaving"
+    },
+    "clip_id": "person10_handwaving_d2_0371_0525",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9993226528167725,
+      "label": "handwaving"
+    },
+    "recording_id": "person10_handwaving_d2",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.9995633959770203,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9995900988578796,
+      "label": "handwaving"
+    },
+    "clip_id": "person10_handwaving_d3_0001_0110",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9999886751174927,
+      "label": "handwaving"
+    },
+    "recording_id": "person10_handwaving_d3",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.9999860525131226,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9998371601104736,
+      "label": "handwaving"
+    },
+    "clip_id": "person10_handwaving_d3_0111_0265",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9999985694885254,
+      "label": "handwaving"
+    },
+    "recording_id": "person10_handwaving_d3",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.9999963045120239,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9996451139450073,
+      "label": "handwaving"
+    },
+    "clip_id": "person10_handwaving_d3_0266_0395",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9999980926513672,
+      "label": "handwaving"
+    },
+    "recording_id": "person10_handwaving_d3",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.9999957084655762,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9996681213378906,
+      "label": "handwaving"
+    },
+    "clip_id": "person10_handwaving_d3_0396_0518",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9999988079071045,
+      "label": "handwaving"
+    },
+    "recording_id": "person10_handwaving_d3",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.9999969005584717,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.914840817451477,
+      "label": "handwaving"
+    },
+    "clip_id": "person10_handwaving_d4_0001_0142",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9995304346084595,
+      "label": "handwaving"
+    },
+    "recording_id": "person10_handwaving_d4",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.9995077848434448,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9903990030288696,
+      "label": "handwaving"
+    },
+    "clip_id": "person10_handwaving_d4_0143_0255",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9995571970939636,
+      "label": "handwaving"
+    },
+    "recording_id": "person10_handwaving_d4",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.9995174407958984,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9937878251075745,
+      "label": "handwaving"
+    },
+    "clip_id": "person10_handwaving_d4_0256_0375",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9993849992752075,
+      "label": "handwaving"
+    },
+    "recording_id": "person10_handwaving_d4",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.9997480511665344,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9831362366676331,
+      "label": "handwaving"
+    },
+    "clip_id": "person10_handwaving_d4_0376_0532",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9984954595565796,
+      "label": "handwaving"
+    },
+    "recording_id": "person10_handwaving_d4",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.9994298815727234,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9979978203773499,
+      "label": "walking"
+    },
+    "clip_id": "person10_walking_d1_0001_0085",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999510049819946,
+      "label": "walking"
+    },
+    "recording_id": "person10_walking_d1",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.9998743534088135,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9952521324157715,
+      "label": "walking"
+    },
+    "clip_id": "person10_walking_d1_0215_0302",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9989612102508545,
+      "label": "walking"
+    },
+    "recording_id": "person10_walking_d1",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.9981449842453003,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.995631217956543,
+      "label": "walking"
+    },
+    "clip_id": "person10_walking_d1_0375_0455",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9998774528503418,
+      "label": "walking"
+    },
+    "recording_id": "person10_walking_d1",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.9994874000549316,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9977587461471558,
+      "label": "walking"
+    },
+    "clip_id": "person10_walking_d1_0572_0655",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999048709869385,
+      "label": "walking"
+    },
+    "recording_id": "person10_walking_d1",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.9998716115951538,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.5869978070259094,
+      "label": "handclapping"
+    },
+    "clip_id": "person10_walking_d2_0001_0190",
+    "label": "walking",
+    "random": {
+      "confidence": 0.8496638536453247,
+      "label": "walking"
+    },
+    "recording_id": "person10_walking_d2",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.6921725869178772,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6010739207267761,
+      "label": "walking"
+    },
+    "clip_id": "person10_walking_d2_0335_0524",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9413841962814331,
+      "label": "walking"
+    },
+    "recording_id": "person10_walking_d2",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.9540808796882629,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7222425937652588,
+      "label": "handclapping"
+    },
+    "clip_id": "person10_walking_d2_0585_0762",
+    "label": "walking",
+    "random": {
+      "confidence": 0.5980145335197449,
+      "label": "walking"
+    },
+    "recording_id": "person10_walking_d2",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.5645567178726196,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8133085370063782,
+      "label": "walking"
+    },
+    "clip_id": "person10_walking_d2_0900_1092",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9708296656608582,
+      "label": "walking"
+    },
+    "recording_id": "person10_walking_d2",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.9787472486495972,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9988619089126587,
+      "label": "walking"
+    },
+    "clip_id": "person10_walking_d3_0001_0080",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999595880508423,
+      "label": "walking"
+    },
+    "recording_id": "person10_walking_d3",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.9999257326126099,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9976264834403992,
+      "label": "walking"
+    },
+    "clip_id": "person10_walking_d3_0215_0295",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9998717308044434,
+      "label": "walking"
+    },
+    "recording_id": "person10_walking_d3",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.9999034404754639,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9942464232444763,
+      "label": "walking"
+    },
+    "clip_id": "person10_walking_d3_0330_0405",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9997556805610657,
+      "label": "walking"
+    },
+    "recording_id": "person10_walking_d3",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.9995978474617004,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9994742274284363,
+      "label": "walking"
+    },
+    "clip_id": "person10_walking_d3_0535_0615",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999691247940063,
+      "label": "walking"
+    },
+    "recording_id": "person10_walking_d3",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.999984860420227,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9795129895210266,
+      "label": "walking"
+    },
+    "clip_id": "person10_walking_d4_0001_0095",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9979795813560486,
+      "label": "walking"
+    },
+    "recording_id": "person10_walking_d4",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.9965080618858337,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9899319410324097,
+      "label": "walking"
+    },
+    "clip_id": "person10_walking_d4_0162_0270",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9990077614784241,
+      "label": "walking"
+    },
+    "recording_id": "person10_walking_d4",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.998728334903717,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7711295485496521,
+      "label": "walking"
+    },
+    "clip_id": "person10_walking_d4_0271_0375",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9802612066268921,
+      "label": "walking"
+    },
+    "recording_id": "person10_walking_d4",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.9837815761566162,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9953581690788269,
+      "label": "walking"
+    },
+    "clip_id": "person10_walking_d4_0435_0544",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9995511174201965,
+      "label": "walking"
+    },
+    "recording_id": "person10_walking_d4",
+    "subject": "person10",
+    "targeted": {
+      "confidence": 0.9997299313545227,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9326271414756775,
+      "label": "handclapping"
+    },
+    "clip_id": "person22_handclapping_d1_0001_0102",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9387335777282715,
+      "label": "handclapping"
+    },
+    "recording_id": "person22_handclapping_d1",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.9855437278747559,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.988121747970581,
+      "label": "handclapping"
+    },
+    "clip_id": "person22_handclapping_d1_0103_0178",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9832924008369446,
+      "label": "handclapping"
+    },
+    "recording_id": "person22_handclapping_d1",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.9898195862770081,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9843913316726685,
+      "label": "handclapping"
+    },
+    "clip_id": "person22_handclapping_d1_0179_0250",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9777341485023499,
+      "label": "handclapping"
+    },
+    "recording_id": "person22_handclapping_d1",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.9929165840148926,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9531452059745789,
+      "label": "handclapping"
+    },
+    "clip_id": "person22_handclapping_d1_0251_0344",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.928977370262146,
+      "label": "handclapping"
+    },
+    "recording_id": "person22_handclapping_d1",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.9723899960517883,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.4535335898399353,
+      "label": "handclapping"
+    },
+    "clip_id": "person22_handclapping_d2_0001_0115",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.6747726798057556,
+      "label": "handwaving"
+    },
+    "recording_id": "person22_handclapping_d2",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.5071521997451782,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9982324242591858,
+      "label": "handclapping"
+    },
+    "clip_id": "person22_handclapping_d2_0116_0228",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.914230227470398,
+      "label": "handclapping"
+    },
+    "recording_id": "person22_handclapping_d2",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.9162474274635315,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6193321943283081,
+      "label": "handwaving"
+    },
+    "clip_id": "person22_handclapping_d2_0229_0338",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.8301653861999512,
+      "label": "handwaving"
+    },
+    "recording_id": "person22_handclapping_d2",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.5219001173973083,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9466195106506348,
+      "label": "handclapping"
+    },
+    "clip_id": "person22_handclapping_d2_0339_0471",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.6364319324493408,
+      "label": "handwaving"
+    },
+    "recording_id": "person22_handclapping_d2",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.9301863312721252,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7436009049415588,
+      "label": "handwaving"
+    },
+    "clip_id": "person22_handclapping_d3_0001_0090",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.7245880365371704,
+      "label": "handwaving"
+    },
+    "recording_id": "person22_handclapping_d3",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.6757094860076904,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8289188146591187,
+      "label": "handwaving"
+    },
+    "clip_id": "person22_handclapping_d3_0091_0180",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.8403138518333435,
+      "label": "handwaving"
+    },
+    "recording_id": "person22_handclapping_d3",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.5172334313392639,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9400410652160645,
+      "label": "handclapping"
+    },
+    "clip_id": "person22_handclapping_d3_0181_0300",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9130898118019104,
+      "label": "handclapping"
+    },
+    "recording_id": "person22_handclapping_d3",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.9642267823219299,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.5996291637420654,
+      "label": "handclapping"
+    },
+    "clip_id": "person22_handclapping_d3_0301_0422",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.6746633648872375,
+      "label": "handwaving"
+    },
+    "recording_id": "person22_handclapping_d3",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.8044904470443726,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.882250964641571,
+      "label": "handclapping"
+    },
+    "clip_id": "person22_handclapping_d4_0001_0122",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.7216138243675232,
+      "label": "handclapping"
+    },
+    "recording_id": "person22_handclapping_d4",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.9067718386650085,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9533449411392212,
+      "label": "handclapping"
+    },
+    "clip_id": "person22_handclapping_d4_0123_0224",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.978380024433136,
+      "label": "handclapping"
+    },
+    "recording_id": "person22_handclapping_d4",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.9771843552589417,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6044657230377197,
+      "label": "handclapping"
+    },
+    "clip_id": "person22_handclapping_d4_0225_0346",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.5843029022216797,
+      "label": "handwaving"
+    },
+    "recording_id": "person22_handclapping_d4",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.7559254765510559,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.971004843711853,
+      "label": "handclapping"
+    },
+    "clip_id": "person22_handclapping_d4_0347_0440",
+    "label": "handclapping",
+    "random": {
+      "confidence": 0.9824854135513306,
+      "label": "handclapping"
+    },
+    "recording_id": "person22_handclapping_d4",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.9913614392280579,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8759555220603943,
+      "label": "handclapping"
+    },
+    "clip_id": "person22_handwaving_d1_0001_0128",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.8993755578994751,
+      "label": "handwaving"
+    },
+    "recording_id": "person22_handwaving_d1",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.8575174808502197,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6285544037818909,
+      "label": "handwaving"
+    },
+    "clip_id": "person22_handwaving_d1_0129_0258",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.894321620464325,
+      "label": "handwaving"
+    },
+    "recording_id": "person22_handwaving_d1",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.8970142602920532,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.5311161875724792,
+      "label": "handclapping"
+    },
+    "clip_id": "person22_handwaving_d1_0259_0440",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9635746479034424,
+      "label": "handwaving"
+    },
+    "recording_id": "person22_handwaving_d1",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.9836509823799133,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.5000864863395691,
+      "label": "handclapping"
+    },
+    "clip_id": "person22_handwaving_d1_0441_0525",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.8958635926246643,
+      "label": "handwaving"
+    },
+    "recording_id": "person22_handwaving_d1",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.9636521935462952,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9831007719039917,
+      "label": "handclapping"
+    },
+    "clip_id": "person22_handwaving_d2_0001_0175",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.5026180148124695,
+      "label": "handclapping"
+    },
+    "recording_id": "person22_handwaving_d2",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.6683303117752075,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.5555899143218994,
+      "label": "handwaving"
+    },
+    "clip_id": "person22_handwaving_d2_0176_0260",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9250481128692627,
+      "label": "handwaving"
+    },
+    "recording_id": "person22_handwaving_d2",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.9335001707077026,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9977667331695557,
+      "label": "handclapping"
+    },
+    "clip_id": "person22_handwaving_d2_0261_0392",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9560291767120361,
+      "label": "handclapping"
+    },
+    "recording_id": "person22_handwaving_d2",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.9662522673606873,
+      "label": "handclapping"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9859732389450073,
+      "label": "handclapping"
+    },
+    "clip_id": "person22_handwaving_d2_0393_0528",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.5575522184371948,
+      "label": "handclapping"
+    },
+    "recording_id": "person22_handwaving_d2",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.6549757719039917,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7153987288475037,
+      "label": "handwaving"
+    },
+    "clip_id": "person22_handwaving_d3_0001_0088",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9778321385383606,
+      "label": "handwaving"
+    },
+    "recording_id": "person22_handwaving_d3",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.9895251989364624,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8936895728111267,
+      "label": "handwaving"
+    },
+    "clip_id": "person22_handwaving_d3_0089_0176",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9882369637489319,
+      "label": "handwaving"
+    },
+    "recording_id": "person22_handwaving_d3",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.992797315120697,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9975383281707764,
+      "label": "handwaving"
+    },
+    "clip_id": "person22_handwaving_d3_0224_0355",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9999779462814331,
+      "label": "handwaving"
+    },
+    "recording_id": "person22_handwaving_d3",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.9999403953552246,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9149548411369324,
+      "label": "handwaving"
+    },
+    "clip_id": "person22_handwaving_d3_0356_0486",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9996778964996338,
+      "label": "handwaving"
+    },
+    "recording_id": "person22_handwaving_d3",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.9993228912353516,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9514964818954468,
+      "label": "handwaving"
+    },
+    "clip_id": "person22_handwaving_d4_0001_0155",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9989414811134338,
+      "label": "handwaving"
+    },
+    "recording_id": "person22_handwaving_d4",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.9988880753517151,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9515777826309204,
+      "label": "handwaving"
+    },
+    "clip_id": "person22_handwaving_d4_0156_0292",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.999350368976593,
+      "label": "handwaving"
+    },
+    "recording_id": "person22_handwaving_d4",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.998954176902771,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7594259977340698,
+      "label": "handwaving"
+    },
+    "clip_id": "person22_handwaving_d4_0293_0382",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9737532734870911,
+      "label": "handwaving"
+    },
+    "recording_id": "person22_handwaving_d4",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.9677901864051819,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9705103039741516,
+      "label": "handwaving"
+    },
+    "clip_id": "person22_handwaving_d4_0383_0512",
+    "label": "handwaving",
+    "random": {
+      "confidence": 0.9995102882385254,
+      "label": "handwaving"
+    },
+    "recording_id": "person22_handwaving_d4",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.9993482232093811,
+      "label": "handwaving"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.8607985377311707,
+      "label": "walking"
+    },
+    "clip_id": "person22_walking_d1_0001_0102",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9876086711883545,
+      "label": "walking"
+    },
+    "recording_id": "person22_walking_d1",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.9863757491111755,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9205938577651978,
+      "label": "walking"
+    },
+    "clip_id": "person22_walking_d1_0202_0310",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9913293123245239,
+      "label": "walking"
+    },
+    "recording_id": "person22_walking_d1",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.9829506278038025,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9849041700363159,
+      "label": "walking"
+    },
+    "clip_id": "person22_walking_d1_0372_0468",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9995561242103577,
+      "label": "walking"
+    },
+    "recording_id": "person22_walking_d1",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.9979224801063538,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9418968558311462,
+      "label": "walking"
+    },
+    "clip_id": "person22_walking_d1_0586_0700",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9855740666389465,
+      "label": "walking"
+    },
+    "recording_id": "person22_walking_d1",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.9719298481941223,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6453964710235596,
+      "label": "walking"
+    },
+    "clip_id": "person22_walking_d2_0001_0152",
+    "label": "walking",
+    "random": {
+      "confidence": 0.8393325209617615,
+      "label": "walking"
+    },
+    "recording_id": "person22_walking_d2",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.822028636932373,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.5621635317802429,
+      "label": "handclapping"
+    },
+    "clip_id": "person22_walking_d2_0225_0375",
+    "label": "walking",
+    "random": {
+      "confidence": 0.8811202049255371,
+      "label": "walking"
+    },
+    "recording_id": "person22_walking_d2",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.8542227149009705,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.6013944149017334,
+      "label": "walking"
+    },
+    "clip_id": "person22_walking_d2_0465_0618",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9438076615333557,
+      "label": "walking"
+    },
+    "recording_id": "person22_walking_d2",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.8988859057426453,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.4752807915210724,
+      "label": "walking"
+    },
+    "clip_id": "person22_walking_d2_0760_0920",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9387033581733704,
+      "label": "walking"
+    },
+    "recording_id": "person22_walking_d2",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.7780081629753113,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9335105419158936,
+      "label": "walking"
+    },
+    "clip_id": "person22_walking_d3_0001_0100",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9955320358276367,
+      "label": "walking"
+    },
+    "recording_id": "person22_walking_d3",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.9668633341789246,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7605136632919312,
+      "label": "walking"
+    },
+    "clip_id": "person22_walking_d3_0258_0350",
+    "label": "walking",
+    "random": {
+      "confidence": 0.8947184085845947,
+      "label": "walking"
+    },
+    "recording_id": "person22_walking_d3",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.9532232880592346,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9589918851852417,
+      "label": "walking"
+    },
+    "clip_id": "person22_walking_d3_0495_0580",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9927154183387756,
+      "label": "walking"
+    },
+    "recording_id": "person22_walking_d3",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.9494309425354004,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.7958248853683472,
+      "label": "walking"
+    },
+    "clip_id": "person22_walking_d3_0720_0815",
+    "label": "walking",
+    "random": {
+      "confidence": 0.8687331676483154,
+      "label": "walking"
+    },
+    "recording_id": "person22_walking_d3",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.9496444463729858,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9596522450447083,
+      "label": "walking"
+    },
+    "clip_id": "person22_walking_d4_0001_0110",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9954187870025635,
+      "label": "walking"
+    },
+    "recording_id": "person22_walking_d4",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.9976902008056641,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9995749592781067,
+      "label": "walking"
+    },
+    "clip_id": "person22_walking_d4_0130_0248",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999709129333496,
+      "label": "walking"
+    },
+    "recording_id": "person22_walking_d4",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.9999816417694092,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9847211241722107,
+      "label": "walking"
+    },
+    "clip_id": "person22_walking_d4_0252_0372",
+    "label": "walking",
+    "random": {
+      "confidence": 0.997633695602417,
+      "label": "walking"
+    },
+    "recording_id": "person22_walking_d4",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.9971504807472229,
+      "label": "walking"
+    }
+  },
+  {
+    "baseline": {
+      "confidence": 0.9978221654891968,
+      "label": "walking"
+    },
+    "clip_id": "person22_walking_d4_0412_0540",
+    "label": "walking",
+    "random": {
+      "confidence": 0.9999028444290161,
+      "label": "walking"
+    },
+    "recording_id": "person22_walking_d4",
+    "subject": "person22",
+    "targeted": {
+      "confidence": 0.9999595880508423,
+      "label": "walking"
+    }
+  }
+]

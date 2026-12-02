@@ -1,0 +1,166 @@
+{
+  "batch_size": 32,
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "epochs": 3,
+  "medians_including_setup_samples_per_second": {
+    "False": 61.24827449547369,
+    "True": 98.16750220483691
+  },
+  "python": "3.12.16",
+  "runs": [
+    {
+      "host_array_cache": false,
+      "including_setup_samples_per_second": 49.338707559655255,
+      "loss": [
+        {
+          "epoch": 1,
+          "loss": 0.906912854922715
+        },
+        {
+          "epoch": 2,
+          "loss": 0.5432566981161794
+        },
+        {
+          "epoch": 3,
+          "loss": 0.4244478287235383
+        }
+      ],
+      "optimization_seconds": 7.483276389000821,
+      "peak_torch_cuda_allocated_bytes": 94042624,
+      "repeat": 0,
+      "resident_rgb_tensor_bytes": 0,
+      "samples_per_second": 74.5662689701222,
+      "setup_seconds": 3.82630238999991,
+      "validation_accuracy": 0.7135416666666666
+    },
+    {
+      "host_array_cache": true,
+      "including_setup_samples_per_second": 101.00136181985845,
+      "loss": [
+        {
+          "epoch": 1,
+          "loss": 0.906912854922715
+        },
+        {
+          "epoch": 2,
+          "loss": 0.5432566981161794
+        },
+        {
+          "epoch": 3,
+          "loss": 0.4244478287235383
+        }
+      ],
+      "optimization_seconds": 0.31997281499934616,
+      "peak_torch_cuda_allocated_bytes": 94042624,
+      "repeat": 0,
+      "resident_rgb_tensor_bytes": 18284544,
+      "samples_per_second": 1743.8981496010535,
+      "setup_seconds": 5.204705168998771,
+      "validation_accuracy": 0.7135416666666666
+    },
+    {
+      "host_array_cache": true,
+      "including_setup_samples_per_second": 90.9056291788925,
+      "loss": [
+        {
+          "epoch": 1,
+          "loss": 0.906912854922715
+        },
+        {
+          "epoch": 2,
+          "loss": 0.5432566981161794
+        },
+        {
+          "epoch": 3,
+          "loss": 0.4244478287235383
+        }
+      ],
+      "optimization_seconds": 0.3658593660002225,
+      "peak_torch_cuda_allocated_bytes": 94042624,
+      "repeat": 1,
+      "resident_rgb_tensor_bytes": 18284544,
+      "samples_per_second": 1525.1762066401784,
+      "setup_seconds": 5.772374371999831,
+      "validation_accuracy": 0.7135416666666666
+    },
+    {
+      "host_array_cache": false,
+      "including_setup_samples_per_second": 61.24827449547369,
+      "loss": [
+        {
+          "epoch": 1,
+          "loss": 0.906912854922715
+        },
+        {
+          "epoch": 2,
+          "loss": 0.5432566981161794
+        },
+        {
+          "epoch": 3,
+          "loss": 0.4244478287235383
+        }
+      ],
+      "optimization_seconds": 5.1178285329988285,
+      "peak_torch_cuda_allocated_bytes": 94042624,
+      "repeat": 1,
+      "resident_rgb_tensor_bytes": 0,
+      "samples_per_second": 109.03061648160296,
+      "setup_seconds": 3.9926322040009836,
+      "validation_accuracy": 0.7135416666666666
+    },
+    {
+      "host_array_cache": false,
+      "including_setup_samples_per_second": 62.95526594878376,
+      "loss": [
+        {
+          "epoch": 1,
+          "loss": 0.906912854922715
+        },
+        {
+          "epoch": 2,
+          "loss": 0.5432566981161794
+        },
+        {
+          "epoch": 3,
+          "loss": 0.4244478287235383
+        }
+      ],
+      "optimization_seconds": 5.003070487999139,
+      "peak_torch_cuda_allocated_bytes": 94042624,
+      "repeat": 2,
+      "resident_rgb_tensor_bytes": 0,
+      "samples_per_second": 111.5315087681603,
+      "setup_seconds": 3.8603659789987432,
+      "validation_accuracy": 0.7135416666666666
+    },
+    {
+      "host_array_cache": true,
+      "including_setup_samples_per_second": 98.16750220483691,
+      "loss": [
+        {
+          "epoch": 1,
+          "loss": 0.906912854922715
+        },
+        {
+          "epoch": 2,
+          "loss": 0.5432566981161794
+        },
+        {
+          "epoch": 3,
+          "loss": 0.4244478287235383
+        }
+      ],
+      "optimization_seconds": 0.3365216849997523,
+      "peak_torch_cuda_allocated_bytes": 94042624,
+      "repeat": 2,
+      "resident_rgb_tensor_bytes": 18284544,
+      "samples_per_second": 1658.1398016012272,
+      "setup_seconds": 5.347640460999173,
+      "validation_accuracy": 0.7135416666666666
+    }
+  ],
+  "samples_per_run": 558,
+  "scope": "On-demand npy reads versus preloaded uint8 RGB. OS page cache uncontrolled. Setup includes validation of paths and requested host tensor allocation. Training includes host reads, GPU transfers, forward, backward, and optimizer.",
+  "seed": 829,
+  "torch": "2.9.1+cu126"
+}

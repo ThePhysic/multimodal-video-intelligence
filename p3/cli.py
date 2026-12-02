@@ -21,6 +21,12 @@ def parser():
         sub.add_argument("--offset", type=int, default=0)
     for name in ("study", "training-efficiency"):
         subs.add_parser(name).add_argument("--device", default="cuda")
+    sub = subs.add_parser("train-manifest")
+    sub.add_argument("manifest", type=Path)
+    sub.add_argument("--device", default="cpu")
+    sub.add_argument("--epochs", type=int, default=5)
+    sub.add_argument("--parent-version")
+    subs.add_parser("register-run").add_argument("run")
     sub = subs.add_parser("register")
     sub.add_argument("arm", choices=("baseline", "random", "targeted"))
     subs.add_parser("promote").add_argument("version")
@@ -30,7 +36,9 @@ def parser():
         sub.add_argument("--version")
         if name in ("health", "stream", "replay"):
             sub.add_argument("--device", default="cpu", choices=["cpu", "cuda"])
-            sub.add_argument("--backend", choices=["torch", "onnx", "tensorrt"], default="torch")
+            sub.add_argument(
+                "--backend", choices=["torch", "onnx", "tensorrt"], default="torch"
+            )
             sub.add_argument("--precision", choices=["fp32", "fp16"], default="fp32")
         if name == "stream":
             sub.add_argument("source", type=Path)
@@ -38,7 +46,7 @@ def parser():
             sub.add_argument("--window", type=int, default=43)
             sub.add_argument("--hop", type=int, default=1)
             sub.add_argument("--capacity", type=int, default=2)
-            sub.add_argument("--deadline-ms", type=float, default=40.)
+            sub.add_argument("--deadline-ms", type=float, default=40.0)
             sub.add_argument("--unpaced", action="store_true")
             sub.add_argument("--max-frames", type=int)
         if name == "replay":
@@ -59,40 +67,79 @@ def parser():
 def execute(args):
     root, name = args.root.resolve(), args.command
     if name in ("search", "export-search"):
-        from .vision import SearchIndex
         from .curation import export_dataset
+        from .vision import SearchIndex
+
         index = SearchIndex(root / "work/vision/index")
-        filters = {k: getattr(args, k) for k in ("action", "scene", "split", "limit", "offset")}
+        filters = {
+            k: getattr(args, k) for k in ("action", "scene", "split", "limit", "offset")
+        }
         hits = index.search(args.query, **filters)
         if name == "search":
             return hits
         lookup = {r["clip_id"]: r for r in read_rows(root / "work/clips.jsonl")}
-        selection = {"method": "hybrid search", "query": args.query, "filters": filters,
-                     "ranked_ids": [r["clip_id"] for r in hits], "annotation_version": index.rows[0]["annotation_version"]}
+        selection = {
+            "method": "hybrid search",
+            "query": args.query,
+            "filters": filters,
+            "ranked_ids": [r["clip_id"] for r in hits],
+            "annotation_version": index.rows[0]["annotation_version"],
+        }
         path = export_dataset(root, [lookup[r["clip_id"]] for r in hits], selection)
         return {"manifest": str(path), "sha256": path.stem, "clips": len(hits)}
     if name == "study":
         from .study import run
+
         return run(root, args.device)["models"]
+    if name == "train-manifest":
+        from .adapt import adapt
+
+        return adapt(
+            root,
+            args.manifest,
+            device_name=args.device,
+            epochs=args.epochs,
+            parent_version=args.parent_version,
+        )
     if name == "training-efficiency":
         from .efficiency import run
+
         return run(root, args.device)["medians_including_setup_samples_per_second"]
     if name == "view":
         from .viewer import serve
+
         return serve(root, args.port)
     if name in ("reconcile", "drift"):
-        from .monitor import reconcile, compare_distributions
+        from .monitor import compare_distributions, reconcile
+
         if name == "reconcile":
             return reconcile(root, args.log, export_failures=args.export_failures)
         return compare_distributions(read_rows(args.previous), read_rows(args.current))
     from .registry import Registry
+
     reg = Registry(root / "work/registry")
+    if name == "register-run":
+        if len(args.run) != 64 or any(c not in "0123456789abcdef" for c in args.run):
+            raise ValueError("invalid training run ID")
+        path = root / "work/experiments" / args.run
+        return {
+            "version": reg.register(
+                path / "model.pt",
+                path / "study.json",
+                path / "manifest.json",
+                path / "model.onnx",
+            )
+        }
     if name == "register":
         study = root / "reports/perception/study.json"
         dataset = json.loads(study.read_text())["manifests"][args.arm]
         model = root / "work/models" / f"{args.arm}.pt"
         onnx = model.with_suffix(".onnx") if args.arm == "targeted" else None
-        return {"version": reg.register(model, study, root / "work/datasets" / f"{dataset}.json", onnx)}
+        return {
+            "version": reg.register(
+                model, study, root / "work/datasets" / f"{dataset}.json", onnx
+            )
+        }
     if name in ("promote", "rollback"):
         return {"version": reg.promote(getattr(args, "version", None))}
     if name == "trace":
@@ -101,27 +148,60 @@ def execute(args):
             if key in record:
                 reg.verified(record[key])
         manifest = json.loads(reg.verified(record["manifest"]).read_text())
-        result = {"deployment": record, "dataset": {k: v for k, v in manifest.items() if k != "clips"},
-                  "example_training_clip": manifest["clips"][0]}
+        result = {
+            "deployment": record,
+            "dataset": {k: v for k, v in manifest.items() if k != "clips"},
+            "example_training_clip": manifest["clips"][0],
+        }
         if args.clip_id:
-            matches = [r for r in read_rows(root / "work/clips.jsonl") if r["clip_id"] == args.clip_id]
+            matches = [
+                r
+                for r in read_rows(root / "work/clips.jsonl")
+                if r["clip_id"] == args.clip_id
+            ]
             if len(matches) != 1:
                 raise ValueError("unknown observed clip")
             result["observation"] = matches[0]
-            result["observation_in_training"] = any(r["clip_id"] == args.clip_id for r in manifest["clips"])
+            result["observation_in_training"] = any(
+                r["clip_id"] == args.clip_id for r in manifest["clips"]
+            )
         return result
     from .sdk import Perception
-    sdk = Perception(reg, version=args.version, backend=args.backend, device=args.device, precision=args.precision)
+
+    sdk = Perception(
+        reg,
+        version=args.version,
+        backend=args.backend,
+        device=args.device,
+        precision=args.precision,
+    )
     if name == "health":
         import numpy as np
+
         sdk.predict(np.zeros((8, 64, 64, 3), dtype=np.uint8))
-        return {"ready": True, "backend": sdk.backend, "device": str(sdk.device), "model_version": sdk.record["version"]}
+        return {
+            "ready": True,
+            "backend": sdk.backend,
+            "device": str(sdk.device),
+            "model_version": sdk.record["version"],
+        }
     if name == "stream":
         from .stream import replay
-        return replay(sdk, args.source, args.log, window=args.window, hop=args.hop, capacity=args.capacity,
-                      deadline_ms=args.deadline_ms, paced=not args.unpaced, max_frames=args.max_frames)
+
+        return replay(
+            sdk,
+            args.source,
+            args.log,
+            window=args.window,
+            hop=args.hop,
+            capacity=args.capacity,
+            deadline_ms=args.deadline_ms,
+            paced=not args.unpaced,
+            max_frames=args.max_frames,
+        )
     if name == "replay":
         from .monitor import replay_split
+
         replay_split(sdk, root, args.split, args.log)
         return sdk.stats()
 

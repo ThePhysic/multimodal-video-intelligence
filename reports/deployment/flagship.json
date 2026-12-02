@@ -1,0 +1,197 @@
+{
+  "baseline_prediction": {
+    "backend": "torch",
+    "batch_latency_ms": 12.334087999988697,
+    "confidence": 0.7396156191825867,
+    "label": "handclapping",
+    "model_version": "ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d",
+    "precision": "fp32",
+    "probabilities": [
+      0.7396156191825867,
+      0.2569718360900879,
+      0.0034125212114304304
+    ]
+  },
+  "dataset_sha256_reproduced": "9ccd74ef471b8cb2db5ddaa333d3f63acd280d9e2a48ea84fff417c1a6800ff8",
+  "frozen_test": {
+    "baseline": {
+      "accuracy": 0.8472222222222222,
+      "confusion_true_by_pred": [
+        [
+          137,
+          7,
+          0
+        ],
+        [
+          56,
+          88,
+          0
+        ],
+        [
+          3,
+          0,
+          141
+        ]
+      ],
+      "failure_class_recall": 0.6111111111111112
+    },
+    "random": {
+      "accuracy": 0.8796296296296297,
+      "confusion_true_by_pred": [
+        [
+          120,
+          24,
+          0
+        ],
+        [
+          27,
+          117,
+          0
+        ],
+        [
+          0,
+          1,
+          143
+        ]
+      ],
+      "failure_class_recall": 0.8125
+    },
+    "targeted": {
+      "accuracy": 0.9143518518518519,
+      "confusion_true_by_pred": [
+        [
+          136,
+          8,
+          0
+        ],
+        [
+          28,
+          116,
+          0
+        ],
+        [
+          0,
+          1,
+          143
+        ]
+      ],
+      "failure_class_recall": 0.8055555555555556
+    }
+  },
+  "newly_acquired": 48,
+  "observation_in_training": false,
+  "preview": "work/flagship/query-clip.mp4",
+  "preview_sha256": "f2e7a58e2a55f95fdebd4c6a7831bbf39214b2ad5ee1752c1577a41ec07e4eea",
+  "rank_among_development_clips": 4,
+  "retrieved": {
+    "action_confidence": 0.9109826683998108,
+    "annotation_version": "ddb193c44e0917e00b6048687905722568646b4a82199115480eca9aec18d60e",
+    "clip_id": "person01_handwaving_d4_0356_0490",
+    "end_s": 19.599999999999998,
+    "evidence_kind": "model_estimate",
+    "predicted_action": "handwaving",
+    "predicted_scene": "indoor",
+    "recording_id": "person01_handwaving_d4",
+    "scene_confidence": 0.9998223185539246,
+    "score": 0.26632437109947205,
+    "source_path": "work/raw/handwaving/person01_handwaving_d4_uncomp.avi",
+    "split": "dev",
+    "start_s": 14.2,
+    "taxonomy_version": "kth-action-scene-v1"
+  },
+  "semantic_query": "someone waving their arms",
+  "source": {
+    "clip_id": "person01_handwaving_d4_0356_0490",
+    "end_s": 19.599999999999998,
+    "frame_range": [
+      356,
+      490
+    ],
+    "frames_path": "work/frames/adb5ac90771a749784750b146b81d7eaca97b705f400bf75da2e5caf3848e5b1/person01_handwaving_d4_0356_0490.npy",
+    "frames_sha256": "eb465b30ade5054bb2eac94b6ccf1aa1612eebea8c531dc6f0f281ef5fd5f6d8",
+    "label": "handwaving",
+    "label_origin": "KTH publisher",
+    "recording_id": "person01_handwaving_d4",
+    "sample_indices": [
+      355,
+      374,
+      393,
+      412,
+      432,
+      451,
+      470,
+      489
+    ],
+    "sample_times_s": [
+      14.2,
+      14.96,
+      15.72,
+      16.48,
+      17.28,
+      18.04,
+      18.8,
+      19.56
+    ],
+    "scenario": 4,
+    "scene": "indoor",
+    "source_path": "work/raw/handwaving/person01_handwaving_d4_uncomp.avi",
+    "source_sha256": "1efa5005ea053680240b7a96daf00eba848910fb86d0e79e88cb4d527c3c93d6",
+    "split": "dev",
+    "start_s": 14.2,
+    "subject": "person01",
+    "transform": "kth-uniform-8-64-rgb-bilinear-v1"
+  },
+  "training_examples": 234,
+  "updated_deployment": {
+    "architecture": "temporal-cnn-v1",
+    "arm": "targeted",
+    "checkpoint": "9736c608c23906b92940628b4d4a780b34bf3ce313840974987270f24a87bc84",
+    "classes": [
+      "handclapping",
+      "handwaving",
+      "walking"
+    ],
+    "dataset_id": "9ccd74ef471b8cb2db5ddaa333d3f63acd280d9e2a48ea84fff417c1a6800ff8",
+    "input": "RGB uint8 [batch,8,64,64,3]",
+    "license": "KTH Action Database, non-commercial use",
+    "manifest": "9f59280f871c22a22939f7329c24f58321f8c39673a1cf1937ce26d3a2c62266",
+    "metrics": {
+      "accuracy": 0.9143518518518519,
+      "confusion_true_by_pred": [
+        [
+          136,
+          8,
+          0
+        ],
+        [
+          28,
+          116,
+          0
+        ],
+        [
+          0,
+          1,
+          143
+        ]
+      ],
+      "failure_class_recall": 0.8055555555555556
+    },
+    "onnx": "6fdc213cf870b4d36e2e8150c2b2abeb61e09ca3a74272b55e8db4b155d73fbc",
+    "schema": "p3.model/v1",
+    "study": "08ffc131882cb74bc1a92ed4ba1135c57ce08f3e348ab2af77fbf5ea1b70e3fc",
+    "version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0"
+  },
+  "updated_prediction": {
+    "backend": "onnx",
+    "batch_latency_ms": 42.469808000532794,
+    "confidence": 0.6908857822418213,
+    "label": "handwaving",
+    "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0",
+    "precision": "fp32",
+    "probabilities": [
+      0.30543962121009827,
+      0.6908857822418213,
+      0.0036745909601449966
+    ]
+  }
+}

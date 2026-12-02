@@ -10,7 +10,9 @@ from pathlib import Path
 
 
 def canonical(value) -> bytes:
-    return json.dumps(value, sort_keys=True, separators=(",", ":"), allow_nan=False).encode()
+    return json.dumps(
+        value, sort_keys=True, separators=(",", ":"), allow_nan=False
+    ).encode()
 
 
 def digest(value) -> str:
@@ -45,7 +47,10 @@ def atomic_bytes(path: Path, content: bytes) -> None:
 
 
 def write_json(path: Path, value) -> None:
-    atomic_bytes(path, json.dumps(value, indent=2, sort_keys=True, allow_nan=False).encode() + b"\n")
+    atomic_bytes(
+        path,
+        json.dumps(value, indent=2, sort_keys=True, allow_nan=False).encode() + b"\n",
+    )
 
 
 def scoped(root: Path, relative: str) -> Path:

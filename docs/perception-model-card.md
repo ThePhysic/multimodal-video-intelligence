@@ -1,0 +1,11 @@
+# Temporal action classifier
+
+The reference release predicts hand-clapping, hand-waving or walking in short, fixed-camera clips. Its inputs are eight chronologically ordered 64×64 RGB frames from a single interval. The network receives one mean-intensity plane and seven scaled inter-frame differences. Three 2D convolutional stages, pooling and a linear layer produce three logits. The model has no background, unknown-action or person-localization output.
+
+The 186-clip seed set and 48 acquired examples come from the eight official KTH training actors. Nine other actors supply all 432 evaluation clips. Seventeen independently labeled development errors served as queries for the acquisition experiment. No test clip was eligible for acquisition. [Study design](study-design.md) · [Dataset card](dataset-card.md)
+
+The targeted model correctly classified 395 of 432 test clips. It recovered 116 of 144 waving clips and confused the remaining 28 with clapping. The random arm recovered one additional waving clip. The updated model was selected for this demonstration to follow the targeted-data experiment through export and deployment. Performance on novel camera motion, overlapping people, unfamiliar actions and ordinary background video is unmeasured. The probabilities are uncalibrated. The indoor robot replay measures runtime behavior on a different domain.
+
+The three native checkpoints, targeted dynamic-batch ONNX export, frozen study record and training manifests are in the small reference release. The registry links the checkpoint digest, model classes, acquisition record, dataset digest and backend export. The Python runtime reports the deployment version and numerical execution configuration. CPU/GPU outputs are validated at the logits and task levels. Hardware-specific TensorRT plans are built on the deployment host. [Release digests](../release/kth-v1/checksums.json) · [Perception measurements](../reports/perception.md)
+
+Use this release for non-commercial research under the KTH source dataset terms. Credit Christian Schuldt, Ivan Laptev and Barbara Caputo, *Recognizing Human Actions: A Local SVM Approach*, ICPR 2004. [Publisher](https://www.csc.kth.se/cvap/actions/)

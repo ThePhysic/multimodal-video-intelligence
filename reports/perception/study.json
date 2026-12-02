@@ -1,0 +1,533 @@
+{
+  "acquired": {
+    "random": [
+      "person17_handwaving_d2_0001_0102",
+      "person17_handclapping_d4_0001_0092",
+      "person17_handclapping_d1_0001_0090",
+      "person15_handclapping_d1_0001_0065",
+      "person15_walking_d4_0170_0322",
+      "person16_handwaving_d2_0001_0108",
+      "person15_walking_d1_0422_0540",
+      "person15_handwaving_d3_0405_0598",
+      "person16_handclapping_d4_0193_0278",
+      "person17_walking_d3_0001_0105",
+      "person18_handwaving_d2_0259_0409",
+      "person15_walking_d3_0001_0080",
+      "person16_walking_d1_0500_0605",
+      "person16_walking_d3_0370_0485",
+      "person15_handwaving_d1_0280_0440",
+      "person18_handclapping_d1_0401_0510",
+      "person15_handwaving_d1_0137_0279",
+      "person17_handwaving_d2_0312_0414",
+      "person16_handwaving_d3_0113_0258",
+      "person15_handclapping_d2_0086_0155",
+      "person18_handclapping_d4_0001_0120",
+      "person16_handclapping_d3_0211_0340",
+      "person18_handclapping_d2_0375_0500",
+      "person15_handclapping_d3_0256_0365",
+      "person15_handwaving_d4_0001_0150",
+      "person17_walking_d2_0898_1065",
+      "person18_handwaving_d1_0477_0580",
+      "person15_handclapping_d2_0156_0228",
+      "person15_handclapping_d1_0165_0232",
+      "person18_walking_d3_0550_0640",
+      "person17_walking_d4_0300_0420",
+      "person15_handwaving_d3_0263_0404",
+      "person15_handclapping_d3_0161_0255",
+      "person17_handclapping_d3_0091_0208",
+      "person16_walking_d3_0001_0095",
+      "person18_walking_d2_0168_0275",
+      "person16_handclapping_d4_0001_0104",
+      "person17_walking_d4_0140_0255",
+      "person17_walking_d4_0001_0112",
+      "person15_handclapping_d3_0061_0160",
+      "person16_walking_d2_0420_0560",
+      "person16_walking_d1_0001_0095",
+      "person15_walking_d4_0001_0145",
+      "person18_walking_d1_0495_0585",
+      "person18_walking_d2_0535_0645",
+      "person17_handwaving_d2_0755_0824",
+      "person16_walking_d1_0335_0445",
+      "person15_walking_d1_0630_0741"
+    ],
+    "targeted": [
+      "person17_handwaving_d3_0411_0582",
+      "person15_handwaving_d3_0405_0598",
+      "person17_handwaving_d2_0755_0824",
+      "person15_handclapping_d2_0156_0228",
+      "person17_handwaving_d4_0001_0108",
+      "person17_handclapping_d2_0132_0200",
+      "person15_handwaving_d1_0137_0279",
+      "person15_handwaving_d3_0263_0404",
+      "person16_handwaving_d4_0212_0456",
+      "person15_handclapping_d2_0001_0085",
+      "person15_handclapping_d3_0001_0060",
+      "person18_handclapping_d3_0301_0425",
+      "person15_handwaving_d4_0497_0666",
+      "person17_handwaving_d4_0191_0292",
+      "person16_handclapping_d2_0116_0202",
+      "person17_handclapping_d3_0209_0325",
+      "person15_handclapping_d3_0061_0160",
+      "person18_handwaving_d2_0001_0140",
+      "person17_handwaving_d3_0304_0410",
+      "person15_handwaving_d4_0001_0150",
+      "person17_handclapping_d1_0281_0405",
+      "person18_handwaving_d2_0638_0730",
+      "person18_handclapping_d2_0375_0500",
+      "person18_handclapping_d4_0256_0345",
+      "person15_handwaving_d3_0124_0262",
+      "person15_handclapping_d3_0161_0255",
+      "person15_handclapping_d2_0228_0285",
+      "person16_handclapping_d3_0341_0485",
+      "person15_handclapping_d3_0256_0365",
+      "person18_handclapping_d3_0129_0300",
+      "person16_handclapping_d2_0203_0304",
+      "person17_handclapping_d3_0326_0450",
+      "person16_handwaving_d2_0354_0497",
+      "person16_handwaving_d3_0113_0258",
+      "person18_walking_d2_0168_0275",
+      "person15_handwaving_d1_0280_0440",
+      "person15_handclapping_d1_0001_0065",
+      "person18_handclapping_d3_0426_0550",
+      "person17_handclapping_d4_0265_0385",
+      "person17_handclapping_d4_0001_0092",
+      "person18_handclapping_d3_0001_0128",
+      "person17_handclapping_d3_0091_0208",
+      "person17_handwaving_d3_0001_0102",
+      "person15_handclapping_d4_0221_0322",
+      "person16_handclapping_d3_0001_0110",
+      "person16_handwaving_d1_0001_0105",
+      "person17_handwaving_d4_0109_0190",
+      "person18_walking_d2_0535_0645"
+    ]
+  },
+  "checkpoints": {
+    "baseline": "9552a65c1bb2c9b4d715a269a8f3d6e7520bbb39eca2e92030bc3c07a59f2f86",
+    "random": "7a86e5eab368ba1731c3f0a7618559ad7ba4de1d476a22c5e1c1c16c0f8e6760",
+    "targeted": "9736c608c23906b92940628b4d4a780b34bf3ce313840974987270f24a87bc84"
+  },
+  "classes": [
+    "handclapping",
+    "handwaving",
+    "walking"
+  ],
+  "clips": 432,
+  "epochs": {
+    "baseline": [
+      {
+        "epoch": 1,
+        "loss": 0.906912854922715
+      },
+      {
+        "epoch": 2,
+        "loss": 0.5432566981161794
+      },
+      {
+        "epoch": 3,
+        "loss": 0.4244478287235383
+      },
+      {
+        "epoch": 4,
+        "loss": 0.362025640344107
+      },
+      {
+        "epoch": 5,
+        "loss": 0.30164402787403394
+      },
+      {
+        "epoch": 6,
+        "loss": 0.23210494749007687
+      },
+      {
+        "epoch": 7,
+        "loss": 0.1918796826434392
+      },
+      {
+        "epoch": 8,
+        "loss": 0.1544019535023679
+      },
+      {
+        "epoch": 9,
+        "loss": 0.10122643747637348
+      },
+      {
+        "epoch": 10,
+        "loss": 0.07179479701544648
+      },
+      {
+        "epoch": 11,
+        "loss": 0.05104927350116033
+      },
+      {
+        "epoch": 12,
+        "loss": 0.02429091545843309
+      },
+      {
+        "epoch": 13,
+        "loss": 0.015678237843257125
+      },
+      {
+        "epoch": 14,
+        "loss": 0.012140411202625562
+      },
+      {
+        "epoch": 15,
+        "loss": 0.009344313734321184
+      },
+      {
+        "epoch": 16,
+        "loss": 0.008103576398664904
+      },
+      {
+        "epoch": 17,
+        "loss": 0.005762661657025737
+      },
+      {
+        "epoch": 18,
+        "loss": 0.005214732821269702
+      },
+      {
+        "epoch": 19,
+        "loss": 0.003931615301357803
+      },
+      {
+        "epoch": 20,
+        "loss": 0.0028561818343336865
+      }
+    ],
+    "random": [
+      {
+        "epoch": 1,
+        "loss": 0.14337370130750868
+      },
+      {
+        "epoch": 2,
+        "loss": 0.06496931141258305
+      },
+      {
+        "epoch": 3,
+        "loss": 0.04182532709887904
+      },
+      {
+        "epoch": 4,
+        "loss": 0.02676995595296224
+      },
+      {
+        "epoch": 5,
+        "loss": 0.01402385010678544
+      },
+      {
+        "epoch": 6,
+        "loss": 0.008381661696311755
+      },
+      {
+        "epoch": 7,
+        "loss": 0.0053743765904353214
+      },
+      {
+        "epoch": 8,
+        "loss": 0.003647434660512158
+      },
+      {
+        "epoch": 9,
+        "loss": 0.0031763333031254956
+      },
+      {
+        "epoch": 10,
+        "loss": 0.0024764204127156837
+      },
+      {
+        "epoch": 11,
+        "loss": 0.003492407309703338
+      },
+      {
+        "epoch": 12,
+        "loss": 0.0023440998843592457
+      }
+    ],
+    "targeted": [
+      {
+        "epoch": 1,
+        "loss": 0.1887306148170406
+      },
+      {
+        "epoch": 2,
+        "loss": 0.08906615493643998
+      },
+      {
+        "epoch": 3,
+        "loss": 0.04263451975634974
+      },
+      {
+        "epoch": 4,
+        "loss": 0.042441380329621144
+      },
+      {
+        "epoch": 5,
+        "loss": 0.025947682877891082
+      },
+      {
+        "epoch": 6,
+        "loss": 0.015500137948582316
+      },
+      {
+        "epoch": 7,
+        "loss": 0.011073650457920173
+      },
+      {
+        "epoch": 8,
+        "loss": 0.005569796276907636
+      },
+      {
+        "epoch": 9,
+        "loss": 0.003575299030695206
+      },
+      {
+        "epoch": 10,
+        "loss": 0.003740226611112937
+      },
+      {
+        "epoch": 11,
+        "loss": 0.005213352859529675
+      },
+      {
+        "epoch": 12,
+        "loss": 0.0022411720874982
+      }
+    ]
+  },
+  "failure": {
+    "acquisition_scores": [
+      0.9146848320960999,
+      0.8514518737792969,
+      0.8424375653266907,
+      0.8393930196762085,
+      0.8283423185348511,
+      0.8279420137405396,
+      0.8144659399986267,
+      0.6890559196472168,
+      0.624351441860199,
+      0.6010205745697021,
+      0.5539163947105408,
+      0.5258957147598267,
+      0.503656268119812,
+      0.4764408767223358,
+      0.4759123921394348,
+      0.4661998748779297,
+      0.45933637022972107,
+      0.41002172231674194,
+      0.35309791564941406,
+      0.3530024588108063,
+      0.35224130749702454,
+      0.3382362127304077,
+      0.3088810443878174,
+      0.3060757517814636,
+      0.2938327193260193,
+      0.2912342846393585,
+      0.24042877554893494,
+      0.2391478419303894,
+      0.23202946782112122,
+      0.22948546707630157,
+      0.22331000864505768,
+      0.21814164519309998,
+      0.2175402194261551,
+      0.21438445150852203,
+      0.186186745762825,
+      0.17965295910835266,
+      0.16988809406757355,
+      0.13504989445209503,
+      0.13322852551937103,
+      0.12903642654418945,
+      0.12720242142677307,
+      0.11237019300460815,
+      0.09816338866949081,
+      0.09745659679174423,
+      0.08968477696180344,
+      0.07779437303543091,
+      0.07368617504835129,
+      0.06984563916921616
+    ],
+    "development_queries": [
+      "person01_handwaving_d1_0221_0360",
+      "person01_handwaving_d2_0001_0115",
+      "person01_handwaving_d2_0566_0656",
+      "person01_handwaving_d3_0001_0112",
+      "person01_handwaving_d3_0113_0252",
+      "person01_handwaving_d4_0356_0490",
+      "person19_handwaving_d2_0001_0144",
+      "person20_handwaving_d2_0255_0365",
+      "person20_handwaving_d4_0271_0385",
+      "person21_handwaving_d4_0146_0240",
+      "person23_handwaving_d4_0001_0136",
+      "person23_handwaving_d4_0137_0266",
+      "person23_handwaving_d4_0267_0436",
+      "person23_handwaving_d4_0437_0526",
+      "person25_handwaving_d2_0111_0260",
+      "person25_handwaving_d2_0261_0372",
+      "person25_handwaving_d3_0301_0384"
+    ],
+    "mistaken_class": "handclapping",
+    "rule": "nearest development failure cosine rescaled to [0,1] times pair ambiguity times pair probability",
+    "true_class": "handwaving"
+  },
+  "manifests": {
+    "baseline": "4d177aa0affb154f22bc8b4bd59bad243a6c54129a3df4484d7f117f3063cc91",
+    "random": "f00c08b8ba3ae38d536b90e2d0c5dee3b60af91e14f2efc5b294979e4919c9f1",
+    "targeted": "9ccd74ef471b8cb2db5ddaa333d3f63acd280d9e2a48ea84fff417c1a6800ff8"
+  },
+  "models": {
+    "baseline": {
+      "accuracy": 0.8472222222222222,
+      "confusion_true_by_pred": [
+        [
+          137,
+          7,
+          0
+        ],
+        [
+          56,
+          88,
+          0
+        ],
+        [
+          3,
+          0,
+          141
+        ]
+      ],
+      "failure_class_recall": 0.6111111111111112
+    },
+    "random": {
+      "accuracy": 0.8796296296296297,
+      "confusion_true_by_pred": [
+        [
+          120,
+          24,
+          0
+        ],
+        [
+          27,
+          117,
+          0
+        ],
+        [
+          0,
+          1,
+          143
+        ]
+      ],
+      "failure_class_recall": 0.8125
+    },
+    "targeted": {
+      "accuracy": 0.9143518518518519,
+      "confusion_true_by_pred": [
+        [
+          136,
+          8,
+          0
+        ],
+        [
+          28,
+          116,
+          0
+        ],
+        [
+          0,
+          1,
+          143
+        ]
+      ],
+      "failure_class_recall": 0.8055555555555556
+    }
+  },
+  "optimization_seconds": {
+    "baseline": 9.574498773001324,
+    "random": 1.6740230499999598,
+    "targeted": 1.1900969029993576
+  },
+  "protocol": {
+    "base_epochs": 20,
+    "base_subjects": [
+      "person11",
+      "person12",
+      "person13",
+      "person14"
+    ],
+    "batch_size": 32,
+    "bootstrap_draws": 2000,
+    "bootstrap_seed": 71,
+    "budget_clips": 48,
+    "classes": [
+      "handclapping",
+      "handwaving",
+      "walking"
+    ],
+    "learning_rate": 0.002,
+    "pool_subjects": [
+      "person15",
+      "person16",
+      "person17",
+      "person18"
+    ],
+    "protocol": "kth-person-disjoint-action-v1",
+    "selection_seed": 451,
+    "training_seed": 829,
+    "update_epochs": 12
+  },
+  "source_manifest_sha256": "00a35dec04555bdb5cdb4065dc51374818b38e4632d962ca5b6efc26069ec409",
+  "split_counts": {
+    "dev": 384,
+    "test": 432,
+    "train": 378
+  },
+  "subjects": [
+    "person02",
+    "person03",
+    "person05",
+    "person06",
+    "person07",
+    "person08",
+    "person09",
+    "person10",
+    "person22"
+  ],
+  "targeted_minus": {
+    "baseline": {
+      "failure_class": {
+        "difference": 0.19444444444444445,
+        "subject_bootstrap_95": [
+          0.09027777777777778,
+          0.2847222222222222
+        ]
+      },
+      "overall": {
+        "difference": 0.06712962962962964,
+        "subject_bootstrap_95": [
+          0.02771990740740741,
+          0.10185185185185185
+        ]
+      }
+    },
+    "random": {
+      "failure_class": {
+        "difference": -0.006944444444444444,
+        "subject_bootstrap_95": [
+          -0.0763888888888889,
+          0.041666666666666664
+        ]
+      },
+      "overall": {
+        "difference": 0.034722222222222224,
+        "subject_bootstrap_95": [
+          0.004629629629629629,
+          0.06944444444444445
+        ]
+      }
+    }
+  },
+  "versions": {
+    "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "python": "3.12.16",
+    "torch": "2.9.1+cu126"
+  }
+}
