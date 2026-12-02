@@ -1,0 +1,219 @@
+{
+  "measured_utc": "2026-12-02T22:59:28.167408+00:00",
+  "class_order": [
+    "handclapping",
+    "handwaving",
+    "walking"
+  ],
+  "quality": {
+    "torch-fp32": {
+      "accuracy": 0.9143518518518519,
+      "argmax_agreement_with_torch": 1.0,
+      "decisions_differing_from_torch": [],
+      "max_abs_logit_delta": 0.0,
+      "mean_abs_logit_delta": 0.0,
+      "test_clips": 432,
+      "confusion_true_by_pred": [
+        [
+          136,
+          8,
+          0
+        ],
+        [
+          28,
+          116,
+          0
+        ],
+        [
+          0,
+          1,
+          143
+        ]
+      ]
+    },
+    "ort-cpu": {
+      "accuracy": 0.9143518518518519,
+      "argmax_agreement_with_torch": 1.0,
+      "decisions_differing_from_torch": [],
+      "max_abs_logit_delta": 5.7220458984375e-06,
+      "mean_abs_logit_delta": 6.857997618681111e-07,
+      "test_clips": 432,
+      "confusion_true_by_pred": [
+        [
+          136,
+          8,
+          0
+        ],
+        [
+          28,
+          116,
+          0
+        ],
+        [
+          0,
+          1,
+          143
+        ]
+      ]
+    },
+    "ort-cuda": {
+      "accuracy": 0.9143518518518519,
+      "argmax_agreement_with_torch": 1.0,
+      "decisions_differing_from_torch": [],
+      "max_abs_logit_delta": 2.384185791015625e-06,
+      "mean_abs_logit_delta": 4.0584680505162396e-07,
+      "test_clips": 432,
+      "confusion_true_by_pred": [
+        [
+          136,
+          8,
+          0
+        ],
+        [
+          28,
+          116,
+          0
+        ],
+        [
+          0,
+          1,
+          143
+        ]
+      ]
+    },
+    "trt-fp32": {
+      "accuracy": 0.9143518518518519,
+      "argmax_agreement_with_torch": 1.0,
+      "decisions_differing_from_torch": [],
+      "max_abs_logit_delta": 2.86102294921875e-06,
+      "mean_abs_logit_delta": 4.577953518491995e-07,
+      "test_clips": 432,
+      "confusion_true_by_pred": [
+        [
+          136,
+          8,
+          0
+        ],
+        [
+          28,
+          116,
+          0
+        ],
+        [
+          0,
+          1,
+          143
+        ]
+      ]
+    },
+    "trt-fp16": {
+      "accuracy": 0.9143518518518519,
+      "argmax_agreement_with_torch": 1.0,
+      "decisions_differing_from_torch": [],
+      "max_abs_logit_delta": 0.00664067268371582,
+      "mean_abs_logit_delta": 0.0013376628048717976,
+      "test_clips": 432,
+      "confusion_true_by_pred": [
+        [
+          136,
+          8,
+          0
+        ],
+        [
+          28,
+          116,
+          0
+        ],
+        [
+          0,
+          1,
+          143
+        ]
+      ]
+    },
+    "trt-fp16-original": {
+      "accuracy": 0.9120370370370371,
+      "argmax_agreement_with_torch": 0.9976851851851852,
+      "decisions_differing_from_torch": [
+        {
+          "clip_id": "person06_handwaving_d2_0373_0478",
+          "actual": "handwaving",
+          "torch": "handwaving",
+          "backend": "handclapping"
+        }
+      ],
+      "max_abs_logit_delta": 0.005957603454589844,
+      "mean_abs_logit_delta": 0.0013012337731197476,
+      "test_clips": 432,
+      "confusion_true_by_pred": [
+        [
+          136,
+          8,
+          0
+        ],
+        [
+          29,
+          115,
+          0
+        ],
+        [
+          0,
+          1,
+          143
+        ]
+      ]
+    }
+  },
+  "batch": 16,
+  "checkpoint_sha256": "9736c608c23906b92940628b4d4a780b34bf3ce313840974987270f24a87bc84",
+  "onnx_sha256": "6fdc213cf870b4d36e2e8150c2b2abeb61e09ca3a74272b55e8db4b155d73fbc",
+  "corpus_sha256": "00a35dec04555bdb5cdb4065dc51374818b38e4632d962ca5b6efc26069ec409",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "original_fp16_plan_sha256": "f71b29d091d418d8a4402c8ae9767ceef478248523fc9663102bf0401fd395cb",
+  "engines": {
+    "fp32": {
+      "plan_sha256": "634f94dac86b8343acac9595f570b7a435f16c497e62ac51390ee714c9d3dfee",
+      "configuration": {
+        "onnx_sha256": "6fdc213cf870b4d36e2e8150c2b2abeb61e09ca3a74272b55e8db4b155d73fbc",
+        "trt": "10.13.3.9",
+        "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "cuda": "12.6",
+        "capability": [
+          8,
+          9
+        ],
+        "precision": "fp32",
+        "max_batch": 32,
+        "tf32": false,
+        "engine_schema": 1,
+        "platform": [
+          "Linux",
+          "6.18.58.1-microsoft-standard-WSL2",
+          "x86_64"
+        ]
+      }
+    },
+    "fp16": {
+      "plan_sha256": "8fd5d9d816d884e147a7971e3f67995fefe2a85e09415a39e576c56060a2abfd",
+      "configuration": {
+        "onnx_sha256": "6fdc213cf870b4d36e2e8150c2b2abeb61e09ca3a74272b55e8db4b155d73fbc",
+        "trt": "10.13.3.9",
+        "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "cuda": "12.6",
+        "capability": [
+          8,
+          9
+        ],
+        "precision": "fp16",
+        "max_batch": 32,
+        "tf32": false,
+        "engine_schema": 1,
+        "platform": [
+          "Linux",
+          "6.18.58.1-microsoft-standard-WSL2",
+          "x86_64"
+        ]
+      }
+    }
+  }
+}

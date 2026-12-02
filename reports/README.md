@@ -20,13 +20,21 @@ The development replay joined deployed predictions to publisher labels, reproduc
 
 ## Execution and efficiency
 
-At batch 16, TensorRT FP16 processed 2.12× as many normalized clips per second as PyTorch FP32. At batch one, ONNX Runtime CPU had the lowest median host-input-to-host-output latency. FP32 ONNX Runtime and TensorRT preserved all 432 test decisions. The FP16 engine changed one waving prediction. The smaller model and the small input size make per-request synchronization and transfer overhead significant.
+At batch 16, the timed TensorRT FP16 engine processed 2.12× as many normalized clips per second as PyTorch FP32. At batch one, ONNX Runtime CPU had the lowest median host-input-to-host-output latency. FP32 ONNX Runtime and TensorRT preserved all 432 test decisions. The original FP16 engine changed one waving prediction. A separate FP16 build preserved that prediction under the same model, hardware and build settings. [Frozen predictions and engine identities](acceleration/backend-quality.json)
 
 On the GPU, converting packed uint8 RGB, reducing the channels and normalizing in a single CUDA kernel lowered measured preprocessing time. The packed four-pixel variant performed best at batch 16, and the scalar variant was faster at batch one. Reopening original AVI recordings and decoding the demanded source interval consumed most of the end-to-end time. A faster preprocessing kernel alone made no statistically resolved difference to that path. [Backend timings, CUDA engineering, traces and original-video replay](acceleration/README.md)
 
 Under identical mini-batches and optimization settings, preloading the 186 training windows raised median setup-inclusive throughput by 60%. All six training-efficiency trials reached the same validation result. For warmed inference under a 30-second workload, the accelerated path used 12.01 mJ of GPU board energy per clip compared with 22.22 mJ for the PyTorch path. These are GPU board measurements from this workstation. [Training efficiency](perception/training-efficiency.json) · [GPU resource study](acceleration/sustained.json)
 
 ## Deployment and limits
+
+### Independent replay checks
+
+A replay from the released checkpoints verified the bytes of all 1,194 clip tensors. Actor, recording, source video and tensor identities were disjoint across the training, development and frozen test splits. CPU inference reproduced all 432 recorded class decisions for each of the three models. The baseline, random-acquisition and targeted-acquisition models classified 366, 380 and 395 clips correctly. Recomputing the paired actor bootstrap reproduced the reported intervals.
+
+Recomputing acquisition from the baseline recovered the same 17 development queries and the same ordered list of 48 training clips on CPU and GPU. The RTX 4060 reproduced the original acquisition scores exactly. The largest absolute score difference on CPU was 0.000845. All seven labeled retrieval queries reproduced their recorded ranking metrics in semantic, structured and hybrid search. [Perception study](perception.md) · [Retrieval evaluation](vision.md)
+
+### Operating conditions
 
 The sustained stream uses original robot RGB timestamps rounded to the nearest millisecond and reports latency from the final frame's scheduled presentation to a prediction. Each prediction also requires the preceding observation window. A bounded queue evicts stale windows under overload. Physical embedded deployment remains unvalidated. [Deployment and telemetry](deployment.md)
 

@@ -16,6 +16,8 @@ The study evaluates the targeted three-class action classifier on its frozen KTH
 
 The single-thread CPU runtime returned the fastest median for one small 64 × 64 clip. At batch 16, TensorRT with FP16 tactics processed 2.12 times the PyTorch throughput. One additional handwave was classified as a clap. FP32 TensorRT retained all decisions. Session creation, first request and warmed percentiles are recorded separately. [Backend measurements and export identities](backends.json)
 
+Rechecking the original FP16 plan by digest reproduced its changed decision on `person06_handwaving_d2_0373_0478`. A separate FP16 build with the same configuration preserved all 432 reference decisions and reached a maximum absolute logit difference of 0.00664. The timing table uses the original engine. The workstation robot replay uses the rebuilt engine. To repeat the quality comparison, run `python -m scripts.acceleration_study --sections quality`. The comparison includes the original plan when that exact local artifact is available. [Frozen predictions, confusion matrices and plan identities](backend-quality.json)
+
 | Batch | Eager preprocessing (µs) | Scalar CUDA (µs) | Four pixels per CUDA thread (µs) | Eager preprocessing plus model (µs) |
 | --- | ---: | ---: | ---: | ---: |
 | 1 | 50.09 | 9.42 | 10.13 | 536.02 |

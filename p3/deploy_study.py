@@ -9,12 +9,13 @@ import subprocess
 import threading
 import time
 import uuid
+from datetime import datetime, timezone
 from pathlib import Path
 
-import numpy as np
 import torch
 
 from .artifacts import file_digest, write_json
+from .backends import cuda_gpu_uuid
 from .registry import Registry
 from .sdk import Perception
 from .stream import replay
@@ -23,12 +24,14 @@ from .stream import replay
 def run(root, source, backend="torch", precision="fp32"):
     reg = Registry(root / "work/registry")
     sdk = Perception(reg, backend=backend, device="cuda", precision=precision)
-    sdk.predict(np.zeros((8, 64, 64, 3), dtype=np.uint8))
+    sdk.warmup()
     torch.cuda.reset_peak_memory_stats()
     log = root / "work/streams" / (uuid.uuid4().hex + ".jsonl")
     executable = shutil.which("nvidia-smi")
+    gpu_uuid = cuda_gpu_uuid()
     samples, sampling_errors = [], []
     stop = threading.Event()
+    measured_utc = datetime.now(timezone.utc).isoformat()
     start = time.monotonic()
 
     def monitor():
@@ -45,7 +48,7 @@ def run(root, source, backend="torch", precision="fp32"):
                     [
                         executable,
                         "-i",
-                        "0",
+                        gpu_uuid,
                         "--query-gpu=" + ",".join(fields),
                         "--format=csv,noheader,nounits",
                     ],
@@ -95,13 +98,15 @@ def run(root, source, backend="torch", precision="fp32"):
     )
     coverage = power[-1]["seconds"] - power[0]["seconds"] if len(power) >= 2 else 0.0
     report = {
+        "measured_utc": measured_utc,
         "stream": result,
         "predictions_sha256": file_digest(log),
         "cpu_process_seconds": elapsed_cpu,
         "peak_process_rss_kib": resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,
         "torch_peak_allocated_bytes": torch.cuda.max_memory_allocated(),
         "telemetry": {
-            "device": torch.cuda.get_device_name(0),
+            "device": torch.cuda.get_device_name(),
+            "device_selection": "nvidia-smi matched by current CUDA device UUID",
             "samples": samples,
             "sampling_errors": sampling_errors,
             "integrated_gpu_j": joules,

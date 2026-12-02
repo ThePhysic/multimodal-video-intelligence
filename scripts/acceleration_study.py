@@ -10,6 +10,7 @@ import json
 import platform
 import subprocess
 import sys
+import tempfile
 import threading
 import time
 from datetime import datetime, timezone
@@ -20,7 +21,7 @@ import numpy as np
 import pynvml as nv
 import torch
 
-from p3.backends import OnnxBackend, TensorRTBackend
+from p3.backends import OnnxBackend, TensorRTBackend, cuda_gpu_uuid
 from p3.backends_cuda import _kernel, preprocess as fused
 from p3.perception import CLASSES, load_model, preprocess
 
@@ -115,6 +116,10 @@ def validate(rows, providers):
     baseline = scores["torch-fp32"]
     return {name: {"accuracy": float((x.argmax(1) == labels).mean()),
                    "argmax_agreement_with_torch": float((x.argmax(1) == baseline.argmax(1)).mean()),
+                   "decisions_differing_from_torch": [
+                       {"clip_id": rows[i]["clip_id"], "actual": rows[i]["label"],
+                        "torch": CLASSES[baseline[i].argmax()], "backend": CLASSES[x[i].argmax()]}
+                       for i in np.flatnonzero(x.argmax(1) != baseline.argmax(1))],
                    "max_abs_logit_delta": float(np.abs(x - baseline).max()),
                    "mean_abs_logit_delta": float(np.abs(x - baseline).mean()),
                    "test_clips": len(x),
@@ -173,6 +178,9 @@ def native_replay(rows, model):
         for dev in ("cpu","cuda"):
             cmd = [str(executable), str(MODELS/"targeted.onnx"), version, dev, str(path), str(row["start_s"])]
             values = np.fromstring(subprocess.check_output(cmd, text=True), sep=" ")
+            if (values.shape != (7,) or not np.isfinite(values).all()
+                    or values[3] != expected.argmax() or not np.isclose(values[5], row["start_s"])):
+                raise ValueError("native prediction label, timestamp or result shape differs")
             np.testing.assert_allclose(values[:3], expected, rtol=1e-4, atol=1e-4)
             records.append({"clip_id":row["clip_id"], "device":dev, "model_sha256":version,
                             "observation_s":values[5], "sdk_ms":values[6],
@@ -248,7 +256,7 @@ def preflight():
     nv.nvmlInit()
     try:
         print(json.dumps({"decoded_windows": len(rows), "test":len(test), "telemetry":sample(
-            nv.nvmlDeviceGetHandleByIndex(0))}))
+            nv.nvmlDeviceGetHandleByUUID(cuda_gpu_uuid()))}))
     finally:
         nv.nvmlShutdown()
 
@@ -256,7 +264,7 @@ def preflight():
 @torch.inference_mode()
 def sustained(name, seconds):
     nv.nvmlInit()
-    handle = nv.nvmlDeviceGetHandleByIndex(0)
+    handle = nv.nvmlDeviceGetHandleByUUID(cuda_gpu_uuid())
     board_before = sample(handle)["board_memory_mib"]
     manifest = ROOT/"work/clips.jsonl"
     rows = [r for s in manifest.read_text().splitlines() if (r := json.loads(s))["split"] == "test"]
@@ -275,9 +283,13 @@ def sustained(name, seconds):
             function(rgb.cuda()).cpu()
         samples = [sample(handle)]
         stop = threading.Event()
+        errors = []
         def poll():
-            while not stop.wait(.1):
-                samples.append(sample(handle))
+            try:
+                while not stop.wait(.1):
+                    samples.append(sample(handle))
+            except nv.NVMLError as exc:
+                errors.append(exc)
         worker = threading.Thread(target=poll)
         worker.start()
         latencies = []
@@ -290,6 +302,8 @@ def sustained(name, seconds):
             end = time.perf_counter()
             stop.set()
             worker.join()
+        if errors:
+            raise RuntimeError("GPU telemetry sampling failed") from errors[0]
         samples.append(sample(handle))
         ts = np.array([s["t"] for s in samples])
         watts = np.array([s["board_w"] for s in samples])
@@ -335,6 +349,32 @@ def main(seconds, sections):
     cold["note"] = "session construction wall ms; TensorRT uses its local engine cache when available"
     test_sample = np.random.default_rng(52).choice(len(rows), 16, replace=False)
     cached = raw_batch([rows[i] for i in test_sample])
+    if "quality" in sections:
+        original = json.loads((REPORT / "backends.json").read_text())["engines"]["fp16"]
+        quality_providers = dict(providers)
+        with tempfile.TemporaryDirectory() as directory:
+            # The original timing study stored raw plans locally. Only admit the one
+            # identified by the original published digest and matching build settings.
+            if original["configuration"] == engines["fp16"].configuration:
+                for path in cache.glob("*.plan"):
+                    blob = path.read_bytes()
+                    if hashlib.sha256(blob).hexdigest() == original["plan_sha256"]:
+                        checked = Path(directory) / (path.stem + ".p3plan")
+                        checked.write_bytes((path.stem + original["plan_sha256"]).encode("ascii") + blob)
+                        archived = TensorRTBackend(model_path, "fp16", directory)
+                        if not archived.cache_hit or archived.plan_sha256 != original["plan_sha256"]:
+                            raise ValueError("archived engine has incompatible device or cache identity")
+                        quality_providers["trt-fp16-original"] = archived.predict
+                        break
+            save("backend-quality.json", {
+                "measured_utc": datetime.now(timezone.utc).isoformat(),
+                "class_order": CLASSES, "quality": validate(rows, quality_providers), "batch": 16,
+                "checkpoint_sha256": sha(MODELS / "targeted.pt"), "onnx_sha256": sha(model_path),
+                "corpus_sha256": sha(manifest), "gpu": torch.cuda.get_device_name(),
+                "original_fp16_plan_sha256": original["plan_sha256"],
+                "engines": {k: {"plan_sha256": e.plan_sha256, "configuration": e.configuration}
+                            for k, e in engines.items()},
+            })
     if "backends" in sections:
         first_input = cached[:1].sum(axis=-1, dtype=np.float32)/np.float32(765)
         first = {name: timed(lambda: infer(first_input))[1] for name,infer in providers.items()}
@@ -353,7 +393,7 @@ def main(seconds, sections):
                            "python": sys.version, "gpu": torch.cuda.get_device_name(),
                            "version": {p: importlib.metadata.version(p) for p in
                                        ("torch","onnxruntime-gpu","tensorrt-cu12","cupy-cuda12x","av","numpy")},
-                           "driver": subprocess.check_output(["nvidia-smi","--query-gpu=driver_version",
+                           "driver": subprocess.check_output(["nvidia-smi","-i",cuda_gpu_uuid(),"--query-gpu=driver_version",
                                           "--format=csv,noheader"], text=True).strip()})
     if "kernels" in sections:
         save("kernels.json", profile_ops(cached, model))
@@ -367,7 +407,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--seconds", type=int, default=30)
     stages = ["backends", "kernels", "pipeline", "native", "power"]
-    parser.add_argument("--sections", nargs="+", choices=stages, default=stages)
+    parser.add_argument("--sections", nargs="+", choices=[*stages, "quality"], default=stages)
     parser.add_argument("--preflight", action="store_true", help="verify decoder, export, and NVML access")
     parser.add_argument("--measure-resource", choices=["torch-eager", "trt-fp16-four"],
                         help=argparse.SUPPRESS)

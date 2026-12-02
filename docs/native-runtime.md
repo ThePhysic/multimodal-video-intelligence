@@ -46,6 +46,8 @@ python -m scripts.acceleration_plot
 
 The corpus integration opens publisher video files and validates held-out decoded windows against the exported RGB arrays. The benchmark expects `work/clips.jsonl`, `work/models/targeted.pt` and `work/models/targeted.onnx`. It writes portable summaries and compressed Chrome trace events to `reports/acceleration/`. TensorRT plans contain executable code. Keep `work/engines` private to the application and load only trusted, locally built plans. Rebuild a plan after changes to the driver or runtime.
 
+Each local `.p3plan` cache entry binds its serialized plan to the device and build settings and records the plan SHA-256. The runtime rebuilds mismatched or damaged entries. The registry records the actual plan digest in the runtime configuration because independent TensorRT builds can produce different decisions on borderline clips. [Measured FP16 rebuild](../reports/acceleration/backend-quality.json)
+
 ## Execution interfaces
 
 `OnnxBackend(path, device="cuda")` and `TensorRTBackend(path, precision="fp16", cache_dir=...)` expose `predict(numpy_array)`. Each accepts finite float32 [N,8,64,64] normalized clips and returns independent host logits. TensorRT supports 1–32 samples and allows FP16 tactics when selected. Its public input and output remain FP32. The SDK serializes execution-context use and synchronizes the CUDA stream before returning. The CUDA EP and TensorRT FP32 configuration disable TF32 in the Python benchmark.

@@ -3,14 +3,21 @@ from __future__ import annotations
 
 import hashlib
 import json
-import os
 import platform
-import tempfile
 from functools import lru_cache
 from pathlib import Path
 from threading import Lock
 
 import numpy as np
+
+from .artifacts import atomic_bytes
+
+
+def cuda_gpu_uuid():
+    """Map the current logical CUDA device to the physical UUID used by NVIDIA telemetry."""
+    import torch
+
+    return "GPU-" + str(torch.cuda.get_device_properties(torch.cuda.current_device()).uuid)
 
 
 @lru_cache(maxsize=1)
@@ -60,7 +67,8 @@ class OnnxBackend:
         if (len(inputs) != 1 or len(outputs) != 1 or inputs[0].name != "clips" or
                 outputs[0].name != "logits" or inputs[0].type != "tensor(float)" or
                 outputs[0].type != "tensor(float)" or inputs[0].shape[1:] != [8, 64, 64] or
-                outputs[0].shape[1:] != [3]):
+                outputs[0].shape[1:] != [3] or isinstance(inputs[0].shape[0], int) or
+                isinstance(outputs[0].shape[0], int)):
             raise ValueError("incompatible ONNX interface")
         self.device = device
 
@@ -93,17 +101,24 @@ class TensorRTBackend:
                                   platform=[system.system, system.release, system.machine])
         local_key = {**self.configuration, "gpu_uuid": str(props.uuid)}
         key = hashlib.sha256(json.dumps(local_key, sort_keys=True).encode()).hexdigest()
-        target = Path(cache_dir) / (key + ".plan") if cache_dir is not None else None
+        # Store the configuration key, digest and raw plan together so an interrupted
+        # or concurrent build cannot pair a plan with another builder's metadata.
+        target = Path(cache_dir) / (key + ".p3plan") if cache_dir is not None else None
         self.logger = _trt_logger()
         self.runtime = trt.Runtime(self.logger)
         self.engine = None
         self.cache_hit = False
         if target is not None and target.is_file():
-            loaded = target.read_bytes()
-            self.engine = self.runtime.deserialize_cuda_engine(loaded)
-            if self.engine is not None:
-                self.plan_sha256 = hashlib.sha256(loaded).hexdigest()
-                self.cache_hit = True
+            with target.open("rb") as stream:
+                stored_key = stream.read(64)
+                stored_digest = stream.read(64)
+                loaded = stream.read()
+            digest = hashlib.sha256(loaded).hexdigest()
+            if stored_key == key.encode("ascii") and stored_digest == digest.encode("ascii"):
+                self.engine = self.runtime.deserialize_cuda_engine(loaded)
+                if self.engine is not None:
+                    self.plan_sha256 = digest
+                    self.cache_hit = True
         if self.engine is None:
             builder = trt.Builder(self.logger)
             network = builder.create_network(0)
@@ -133,16 +148,8 @@ class TensorRTBackend:
                 raise RuntimeError("TensorRT engine initialization failed")
             self.plan_sha256 = hashlib.sha256(bytes(plan)).hexdigest()
             if target is not None:
-                target.parent.mkdir(parents=True, exist_ok=True)
-                temp = None
-                try:
-                    with tempfile.NamedTemporaryFile(dir=target.parent, delete=False) as f:
-                        temp = Path(f.name)
-                        f.write(bytes(plan))
-                    os.replace(temp, target)
-                finally:
-                    if temp is not None:
-                        temp.unlink(missing_ok=True)
+                header = (key + self.plan_sha256).encode("ascii")
+                atomic_bytes(target, header + bytes(plan))
         self.context = self.engine.create_execution_context()
         if self.context is None:
             raise RuntimeError("TensorRT context creation failed")
@@ -160,6 +167,8 @@ class TensorRTBackend:
         with self.lock, torch.cuda.device(self.device):
             if not self.context.set_input_shape("clips", tuple(tensor.shape)):
                 raise RuntimeError("TensorRT rejected shape")
+            if tuple(self.context.get_tensor_shape("logits")) != (len(tensor), 3):
+                raise ValueError("TensorRT output shape does not match the requested batch")
             output = torch.empty((len(tensor), 3), device=tensor.device, dtype=tensor.dtype)
             if not (self.context.set_tensor_address("clips", tensor.data_ptr()) and
                     self.context.set_tensor_address("logits", output.data_ptr())):

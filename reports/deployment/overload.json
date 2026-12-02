@@ -7,9 +7,9 @@
   "dropped_windows": 212,
   "hop_frames": 1,
   "latency_ms": {
-    "p50": 2.5,
-    "p95": 4.6,
-    "p99": 76.9
+    "p50": 2.9,
+    "p95": 5.5,
+    "p99": 96.3
   },
   "latency_over_10s": 0,
   "max_queue": 1,
@@ -18,11 +18,11 @@
   "paced_from_source_pts": false,
   "policy": "evict oldest queued window",
   "precision": "fp16",
-  "prediction_hz": 66.54875406479819,
+  "prediction_hz": 70.10634080306353,
   "processed_windows": 146,
   "source_name": "robot-replay.mkv",
   "source_sha256": "da622380f9ce4c820b75804026059a4be6c4b51864bb792ccb2ba39f80f94a9a",
   "submitted_windows": 358,
-  "wall_seconds": 2.1938802920012677,
+  "wall_seconds": 2.082550569999512,
   "window_frames": 43
 }

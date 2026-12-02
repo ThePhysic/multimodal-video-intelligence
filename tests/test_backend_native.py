@@ -38,6 +38,19 @@ def test_onnx_cpu_reference(reference):
     np.testing.assert_allclose(OnnxBackend(path).predict(clips), expected, atol=1e-6)
 
 
+def test_onnx_rejects_fixed_batch_interface(reference):
+    pytest.importorskip("onnxruntime")
+    import onnx
+
+    path, _, _, _ = reference
+    model = onnx.load(path)
+    for value in (model.graph.input[0], model.graph.output[0]):
+        value.type.tensor_type.shape.dim[0].dim_value = 1
+    onnx.save(model, path)
+    with pytest.raises(ValueError, match="incompatible ONNX"):
+        OnnxBackend(path)
+
+
 requires_native = pytest.mark.skipif(os.getenv("P3_NATIVE_TESTS") != "1", reason="native build required")
 
 
@@ -47,6 +60,29 @@ def test_explicit_cuda_device(reference):
     np.testing.assert_allclose(OnnxBackend(path, device="cuda:0").predict(clips), expected, atol=1e-6)
     with pytest.raises(ValueError, match="unavailable"):
         OnnxBackend(path, device="cuda:999")
+
+
+@requires_native
+def test_default_cuda_sdk_pins_device_and_excludes_warmup(tmp_path):
+    from types import SimpleNamespace
+    import torch
+    from p3.perception import ARCHITECTURE, CLASSES, SAMPLE_SHAPE, TemporalCNN
+    from p3.sdk import Perception
+
+    checkpoint = tmp_path / "test.pt"
+    torch.save({"architecture": ARCHITECTURE, "classes": CLASSES,
+                "state_dict": TemporalCNN().state_dict()}, checkpoint)
+    record = {"version": "fixture", "checkpoint": checkpoint}
+    registry = SimpleNamespace(get=lambda _: record, verified=lambda path: path)
+    sdk = Perception(registry, device="cuda")
+    assert sdk.device.index == torch.cuda.current_device()
+    sdk.warmup()
+    assert sdk.stats()["processed"] == 0 and sdk.stats()["predictions"] == {}
+    frames = np.zeros(SAMPLE_SHAPE, np.uint8)
+    with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
+        predictions = list(pool.map(sdk.predict, (frames, frames)))
+    assert sdk.stats()["processed"] == 2
+    assert sdk.stats()["predictions"] == {predictions[0]["label"]: 2}
 
 
 @requires_native
@@ -76,3 +112,32 @@ def test_tensor_rt_reference_and_concurrent_calls(reference, precision, tmp_path
     np.testing.assert_allclose(np.concatenate(results), expected, atol=3e-3)
     np.testing.assert_allclose(engine.predict_rgb(rgb), expected, atol=3e-3)
     np.testing.assert_allclose(TensorRTBackend(path, precision, tmp_path).predict(clips), expected, atol=3e-3)
+
+
+@requires_native
+def test_cache_repairs_valid_plan_from_another_model(reference, tmp_path):
+    import onnx
+    from onnx import numpy_helper
+
+    path, _, clips, expected = reference
+    cache = tmp_path / "engines"
+    TensorRTBackend(path, cache_dir=cache)
+    (original_entry,) = cache.iterdir()
+    other = tmp_path / "other.onnx"
+    proto = onnx.load(path)
+    weights = proto.graph.initializer[0]
+    weights.CopyFrom(numpy_helper.from_array(-numpy_helper.to_array(weights), "weights"))
+    onnx.save(proto, other)
+    different = TensorRTBackend(other, cache_dir=cache)
+    np.testing.assert_allclose(different.predict(clips), -expected, atol=1e-5)
+    (other_entry,) = set(cache.iterdir()) - {original_entry}
+    wrong = other_entry.read_bytes()
+    original_entry.write_bytes(wrong)
+    restored = TensorRTBackend(path, cache_dir=cache)
+    assert not restored.cache_hit
+    np.testing.assert_allclose(restored.predict(clips), expected, atol=1e-5)
+    # Damaging only the payload must also miss even if the configuration key is intact.
+    good = original_entry.read_bytes()
+    original_entry.write_bytes(good[:-1] + bytes([good[-1] ^ 1]))
+    assert not TensorRTBackend(path, cache_dir=cache).cache_hit
+    assert TensorRTBackend(path, cache_dir=cache).cache_hit
