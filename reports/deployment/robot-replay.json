@@ -1,0 +1,9 @@
+{
+  "codec": "libx264, yuv420p, CRF 19; timestamps rounded to milliseconds",
+  "duration_between_frame_pts_s": 72.094,
+  "frames": 1225,
+  "max_timestamp_error_s": 0.0004989999999978068,
+  "purpose": "resource and timing measurement on a robot recording; no ground-truth KTH actions",
+  "source_manifest_sha256": "32853213b5bcbb266a7c4a7b0cf6e4fed36405ff87781b60a4949ca726fdbbab",
+  "video_sha256": "da622380f9ce4c820b75804026059a4be6c4b51864bb792ccb2ba39f80f94a9a"
+}

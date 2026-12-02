@@ -1,0 +1,28 @@
+{
+  "backend": "tensorrt",
+  "capacity": 1,
+  "deadline_misses": 2,
+  "deadline_ms": 40.0,
+  "decoded_frames": 400,
+  "dropped_windows": 212,
+  "hop_frames": 1,
+  "latency_ms": {
+    "p50": 2.5,
+    "p95": 4.6,
+    "p99": 76.9
+  },
+  "latency_over_10s": 0,
+  "max_queue": 1,
+  "measurement": "last-frame presentation deadline to output (paced); decode delivery to output (unpaced); window acquisition precedes this boundary",
+  "model_version": "d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0",
+  "paced_from_source_pts": false,
+  "policy": "evict oldest queued window",
+  "precision": "fp16",
+  "prediction_hz": 66.54875406479819,
+  "processed_windows": 146,
+  "source_name": "robot-replay.mkv",
+  "source_sha256": "da622380f9ce4c820b75804026059a4be6c4b51864bb792ccb2ba39f80f94a9a",
+  "submitted_windows": 358,
+  "wall_seconds": 2.1938802920012677,
+  "window_frames": 43
+}

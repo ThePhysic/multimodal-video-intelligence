@@ -15,15 +15,36 @@ import numpy as np
 from .artifacts import file_digest, write_json
 
 
-def replay(sdk, source: Path, log_path: Path, *, window=43, hop=1, capacity=2,
-           deadline_ms=40.0, paced=True, max_frames=None):
-    if window < 8 or hop < 1 or capacity < 1 or deadline_ms <= 0 or (max_frames is not None and max_frames < 1):
+def replay(
+    sdk,
+    source: Path,
+    log_path: Path,
+    *,
+    window=43,
+    hop=1,
+    capacity=2,
+    deadline_ms=40.0,
+    paced=True,
+    max_frames=None,
+):
+    if (
+        window < 8
+        or hop < 1
+        or capacity < 1
+        or deadline_ms <= 0
+        or (max_frames is not None and max_frames < 1)
+    ):
         raise ValueError("invalid streaming configuration")
     source_sha = file_digest(source)
     frames = queue.Queue(maxsize=capacity)
     stop, done = threading.Event(), threading.Event()
     errors = []
-    counters = {"decoded_frames": 0, "submitted_windows": 0, "dropped_windows": 0, "max_queue": 0}
+    counters = {
+        "decoded_frames": 0,
+        "submitted_windows": 0,
+        "dropped_windows": 0,
+        "max_queue": 0,
+    }
     indices = np.linspace(0, window - 1, 8).round().astype(int)
     log_path.parent.mkdir(parents=True, exist_ok=True)
     summary_path = log_path.with_suffix(".summary.json")
@@ -53,11 +74,19 @@ def replay(sdk, source: Path, log_path: Path, *, window=43, hop=1, capacity=2,
                     due = origin + pts - first_pts if paced else time.perf_counter()
                     if paced and stop.wait(max(0, due - time.perf_counter())):
                         break
-                    pixels = frame.reformat(width=64, height=64, format="rgb24", interpolation="BILINEAR").to_ndarray()
+                    pixels = frame.reformat(
+                        width=64, height=64, format="rgb24", interpolation="BILINEAR"
+                    ).to_ndarray()
                     history.append((pts, pixels))
                     counters["decoded_frames"] += 1
                     if len(history) == window and (index - window + 1) % hop == 0:
-                        packet = (index, history[0][0], pts, due, [history[i][1] for i in indices])
+                        packet = (
+                            index,
+                            history[0][0],
+                            pts,
+                            due,
+                            [history[i][1] for i in indices],
+                        )
                         while True:
                             try:
                                 frames.put_nowait(packet)
@@ -69,10 +98,12 @@ def replay(sdk, source: Path, log_path: Path, *, window=43, hop=1, capacity=2,
                                 except queue.Empty:
                                     continue
                         counters["submitted_windows"] += 1
-                        counters["max_queue"] = max(counters["max_queue"], frames.qsize())
+                        counters["max_queue"] = max(
+                            counters["max_queue"], frames.qsize()
+                        )
                     if max_frames and index + 1 >= max_frames:
                         break
-        except Exception as exc:
+        except Exception as exc:  # noqa: BLE001 -- propagate decoder thread errors to the caller.
             errors.append(exc)
         finally:
             done.set()
@@ -86,7 +117,7 @@ def replay(sdk, source: Path, log_path: Path, *, window=43, hop=1, capacity=2,
         try:
             while not done.is_set() or not frames.empty():
                 try:
-                    index, begin, end, due, pixels = frames.get(timeout=.05)
+                    index, begin, end, due, pixels = frames.get(timeout=0.05)
                 except queue.Empty:
                     continue
                 prediction = sdk.predict(np.stack(pixels))
@@ -94,8 +125,19 @@ def replay(sdk, source: Path, log_path: Path, *, window=43, hop=1, capacity=2,
                 count += 1
                 misses += int(latency > deadline_ms)
                 histogram[min(int(np.ceil(latency * 10)), len(histogram) - 1)] += 1
-                log.write(json.dumps({**prediction, "frame": index, "start_s": begin, "end_s": end,
-                                      "source_sha256": source_sha, "latency_ms": latency}) + "\n")
+                log.write(
+                    json.dumps(
+                        {
+                            **prediction,
+                            "frame": index,
+                            "start_s": begin,
+                            "end_s": end,
+                            "source_sha256": source_sha,
+                            "latency_ms": latency,
+                        }
+                    )
+                    + "\n"
+                )
         finally:
             stop.set()
             thread.join()
@@ -110,12 +152,28 @@ def replay(sdk, source: Path, log_path: Path, *, window=43, hop=1, capacity=2,
         idx = int(np.searchsorted(cumulative, int(np.ceil(count * q))))
         return idx / 10 if idx < len(histogram) - 1 else None
 
-    result = {**counters, "processed_windows": count, "wall_seconds": runtime, "prediction_hz": count / runtime,
-              "deadline_ms": deadline_ms, "deadline_misses": misses, "window_frames": window, "hop_frames": hop,
-              "latency_ms": {p: quantile(q) for p, q in [("p50", .5), ("p95", .95), ("p99", .99)]},
-              "latency_over_10s": int(histogram[-1]), "policy": "evict oldest queued window", "capacity": capacity,
-              "paced_from_source_pts": paced, "source_sha256": source_sha, "source_name": source.name,
-              "model_version": sdk.record["version"], "backend": sdk.backend, "precision": sdk.precision,
-              "measurement": "last-frame presentation deadline to output (paced); decode delivery to output (unpaced); window acquisition precedes this boundary"}
+    result = {
+        **counters,
+        "processed_windows": count,
+        "wall_seconds": runtime,
+        "prediction_hz": count / runtime,
+        "deadline_ms": deadline_ms,
+        "deadline_misses": misses,
+        "window_frames": window,
+        "hop_frames": hop,
+        "latency_ms": {
+            p: quantile(q) for p, q in [("p50", 0.5), ("p95", 0.95), ("p99", 0.99)]
+        },
+        "latency_over_10s": int(histogram[-1]),
+        "policy": "evict oldest queued window",
+        "capacity": capacity,
+        "paced_from_source_pts": paced,
+        "source_sha256": source_sha,
+        "source_name": source.name,
+        "model_version": sdk.record["version"],
+        "backend": sdk.backend,
+        "precision": sdk.precision,
+        "measurement": "last-frame presentation deadline to output (paced); decode delivery to output (unpaced); window acquisition precedes this boundary",
+    }
     write_json(summary_path, result)
     return result

@@ -4,7 +4,7 @@ import json
 from collections import Counter
 from pathlib import Path
 
-from .artifacts import digest, file_digest, scoped, write_json
+from .artifacts import atomic_bytes, digest, file_digest, scoped, write_json
 
 
 def check_splits(rows):
@@ -66,3 +66,25 @@ def open_dataset(root: Path, manifest: Path):
         if file_digest(scoped(root, row["frames_path"])) != row["frames_sha256"]:
             raise ValueError(f"clip content changed: {row['clip_id']}")
     return data["clips"]
+
+
+def export_parquet(root: Path, manifest: Path):
+    """Produce a standard columnar clip table from a verified curated dataset."""
+    import pyarrow as pa
+    import pyarrow.parquet as pq
+
+    rows = open_dataset(root, manifest)
+    metadata = json.loads(manifest.read_text())
+    dataset_id = metadata["sha256"]
+    table = pa.Table.from_pylist(rows).replace_schema_metadata(
+        {
+            b"p3.dataset_sha256": dataset_id.encode(),
+            b"p3.license": metadata["license"].encode(),
+            b"p3.selection": json.dumps(metadata["selection"], sort_keys=True).encode(),
+        }
+    )
+    stream = pa.BufferOutputStream()
+    pq.write_table(table, stream, compression="zstd")
+    destination = root / "work/datasets" / (dataset_id + ".parquet")
+    atomic_bytes(destination, stream.getvalue().to_pybytes())
+    return destination

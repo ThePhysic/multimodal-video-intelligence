@@ -16,6 +16,10 @@ def parser():
         sub.add_argument("query", nargs="?", default="")
         sub.add_argument("--action")
         sub.add_argument("--scene")
+        sub.add_argument("--recording-id")
+        sub.add_argument("--start-s", type=float)
+        sub.add_argument("--end-s", type=float)
+        sub.add_argument("--max-confidence", type=float)
         sub.add_argument("--split", choices=("train", "dev", "test"))
         sub.add_argument("--limit", type=int, default=10)
         sub.add_argument("--offset", type=int, default=0)
@@ -27,6 +31,7 @@ def parser():
     sub.add_argument("--epochs", type=int, default=5)
     sub.add_argument("--parent-version")
     subs.add_parser("register-run").add_argument("run")
+    subs.add_parser("export-parquet").add_argument("manifest", type=Path)
     sub = subs.add_parser("register")
     sub.add_argument("arm", choices=("baseline", "random", "targeted"))
     subs.add_parser("promote").add_argument("version")
@@ -66,13 +71,28 @@ def parser():
 
 def execute(args):
     root, name = args.root.resolve(), args.command
+    if name == "export-parquet":
+        from .curation import export_parquet
+
+        return {"table": str(export_parquet(root, args.manifest))}
     if name in ("search", "export-search"):
         from .curation import export_dataset
         from .vision import SearchIndex
 
         index = SearchIndex(root / "work/vision/index")
         filters = {
-            k: getattr(args, k) for k in ("action", "scene", "split", "limit", "offset")
+            k: getattr(args, k)
+            for k in (
+                "action",
+                "scene",
+                "recording_id",
+                "start_s",
+                "end_s",
+                "max_confidence",
+                "split",
+                "limit",
+                "offset",
+            )
         }
         hits = index.search(args.query, **filters)
         if name == "search":

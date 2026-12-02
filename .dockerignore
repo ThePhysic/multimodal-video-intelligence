@@ -1,0 +1,11 @@
+*
+!pyproject.toml
+!environments/
+!environments/research.txt
+!p3/
+!p3/*.py
+!p3/*.html
+!p3/*.cu
+!release/
+!release/kth-v1/
+!release/kth-v1/*

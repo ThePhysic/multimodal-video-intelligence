@@ -38,7 +38,7 @@ async function search(){
 }
 const error=e=>{el('status').textContent=e.message};
 el('form').onsubmit=e=>{e.preventDefault();search().catch(error)};
-el('export').onclick=async()=>{try{const d=await api('/api/export',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({ids:[...chosen],search:searchParams})});el('status').textContent='Exported '+d.clips+' clips to '+d.manifest}catch(e){error(e)}};
+el('export').onclick=async()=>{try{const d=await api('/api/export',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({ids:[...chosen],search:searchParams})});el('status').textContent='Exported '+d.clips+(d.clips===1?' clip to ':' clips to ')+d.manifest}catch(e){error(e)}};
 async function start(){const cfg=await api('/api/config');
  for(const v of cfg.queries)el('queries').append(new Option(v,v));
  for(const k of ['action','scene'])for(const v of cfg.taxonomy[k])el(k).append(new Option(v,v));

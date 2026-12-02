@@ -16,7 +16,10 @@ from .vision import SearchIndex
 
 def clip_mp4(root, row):
     buffer = io.BytesIO()
-    with av.open(str(scoped(root, row["source_path"]))) as source, av.open(buffer, "w", format="mp4") as out:
+    with (
+        av.open(str(scoped(root, row["source_path"]))) as source,
+        av.open(buffer, "w", format="mp4") as out,
+    ):
         video = source.streams.video[0]
         stream = out.add_stream("libx264", rate=video.average_rate)
         stream.width, stream.height = video.width, video.height
@@ -38,7 +41,17 @@ def clip_mp4(root, row):
 def serve(root, port):
     rows = {r["clip_id"]: r for r in read_rows(root / "work/clips.jsonl")}
     index = SearchIndex(root / "work/vision/index")
-    predictions = {r["clip_id"]: r for r in json.loads((root / "reports/perception/test_predictions.json").read_text())}
+    predictions = {
+        r["clip_id"]: r
+        for r in json.loads(
+            (root / "reports/perception/test_predictions.json").read_text()
+        )
+    }
+    development = root / "reports/deployment/development_predictions.json"
+    if development.exists():
+        predictions.update(
+            {r["clip_id"]: r for r in json.loads(development.read_text())}
+        )
     report = json.loads((root / "reports/perception/study.json").read_text())
     lock = threading.Lock()
     html = Path(__file__).with_name("viewer.html").read_bytes()
@@ -53,7 +66,9 @@ def serve(root, port):
             self.wfile.write(body)
 
         def data(self, value, status=200):
-            self.reply(json.dumps(value, allow_nan=False).encode(), "application/json", status)
+            self.reply(
+                json.dumps(value, allow_nan=False).encode(), "application/json", status
+            )
 
         def do_GET(self):
             url = urlsplit(self.path)
@@ -62,16 +77,40 @@ def serve(root, port):
                 if url.path == "/":
                     self.reply(html, "text/html; charset=utf-8")
                 elif url.path == "/api/config":
-                    self.data({"queries": index.meta["query_text"], "taxonomy": index.meta["taxonomy"],
-                               "failure": report["failure"], "models": report["models"], "clips": len(rows)})
+                    self.data(
+                        {
+                            "queries": index.meta["query_text"],
+                            "taxonomy": {
+                                key: list(values)
+                                for key, values in index.meta["taxonomy"].items()
+                            },
+                            "failure": report["failure"],
+                            "models": report["models"],
+                            "clips": len(rows),
+                        }
+                    )
                 elif url.path == "/api/search":
                     with lock:
-                        results = index.search(params.get("q", ""), action=params.get("action"),
-                                               scene=params.get("scene"), split=params.get("split"), limit=len(rows))
+                        results = index.search(
+                            params.get("q", ""),
+                            action=params.get("action"),
+                            scene=params.get("scene"),
+                            split=params.get("split"),
+                            limit=len(rows),
+                        )
                     if params.get("failures") == "1":
-                        results = [r for r in results if r["clip_id"] in set(report["failure"]["development_queries"])]
-                    self.data([{**r, "frame_range": rows[r["clip_id"]]["frame_range"],
-                                "perception": predictions.get(r["clip_id"])} for r in results[:48]])
+                        failures = set(report["failure"]["development_queries"])
+                        results = [r for r in results if r["clip_id"] in failures]
+                    self.data(
+                        [
+                            {
+                                **r,
+                                "frame_range": rows[r["clip_id"]]["frame_range"],
+                                "perception": predictions.get(r["clip_id"]),
+                            }
+                            for r in results[:48]
+                        ]
+                    )
                 elif url.path == "/clip.mp4":
                     self.reply(clip_mp4(root, rows[params["id"]]), "video/mp4")
                 else:
@@ -84,9 +123,11 @@ def serve(root, port):
                 return self.data({"error": "unknown route"}, 404)
             # Browser writes require a same-origin JSON request to this loopback service.
             host = self.headers.get("Host", "")
-            if (host not in (f"127.0.0.1:{port}", f"localhost:{port}") or
-                self.headers.get("Origin", f"http://{host}") != f"http://{host}" or
-                self.headers.get_content_type() != "application/json"):
+            if (
+                host not in (f"127.0.0.1:{port}", f"localhost:{port}")
+                or self.headers.get("Origin", f"http://{host}") != f"http://{host}"
+                or self.headers.get_content_type() != "application/json"
+            ):
                 return self.data({"error": "same-origin JSON required"}, 403)
             try:
                 size = int(self.headers.get("Content-Length", "0"))
@@ -97,9 +138,21 @@ def serve(root, port):
                 if not isinstance(requested, list) or not 0 < len(requested) <= 48:
                     raise ValueError("select up to 48 clips")
                 chosen = [rows[i] for i in requested]
-                manifest = export_dataset(root, chosen, {"method": "reviewed search results",
-                                          "search": req["search"], "annotation_version": index.rows[0]["annotation_version"]})
-                self.data({"manifest": manifest.relative_to(root).as_posix(), "clips": len(chosen)})
+                manifest = export_dataset(
+                    root,
+                    chosen,
+                    {
+                        "method": "reviewed search results",
+                        "search": req["search"],
+                        "annotation_version": index.rows[0]["annotation_version"],
+                    },
+                )
+                self.data(
+                    {
+                        "manifest": manifest.relative_to(root).as_posix(),
+                        "clips": len(chosen),
+                    }
+                )
             except (ValueError, KeyError, TypeError) as exc:
                 self.data({"error": str(exc)}, 400)
 
