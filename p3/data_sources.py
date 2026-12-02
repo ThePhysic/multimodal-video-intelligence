@@ -1,4 +1,5 @@
 """Verified, local acquisition of the non-commercial KTH Actions corpus."""
+
 from __future__ import annotations
 
 import hashlib
@@ -16,7 +17,9 @@ from .artifacts import atomic_bytes, file_digest as digest
 
 CONFIG = Path(__file__).resolve().parents[1] / "configs" / "data-kth.json"
 RAW = Path("work/raw")
-NAME = re.compile(r"(?P<id>person(?P<subject>\d\d)_(?P<action>[a-z]+)_d(?P<scenario>[1-4]))")
+NAME = re.compile(
+    r"(?P<id>person(?P<subject>\d\d)_(?P<action>[a-z]+)_d(?P<scenario>[1-4]))"
+)
 
 
 def config_at(root: Path, source_default: Path) -> dict:
@@ -24,7 +27,9 @@ def config_at(root: Path, source_default: Path) -> dict:
     if not path.is_file():
         path = source_default
     if not path.is_file():
-        raise FileNotFoundError(f"Run from the research checkout or pass its path with --root ({path.name})")
+        raise FileNotFoundError(
+            f"Run from the research checkout or pass its path with --root ({path.name})"
+        )
     return json.loads(path.read_text())
 
 
@@ -58,7 +63,10 @@ def extract_videos(root: Path, path: Path) -> None:
                 # ZIP reader also verifies the member CRC on complete read.
                 data = source.read()
             target = root / RAW / path.stem / basename
-            if not target.is_file() or digest(target) != hashlib.sha256(data).hexdigest():
+            if (
+                not target.is_file()
+                or digest(target) != hashlib.sha256(data).hexdigest()
+            ):
                 atomic_bytes(target, data)
 
 
@@ -75,16 +83,24 @@ def recordings(root: Path) -> list[dict]:
     config = config_at(root, CONFIG)
     protocol = root / RAW / "00sequences.txt"
     if digest(protocol) != config["sha256"]["00sequences.txt"]:
-        raise ValueError("KTH annotation register differs from the verified publisher file")
-    split = {f"person{number:02}": group for group, subjects in config["split_subjects"].items()
-             for number in subjects}
+        raise ValueError(
+            "KTH annotation register differs from the verified publisher file"
+        )
+    split = {
+        f"person{number:02}": group
+        for group, subjects in config["split_subjects"].items()
+        for number in subjects
+    }
     items = []
     for line in protocol.read_text().splitlines():
         match = NAME.match(line)
         if not match or match["action"] not in config["actions"]:
             continue
         name, action = match["id"], match["action"]
-        ranges = [tuple(map(int, pair)) for pair in re.findall(r"(\d+)\s*-\s*(\d+)", line[match.end():])]
+        ranges = [
+            tuple(map(int, pair))
+            for pair in re.findall(r"(\d+)\s*-\s*(\d+)", line[match.end() :])
+        ]
         if not ranges:
             if "missing" in line.lower():
                 continue
@@ -92,11 +108,18 @@ def recordings(root: Path) -> list[dict]:
         if any(first < 1 or last < first for first, last in ranges):
             raise ValueError(f"Invalid frame intervals for {name}: {ranges}")
         source = RAW / action / (name + "_uncomp.avi")
-        items.append(dict(recording_id=name, source_path=source.as_posix(),
-                          split=split[name[:8]], subject=name[:8], label=action,
-                          scenario=int(match["scenario"]),
-                          scene="indoor" if match["scenario"] == "4" else "outdoor",
-                          ranges=ranges))
+        items.append(
+            dict(
+                recording_id=name,
+                source_path=source.as_posix(),
+                split=split[name[:8]],
+                subject=name[:8],
+                label=action,
+                scenario=int(match["scenario"]),
+                scene="indoor" if match["scenario"] == "4" else "outdoor",
+                ranges=ranges,
+            )
+        )
     if len({x["recording_id"] for x in items}) != len(items) or not items:
         raise ValueError("KTH register is empty or contains duplicate recording IDs")
     return items

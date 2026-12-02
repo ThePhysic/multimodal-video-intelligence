@@ -1,0 +1,191 @@
+{
+  "runs": [
+    {
+      "mode": "serial",
+      "workers": 1,
+      "worker_processes": 1,
+      "peak_simultaneous_records": 1,
+      "summed_record_worker_wall_s": {
+        "source_hash": 12.620877135008413,
+        "decode_and_resize": 43.07336434198987,
+        "materialize": 56.30230842300625
+      },
+      "summed_record_cpu_s": 41.75982571700001,
+      "cache_hits": 0,
+      "recordings": 299,
+      "clips": 1194,
+      "wall_seconds": 112.20690072999969,
+      "video_hours": 1.8015555555555554,
+      "video_hours_per_wall_hour": 57.80036662456364,
+      "source_frames": 162140,
+      "exclusions": [],
+      "split_counts": {
+        "dev": 384,
+        "test": 432,
+        "train": 378
+      },
+      "clip_rows_sha256": "00a35dec04555bdb5cdb4065dc51374818b38e4632d962ca5b6efc26069ec409"
+    },
+    {
+      "mode": "daft",
+      "workers": 4,
+      "worker_processes": 4,
+      "peak_simultaneous_records": 4,
+      "summed_record_worker_wall_s": {
+        "decode_and_resize": 50.52939521202825,
+        "materialize": 43.276481216011234,
+        "source_hash": 14.185004291995938
+      },
+      "summed_record_cpu_s": 48.192906595000004,
+      "cache_hits": 0,
+      "recordings": 299,
+      "clips": 1194,
+      "wall_seconds": 30.680497773999377,
+      "video_hours": 1.8015555555555554,
+      "video_hours_per_wall_hour": 211.3916158653825,
+      "source_frames": 162140,
+      "exclusions": [],
+      "split_counts": {
+        "dev": 384,
+        "test": 432,
+        "train": 378
+      },
+      "clip_rows_sha256": "00a35dec04555bdb5cdb4065dc51374818b38e4632d962ca5b6efc26069ec409"
+    },
+    {
+      "mode": "daft",
+      "workers": 4,
+      "worker_processes": 4,
+      "peak_simultaneous_records": 4,
+      "summed_record_worker_wall_s": {
+        "decode_and_resize": 51.37048358596985,
+        "materialize": 44.458017858005405,
+        "source_hash": 14.92424365898296
+      },
+      "summed_record_cpu_s": 49.95781357099998,
+      "cache_hits": 0,
+      "recordings": 299,
+      "clips": 1194,
+      "wall_seconds": 30.951876793998963,
+      "video_hours": 1.8015555555555554,
+      "video_hours_per_wall_hour": 209.53818222930656,
+      "source_frames": 162140,
+      "exclusions": [],
+      "split_counts": {
+        "dev": 384,
+        "test": 432,
+        "train": 378
+      },
+      "clip_rows_sha256": "00a35dec04555bdb5cdb4065dc51374818b38e4632d962ca5b6efc26069ec409"
+    },
+    {
+      "mode": "serial",
+      "workers": 1,
+      "worker_processes": 1,
+      "peak_simultaneous_records": 1,
+      "summed_record_worker_wall_s": {
+        "source_hash": 15.467484767996211,
+        "decode_and_resize": 57.52056331597123,
+        "materialize": 70.49487959201542
+      },
+      "summed_record_cpu_s": 56.65097693999995,
+      "cache_hits": 0,
+      "recordings": 299,
+      "clips": 1194,
+      "wall_seconds": 143.68924170699938,
+      "video_hours": 1.8015555555555554,
+      "video_hours_per_wall_hour": 45.13629498598762,
+      "source_frames": 162140,
+      "exclusions": [],
+      "split_counts": {
+        "dev": 384,
+        "test": 432,
+        "train": 378
+      },
+      "clip_rows_sha256": "00a35dec04555bdb5cdb4065dc51374818b38e4632d962ca5b6efc26069ec409"
+    },
+    {
+      "mode": "serial",
+      "workers": 1,
+      "worker_processes": 1,
+      "peak_simultaneous_records": 1,
+      "summed_record_worker_wall_s": {
+        "source_hash": 14.941226317007022,
+        "decode_and_resize": 54.6896720270106,
+        "materialize": 62.45595458898788
+      },
+      "summed_record_cpu_s": 53.273417179999825,
+      "cache_hits": 0,
+      "recordings": 299,
+      "clips": 1194,
+      "wall_seconds": 132.2847307810007,
+      "video_hours": 1.8015555555555554,
+      "video_hours_per_wall_hour": 49.02757832827286,
+      "source_frames": 162140,
+      "exclusions": [],
+      "split_counts": {
+        "dev": 384,
+        "test": 432,
+        "train": 378
+      },
+      "clip_rows_sha256": "00a35dec04555bdb5cdb4065dc51374818b38e4632d962ca5b6efc26069ec409"
+    },
+    {
+      "mode": "daft",
+      "workers": 4,
+      "worker_processes": 4,
+      "peak_simultaneous_records": 4,
+      "summed_record_worker_wall_s": {
+        "decode_and_resize": 45.375008171991794,
+        "materialize": 41.39912100398578,
+        "source_hash": 13.269115683000564
+      },
+      "summed_record_cpu_s": 43.271264632,
+      "cache_hits": 0,
+      "recordings": 299,
+      "clips": 1194,
+      "wall_seconds": 28.470467898001516,
+      "video_hours": 1.8015555555555554,
+      "video_hours_per_wall_hour": 227.80096285158896,
+      "source_frames": 162140,
+      "exclusions": [],
+      "split_counts": {
+        "dev": 384,
+        "test": 432,
+        "train": 378
+      },
+      "clip_rows_sha256": "00a35dec04555bdb5cdb4065dc51374818b38e4632d962ca5b6efc26069ec409"
+    }
+  ],
+  "warm_recovery": {
+    "mode": "daft",
+    "workers": 4,
+    "worker_processes": 4,
+    "peak_simultaneous_records": 4,
+    "summed_record_worker_wall_s": {
+      "cache_verify": 15.236544770019464,
+      "source_hash": 16.253292495974165
+    },
+    "summed_record_cpu_s": 3.8570687850000014,
+    "cache_hits": 299,
+    "recordings": 299,
+    "clips": 1194,
+    "wall_seconds": 9.516672240000844,
+    "video_hours": 1.8015555555555554,
+    "video_hours_per_wall_hour": 681.4987252308086,
+    "source_frames": 162140,
+    "exclusions": [],
+    "split_counts": {
+      "dev": 384,
+      "test": 432,
+      "train": 378
+    },
+    "clip_rows_sha256": "00a35dec04555bdb5cdb4065dc51374818b38e4632d962ca5b6efc26069ec409"
+  },
+  "daft": "0.7.26",
+  "pyav": "19.0.2",
+  "numpy": "2.5.5",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "python": "3.12.16",
+  "measurement": "source hashing through decode, NPY/cache-record writes and row collection; excludes download, extraction and final manifest publication"
+}

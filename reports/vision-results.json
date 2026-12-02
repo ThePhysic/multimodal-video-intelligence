@@ -1,0 +1,735 @@
+{
+  "clip_counts": {
+    "dev": 384,
+    "test": 432,
+    "train": 378
+  },
+  "config_sha256": "57d7a6046c57a8eaab613616bfd59377cd78f90c4f014ef25bfec83c1ed52716",
+  "device": "cuda",
+  "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "encoder_parameters": {
+    "student_revision": "a2a8c6eaa2549ad66eb7c31b85022bf58273a26c",
+    "teacher_revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268"
+  },
+  "finished_utc": "2026-12-02T22:08:34.385056+00:00",
+  "generation": "ddb193c44e0917e00b6048687905722568646b4a82199115480eca9aec18d60e",
+  "manifest_sha256": "00a35dec04555bdb5cdb4065dc51374818b38e4632d962ca5b6efc26069ec409",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "pseudo_labels": {
+    "accepted": 186,
+    "audit_accuracy_train_only": [
+      0.8870967626571655,
+      1.0
+    ],
+    "dev_precision_target": 0.8,
+    "distillation_actors": [
+      "person18",
+      "person13",
+      "person14",
+      "person11"
+    ],
+    "fit_actors": [
+      "person17",
+      "person15",
+      "person12",
+      "person16"
+    ],
+    "pool_clips": 186,
+    "thresholds_action_scene": [
+      0.45,
+      0.45
+    ]
+  },
+  "retrieval": [
+    {
+      "measurements": {
+        "hybrid": {
+          "ap": 0.9921863710044845,
+          "candidates_returned": 145,
+          "p_at_5": 1.0,
+          "ranking_ms_excluding_text_encoding": 3.4208002034574747,
+          "recall_at_5": 0.034722222222222224
+        },
+        "semantic": {
+          "ap": 0.9969817313317552,
+          "candidates_returned": 432,
+          "p_at_5": 1.0,
+          "ranking_ms_excluding_text_encoding": 6.5801001619547606,
+          "recall_at_5": 0.034722222222222224
+        },
+        "structured": {
+          "ap": 0.9712994834436235,
+          "candidates_returned": 145,
+          "p_at_5": 1.0,
+          "ranking_ms_excluding_text_encoding": 3.8250999059528112,
+          "recall_at_5": 0.034722222222222224
+        }
+      },
+      "query": {
+        "action": "walking",
+        "text": "someone walking"
+      },
+      "relevant_test_clips": 144
+    },
+    {
+      "measurements": {
+        "hybrid": {
+          "ap": 0.6592950740269632,
+          "candidates_returned": 153,
+          "p_at_5": 1.0,
+          "ranking_ms_excluding_text_encoding": 7.133600069209933,
+          "recall_at_5": 0.034722222222222224
+        },
+        "semantic": {
+          "ap": 0.7794597817008504,
+          "candidates_returned": 432,
+          "p_at_5": 1.0,
+          "ranking_ms_excluding_text_encoding": 4.017999861389399,
+          "recall_at_5": 0.034722222222222224
+        },
+        "structured": {
+          "ap": 0.5765462319354113,
+          "candidates_returned": 153,
+          "p_at_5": 0.8,
+          "ranking_ms_excluding_text_encoding": 3.672500140964985,
+          "recall_at_5": 0.027777777777777776
+        }
+      },
+      "query": {
+        "action": "handclapping",
+        "text": "a person putting their hands together repeatedly"
+      },
+      "relevant_test_clips": 144
+    },
+    {
+      "measurements": {
+        "hybrid": {
+          "ap": 0.5877181155638995,
+          "candidates_returned": 134,
+          "p_at_5": 0.4,
+          "ranking_ms_excluding_text_encoding": 3.24149988591671,
+          "recall_at_5": 0.013888888888888888
+        },
+        "semantic": {
+          "ap": 0.6626783699972307,
+          "candidates_returned": 432,
+          "p_at_5": 0.4,
+          "ranking_ms_excluding_text_encoding": 3.7181000225245953,
+          "recall_at_5": 0.013888888888888888
+        },
+        "structured": {
+          "ap": 0.6425891825438138,
+          "candidates_returned": 134,
+          "p_at_5": 1.0,
+          "ranking_ms_excluding_text_encoding": 3.4425000194460154,
+          "recall_at_5": 0.034722222222222224
+        }
+      },
+      "query": {
+        "action": "handwaving",
+        "text": "someone waving their arms"
+      },
+      "relevant_test_clips": 144
+    },
+    {
+      "measurements": {
+        "hybrid": {
+          "ap": 1.0,
+          "candidates_returned": 108,
+          "p_at_5": 1.0,
+          "ranking_ms_excluding_text_encoding": 2.319799968972802,
+          "recall_at_5": 0.046296296296296294
+        },
+        "semantic": {
+          "ap": 1.0,
+          "candidates_returned": 432,
+          "p_at_5": 1.0,
+          "ranking_ms_excluding_text_encoding": 3.270799992606044,
+          "recall_at_5": 0.046296296296296294
+        },
+        "structured": {
+          "ap": 1.0,
+          "candidates_returned": 108,
+          "p_at_5": 1.0,
+          "ranking_ms_excluding_text_encoding": 3.0388999730348587,
+          "recall_at_5": 0.046296296296296294
+        }
+      },
+      "query": {
+        "scene": "indoor",
+        "text": "a person in a room"
+      },
+      "relevant_test_clips": 108
+    },
+    {
+      "measurements": {
+        "hybrid": {
+          "ap": 0.9897509541544397,
+          "candidates_returned": 109,
+          "p_at_5": 1.0,
+          "ranking_ms_excluding_text_encoding": 2.975999843329191,
+          "recall_at_5": 0.046296296296296294
+        },
+        "semantic": {
+          "ap": 0.9969938459810975,
+          "candidates_returned": 432,
+          "p_at_5": 1.0,
+          "ranking_ms_excluding_text_encoding": 3.5667000338435173,
+          "recall_at_5": 0.046296296296296294
+        },
+        "structured": {
+          "ap": 0.9620919242921682,
+          "candidates_returned": 109,
+          "p_at_5": 1.0,
+          "ranking_ms_excluding_text_encoding": 2.4463001172989607,
+          "recall_at_5": 0.046296296296296294
+        }
+      },
+      "query": {
+        "action": "walking",
+        "scene": "outdoor",
+        "text": "a person walking outdoors"
+      },
+      "relevant_test_clips": 108
+    },
+    {
+      "measurements": {
+        "hybrid": {
+          "ap": 0.6075671517335149,
+          "candidates_returned": 41,
+          "p_at_5": 0.6,
+          "ranking_ms_excluding_text_encoding": 3.64510016515851,
+          "recall_at_5": 0.08333333333333333
+        },
+        "semantic": {
+          "ap": 0.3528787301335071,
+          "candidates_returned": 432,
+          "p_at_5": 0.0,
+          "ranking_ms_excluding_text_encoding": 3.931500017642975,
+          "recall_at_5": 0.0
+        },
+        "structured": {
+          "ap": 0.7275045971229606,
+          "candidates_returned": 41,
+          "p_at_5": 0.8,
+          "ranking_ms_excluding_text_encoding": 3.2643999438732862,
+          "recall_at_5": 0.1111111111111111
+        }
+      },
+      "query": {
+        "action": "handwaving",
+        "scene": "indoor",
+        "text": "someone repeatedly waving inside a room"
+      },
+      "relevant_test_clips": 36
+    },
+    {
+      "measurements": {
+        "hybrid": {
+          "ap": 0.7097500901896835,
+          "candidates_returned": 31,
+          "p_at_5": 1.0,
+          "ranking_ms_excluding_text_encoding": 3.7918000016361475,
+          "recall_at_5": 0.1388888888888889
+        },
+        "semantic": {
+          "ap": 0.7249935014771288,
+          "candidates_returned": 432,
+          "p_at_5": 1.0,
+          "ranking_ms_excluding_text_encoding": 4.42839995957911,
+          "recall_at_5": 0.1388888888888889
+        },
+        "structured": {
+          "ap": 0.6404512345670113,
+          "candidates_returned": 31,
+          "p_at_5": 0.8,
+          "ranking_ms_excluding_text_encoding": 3.3421001862734556,
+          "recall_at_5": 0.1111111111111111
+        }
+      },
+      "query": {
+        "action": "handclapping",
+        "scene": "indoor",
+        "text": "someone clapping inside a room"
+      },
+      "relevant_test_clips": 36
+    }
+  ],
+  "student_adapter_repeated_middle_frame": {
+    "action": {
+      "accuracy": 0.3680555555555556,
+      "accuracy_ci95_actor_bootstrap": [
+        0.3449074074074074,
+        0.40046296296296297
+      ],
+      "confusion_true_by_prediction": [
+        [
+          144,
+          0,
+          0
+        ],
+        [
+          136,
+          8,
+          0
+        ],
+        [
+          132,
+          5,
+          7
+        ]
+      ],
+      "labels": [
+        "handclapping",
+        "handwaving",
+        "walking"
+      ],
+      "macro_f1": 0.23753722377478284
+    },
+    "scene": {
+      "accuracy": 1.0,
+      "accuracy_ci95_actor_bootstrap": [
+        1.0,
+        1.0
+      ],
+      "confusion_true_by_prediction": [
+        [
+          108,
+          0
+        ],
+        [
+          0,
+          324
+        ]
+      ],
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "macro_f1": 1.0
+    }
+  },
+  "student_annotation_cost": {
+    "batch_clips": 6,
+    "clips": 32,
+    "finished_utc": "2026-12-02T22:18:51.233982+00:00",
+    "frames": 256,
+    "median_wall_seconds_per_video_hour": 9.641363154856702,
+    "peak_allocated_cuda_bytes": 277535232,
+    "process_cpu_seconds": [
+      0.828125,
+      0.8125,
+      0.875
+    ],
+    "represented_video_hours": 0.04396666666666667,
+    "wall_seconds": [
+      0.426424500066787,
+      0.4238986000418663,
+      0.42254610010422766
+    ]
+  },
+  "student_mean_of_frames": {
+    "action": {
+      "accuracy": 0.37962962962962965,
+      "accuracy_ci95_actor_bootstrap": [
+        0.3449074074074074,
+        0.41203703703703703
+      ],
+      "confusion_true_by_prediction": [
+        [
+          0,
+          10,
+          134
+        ],
+        [
+          0,
+          20,
+          124
+        ],
+        [
+          0,
+          0,
+          144
+        ]
+      ],
+      "labels": [
+        "handclapping",
+        "handwaving",
+        "walking"
+      ],
+      "macro_f1": 0.2524525283145973
+    },
+    "scene": {
+      "accuracy": 1.0,
+      "accuracy_ci95_actor_bootstrap": [
+        1.0,
+        1.0
+      ],
+      "confusion_true_by_prediction": [
+        [
+          108,
+          0
+        ],
+        [
+          0,
+          324
+        ]
+      ],
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "macro_f1": 1.0
+    }
+  },
+  "student_parameter_count": 23446017,
+  "student_single_middle_frame": {
+    "action": {
+      "accuracy": 0.5393518518518519,
+      "accuracy_ci95_actor_bootstrap": [
+        0.4814236111111111,
+        0.5879629629629629
+      ],
+      "confusion_true_by_prediction": [
+        [
+          0,
+          16,
+          128
+        ],
+        [
+          0,
+          89,
+          55
+        ],
+        [
+          0,
+          0,
+          144
+        ]
+      ],
+      "labels": [
+        "handclapping",
+        "handwaving",
+        "walking"
+      ],
+      "macro_f1": 0.44210813530129006
+    },
+    "scene": {
+      "accuracy": 0.9907407407407407,
+      "accuracy_ci95_actor_bootstrap": [
+        0.9722222222222222,
+        1.0
+      ],
+      "confusion_true_by_prediction": [
+        [
+          108,
+          0
+        ],
+        [
+          4,
+          320
+        ]
+      ],
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "macro_f1": 0.9878035008469791
+    }
+  },
+  "student_temporal_adapter": {
+    "action": {
+      "accuracy": 0.8425925925925926,
+      "accuracy_ci95_actor_bootstrap": [
+        0.7939814814814815,
+        0.8912037037037037
+      ],
+      "confusion_true_by_prediction": [
+        [
+          123,
+          20,
+          1
+        ],
+        [
+          44,
+          99,
+          1
+        ],
+        [
+          0,
+          2,
+          142
+        ]
+      ],
+      "labels": [
+        "handclapping",
+        "handwaving",
+        "walking"
+      ],
+      "macro_f1": 0.8414259023325941
+    },
+    "scene": {
+      "accuracy": 1.0,
+      "accuracy_ci95_actor_bootstrap": [
+        1.0,
+        1.0
+      ],
+      "confusion_true_by_prediction": [
+        [
+          108,
+          0
+        ],
+        [
+          0,
+          324
+        ]
+      ],
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "macro_f1": 1.0
+    }
+  },
+  "student_trainable_adapter_parameters": 32784,
+  "taxonomy": "kth-action-scene-v1",
+  "teacher_adapter_repeated_middle_frame": {
+    "action": {
+      "accuracy": 0.33564814814814814,
+      "accuracy_ci95_actor_bootstrap": [
+        0.3333333333333333,
+        0.3402777777777778
+      ],
+      "confusion_true_by_prediction": [
+        [
+          144,
+          0,
+          0
+        ],
+        [
+          144,
+          0,
+          0
+        ],
+        [
+          143,
+          0,
+          1
+        ]
+      ],
+      "labels": [
+        "handclapping",
+        "handwaving",
+        "walking"
+      ],
+      "macro_f1": 0.17155422288855574
+    },
+    "scene": {
+      "accuracy": 1.0,
+      "accuracy_ci95_actor_bootstrap": [
+        1.0,
+        1.0
+      ],
+      "confusion_true_by_prediction": [
+        [
+          108,
+          0
+        ],
+        [
+          0,
+          324
+        ]
+      ],
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "macro_f1": 1.0
+    }
+  },
+  "teacher_annotation_cost": {
+    "batch_clips": 6,
+    "clips": 32,
+    "finished_utc": "2026-12-02T22:18:48.829118+00:00",
+    "frames": 256,
+    "median_wall_seconds_per_video_hour": 19.92825852951333,
+    "peak_allocated_cuda_bytes": 790333440,
+    "process_cpu_seconds": [
+      1.640625,
+      1.703125,
+      1.65625
+    ],
+    "represented_video_hours": 0.04396666666666667,
+    "wall_seconds": [
+      0.8552731000818312,
+      0.8789276001043618,
+      0.8761791000142694
+    ]
+  },
+  "teacher_mean_of_frames": {
+    "action": {
+      "accuracy": 0.6018518518518519,
+      "accuracy_ci95_actor_bootstrap": [
+        0.5671296296296297,
+        0.6343171296296296
+      ],
+      "confusion_true_by_prediction": [
+        [
+          0,
+          101,
+          43
+        ],
+        [
+          0,
+          137,
+          7
+        ],
+        [
+          0,
+          21,
+          123
+        ]
+      ],
+      "labels": [
+        "handclapping",
+        "handwaving",
+        "walking"
+      ],
+      "macro_f1": 0.4853086603366445
+    },
+    "scene": {
+      "accuracy": 0.8611111111111112,
+      "accuracy_ci95_actor_bootstrap": [
+        0.7453703703703703,
+        0.9537037037037037
+      ],
+      "confusion_true_by_prediction": [
+        [
+          108,
+          0
+        ],
+        [
+          60,
+          264
+        ]
+      ],
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "macro_f1": 0.8402839396628217
+    }
+  },
+  "teacher_parameter_count": 151277313,
+  "teacher_single_middle_frame": {
+    "action": {
+      "accuracy": 0.5972222222222222,
+      "accuracy_ci95_actor_bootstrap": [
+        0.5648148148148148,
+        0.6296875
+      ],
+      "confusion_true_by_prediction": [
+        [
+          2,
+          95,
+          47
+        ],
+        [
+          0,
+          129,
+          15
+        ],
+        [
+          0,
+          17,
+          127
+        ]
+      ],
+      "labels": [
+        "handclapping",
+        "handwaving",
+        "walking"
+      ],
+      "macro_f1": 0.48676329772220184
+    },
+    "scene": {
+      "accuracy": 0.8518518518518519,
+      "accuracy_ci95_actor_bootstrap": [
+        0.7545717592592592,
+        0.9282407407407407
+      ],
+      "confusion_true_by_prediction": [
+        [
+          108,
+          0
+        ],
+        [
+          64,
+          260
+        ]
+      ],
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "macro_f1": 0.8309197651663405
+    }
+  },
+  "teacher_temporal_adapter": {
+    "action": {
+      "accuracy": 0.8495370370370371,
+      "accuracy_ci95_actor_bootstrap": [
+        0.8032407407407407,
+        0.8935185185185185
+      ],
+      "confusion_true_by_prediction": [
+        [
+          116,
+          26,
+          2
+        ],
+        [
+          36,
+          108,
+          0
+        ],
+        [
+          1,
+          0,
+          143
+        ]
+      ],
+      "labels": [
+        "handclapping",
+        "handwaving",
+        "walking"
+      ],
+      "macro_f1": 0.8492475251911994
+    },
+    "scene": {
+      "accuracy": 1.0,
+      "accuracy_ci95_actor_bootstrap": [
+        1.0,
+        1.0
+      ],
+      "confusion_true_by_prediction": [
+        [
+          108,
+          0
+        ],
+        [
+          0,
+          324
+        ]
+      ],
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "macro_f1": 1.0
+    }
+  },
+  "teacher_trainable_adapter_parameters": 32784,
+  "torch": "2.7.1+cu126",
+  "transformers": "4.57.3"
+}

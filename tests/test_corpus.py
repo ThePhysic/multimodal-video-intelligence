@@ -20,28 +20,39 @@ def recording(root: Path, name: str):
         stream.width, stream.height = 18, 14
         stream.pix_fmt = "yuv444p"
         for i, pts in enumerate([0, 1, 2, 4, 7, 8, 9, 10, 12, 14]):
-            frame = av.VideoFrame.from_ndarray(np.full((14,18,3), i*9, np.uint8), format="rgb24")
+            frame = av.VideoFrame.from_ndarray(
+                np.full((14, 18, 3), i * 9, np.uint8), format="rgb24"
+            )
             frame.pts = pts
             for packet in stream.encode(frame):
                 out.mux(packet)
         for packet in stream.encode():
             out.mux(packet)
-    return dict(recording_id=name, source_path=source.name, subject="person11",
-                split="train", label="walking", scene="outdoor", scenario=1,
-                ranges=[(2, 9), (4,15)])
+    return dict(
+        recording_id=name,
+        source_path=source.name,
+        subject="person11",
+        split="train",
+        label="walking",
+        scene="outdoor",
+        scenario=1,
+        ranges=[(2, 9), (4, 15)],
+    )
 
 
 def test_vfr_cache_repair_and_exclusion(tmp_path):
     item = recording(tmp_path, "video")
     first = decode(tmp_path, item, reuse=True)
     assert first["cache_hit"] is False
-    row, = first["rows"]
-    assert row["frame_range"] == [2,9] and row["sample_indices"] == list(range(1,9))
-    assert row["sample_times_s"] == pytest.approx([.04,.08,.16,.28,.32,.36,.40,.48])
-    assert (row["start_s"], row["end_s"]) == pytest.approx((.04,.56))
-    assert first["exclusions"][0]["range"] == [4,15]
+    (row,) = first["rows"]
+    assert row["frame_range"] == [2, 9] and row["sample_indices"] == list(range(1, 9))
+    assert row["sample_times_s"] == pytest.approx(
+        [0.04, 0.08, 0.16, 0.28, 0.32, 0.36, 0.40, 0.48]
+    )
+    assert (row["start_s"], row["end_s"]) == pytest.approx((0.04, 0.56))
+    assert first["exclusions"][0]["range"] == [4, 15]
     frames = tmp_path / row["frames_path"]
-    assert np.load(frames, allow_pickle=False).shape == (8,64,64,3)
+    assert np.load(frames, allow_pickle=False).shape == (8, 64, 64, 3)
     assert decode(tmp_path, item, True)["cache_hit"]
     frames.write_bytes(b"torn previous artifact")
     repaired = decode(tmp_path, item, True)
@@ -51,12 +62,12 @@ def test_vfr_cache_repair_and_exclusion(tmp_path):
     bad["rows"][0]["start_s"] = -1000
     record.write_text(json.dumps(bad))
     assert decode(tmp_path, item, True)["rows"] == first["rows"]
-    assert decode(tmp_path, {**item, "ranges":[(1,8)]}, True)["key"] != first["key"]
+    assert decode(tmp_path, {**item, "ranges": [(1, 8)]}, True)["key"] != first["key"]
 
 
 def test_daft_matches_serial_and_failure_preserves_publication(tmp_path):
     pytest.importorskip("daft")
-    items = [recording(tmp_path, s) for s in ("one","two")]
+    items = [recording(tmp_path, s) for s in ("one", "two")]
     serial, _ = build(tmp_path, items, 1, "serial", False)
     parallel, stats = build(tmp_path, items, 2, "daft", False)
     assert serial == parallel
@@ -72,10 +83,10 @@ def test_daft_matches_serial_and_failure_preserves_publication(tmp_path):
 def test_split_and_sampling_contract():
     split = json.loads(CONFIG.read_text())["split_subjects"]
     subjects = sum(split.values(), [])
-    assert sorted(subjects) == list(range(1,26))
-    assert sample_indices(1,2) == [0]*4+[1]*4
+    assert sorted(subjects) == list(range(1, 26))
+    assert sample_indices(1, 2) == [0] * 4 + [1] * 4
     with pytest.raises(ValueError):
-        sample_indices(0,2)
+        sample_indices(0, 2)
 
 
 def test_timestamp_alignment(tmp_path):
@@ -85,13 +96,15 @@ def test_timestamp_alignment(tmp_path):
     assert ambiguous == []
     assert disorder == 1 and rows[0][0] == 1999000000
     assert nearest([], 300, 100) is None
-    assert nearest([1,5], 3, 2) == 0
-    assert nearest([1,5], 10, 4) is None
+    assert nearest([1, 5], 3, 2) == 0
+    assert nearest([1, 5], 10, 4) is None
     table.write_text("1.0 a\n1.00 b\n")
     with pytest.raises(ValueError, match="Ambiguous"):
         timed_entries(table, 1)
     rows, _, ambiguous = timed_entries(table, 1, exclude_ambiguous=True)
-    assert rows == [] and ambiguous == [{"timestamp_ns": 1000000000, "excluded_rows": 2}]
+    assert rows == [] and ambiguous == [
+        {"timestamp_ns": 1000000000, "excluded_rows": 2}
+    ]
 
 
 def test_acquisition_verifies_before_publication(tmp_path):
@@ -101,7 +114,7 @@ def test_acquisition_verifies_before_publication(tmp_path):
     fetch(cache, upstream.as_uri(), digest(upstream))
     assert digest(cache) == digest(upstream)
     with pytest.raises(ValueError, match="checksum mismatch"):
-        fetch(cache, upstream.as_uri(), "0"*64)
+        fetch(cache, upstream.as_uri(), "0" * 64)
     assert cache.read_bytes() == b"verified bytes"
 
 
@@ -111,28 +124,30 @@ def test_archive_member_cannot_choose_extraction_path(tmp_path):
         z.writestr("../../person11_walking_d1_uncomp.avi", b"frame bytes")
         z.writestr("../../escape", b"unrelated")
     extract_videos(tmp_path, archive)
-    assert (tmp_path/"work/raw/walking/person11_walking_d1_uncomp.avi").read_bytes() == b"frame bytes"
+    assert (
+        tmp_path / "work/raw/walking/person11_walking_d1_uncomp.avi"
+    ).read_bytes() == b"frame bytes"
     assert not (tmp_path / "escape").exists()
 
 
 def test_benchmark_output_is_isolated_from_live_inputs(tmp_path):
     item = recording(tmp_path, "source")
     live = decode(tmp_path, item, reuse=False)
-    scratch = tmp_path/"work/corpus-benchmark"
+    scratch = tmp_path / "work/corpus-benchmark"
     benchmark = decode(tmp_path, item, reuse=False, artifact_root=scratch)
     assert benchmark["rows"] == live["rows"]
     path = Path(live["rows"][0]["frames_path"])
-    assert (scratch/path).is_file()
-    (scratch/path).write_bytes(b"scratch failure")
+    assert (scratch / path).is_file()
+    (scratch / path).write_bytes(b"scratch failure")
     assert decode(tmp_path, item, reuse=True)["cache_hit"]
 
 
 def test_worker_termination_between_outputs_resumes(tmp_path):
     item = recording(tmp_path, "interrupted")
-    item["ranges"] = [(1,8), (2,9)]
-    previous = tmp_path/"work/clips.jsonl"
+    item["ranges"] = [(1, 8), (2, 9)]
+    previous = tmp_path / "work/clips.jsonl"
     atomic_bytes(previous, b'{"clip_id":"previous-publication"}\n')
-    plan = tmp_path/"job.json"
+    plan = tmp_path / "job.json"
     plan.write_text(json.dumps(item))
     # Exit at the durability boundary after the first tensor. The OS terminates
     # this worker before it can produce the second tensor or the completion record.
@@ -152,10 +167,10 @@ corpus.decode(root, json.loads((root/'job.json').read_text()), True)
     result = subprocess.run([sys.executable, "-c", worker, str(tmp_path)], timeout=30)
     assert result.returncode == 86
     assert previous.read_bytes() == b'{"clip_id":"previous-publication"}\n'
-    assert len(list((tmp_path/"work/frames").rglob("*.npy"))) == 1
-    assert not list((tmp_path/"work/frames").rglob("complete.json"))
+    assert len(list((tmp_path / "work/frames").rglob("*.npy"))) == 1
+    assert not list((tmp_path / "work/frames").rglob("complete.json"))
     resumed = decode(tmp_path, item, True)
     assert not resumed["cache_hit"] and len(resumed["rows"]) == 2
     assert decode(tmp_path, item, True)["cache_hit"]
-    publish(tmp_path, resumed["rows"], {"mode":"recovery-test"})
+    publish(tmp_path, resumed["rows"], {"mode": "recovery-test"})
     assert len(previous.read_text().splitlines()) == 2

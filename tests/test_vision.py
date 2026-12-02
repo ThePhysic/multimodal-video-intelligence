@@ -41,6 +41,42 @@ def test_estimated_filters_do_not_use_publisher_labels():
         rank(rows, vectors, offset=-1)
 
 
+def test_interval_overlap_recording_and_uncertainty_filters():
+    rows = [
+        dict(
+            clip_id=name,
+            recording_id=rec,
+            start_s=start,
+            end_s=end,
+            action_confidence=conf,
+        )
+        for name, rec, start, end, conf in [
+            ("a", "r", 0, 2, 0.4),
+            ("b", "r", 2, 4, 0.7),
+            ("c", "s", 1, 3, 0.3),
+        ]
+    ]
+    vectors = np.eye(3)
+
+    def select(**kw):
+        return {r["clip_id"] for r in rank(rows, vectors, **kw)}
+
+    assert select(recording_id="r", start_s=2) == {"b"}
+    assert select(recording_id="r", end_s=2, max_confidence=0.4) == {"a"}
+    assert select(start_s=1.25, end_s=2.75, max_confidence=0.4) == {"a", "c"}
+    assert select(max_confidence=0) == set()
+    for invalid in (
+        {"start_s": -1},
+        {"end_s": float("inf")},
+        {"start_s": 3, "end_s": 3},
+        {"max_confidence": 1.01},
+        {"max_confidence": float("nan")},
+        {"recording_id": " "},
+    ):
+        with pytest.raises(ValueError):
+            select(**invalid)
+
+
 def test_generation_checksums_and_cached_text_query(tmp_path):
     staging = tmp_path / "new"
     staging.mkdir()

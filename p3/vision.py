@@ -4,6 +4,8 @@ from __future__ import annotations
 
 import hashlib
 import json
+import math
+from numbers import Real
 from pathlib import Path
 
 import numpy as np
@@ -23,17 +25,45 @@ def rank(
     action=None,
     scene=None,
     split=None,
+    max_confidence=None,
+    recording_id=None,
+    start_s=None,
+    end_s=None,
     limit=10,
     offset=0,
 ):
     if limit < 0 or offset < 0:
         raise ValueError("limit and offset must be nonnegative")
+    for name, value in (
+        ("max_confidence", max_confidence),
+        ("start_s", start_s),
+        ("end_s", end_s),
+    ):
+        if value is not None and (
+            isinstance(value, bool)
+            or not isinstance(value, Real)
+            or not math.isfinite(value)
+            or value < 0
+        ):
+            raise ValueError(f"{name} must be a finite nonnegative number")
+    if max_confidence is not None and max_confidence > 1:
+        raise ValueError("max_confidence must be at most 1")
+    if end_s is not None and end_s <= (start_s or 0):
+        raise ValueError("end_s must be greater than the start of the query interval")
+    if recording_id is not None and (
+        not isinstance(recording_id, str) or not recording_id.strip()
+    ):
+        raise ValueError("recording_id must be a nonempty string")
     scores = np.zeros(len(rows)) if query_vector is None else vectors @ query_vector
     mask = np.array(
         [
             (action is None or r["predicted_action"] == action)
             and (scene is None or r["predicted_scene"] == scene)
             and (split is None or r["split"] == split)
+            and (recording_id is None or r["recording_id"] == recording_id)
+            and (max_confidence is None or r["action_confidence"] <= max_confidence)
+            and (start_s is None or r["end_s"] > start_s)
+            and (end_s is None or r["start_s"] < end_s)
             for r in rows
         ],
         dtype=bool,
@@ -83,7 +113,18 @@ class SearchIndex:
         self._encoder = None
 
     def search(
-        self, query="", *, action=None, scene=None, split=None, limit=10, offset=0
+        self,
+        query="",
+        *,
+        action=None,
+        scene=None,
+        split=None,
+        max_confidence=None,
+        recording_id=None,
+        start_s=None,
+        end_s=None,
+        limit=10,
+        offset=0,
     ):
         if action is not None and action not in self.meta["taxonomy"]["action"]:
             raise ValueError("unknown action")
@@ -108,6 +149,10 @@ class SearchIndex:
             action=action,
             scene=scene,
             split=split,
+            max_confidence=max_confidence,
+            recording_id=recording_id,
+            start_s=start_s,
+            end_s=end_s,
             limit=limit,
             offset=offset,
         )
@@ -119,11 +164,24 @@ def search(
     action=None,
     scene=None,
     split=None,
+    max_confidence=None,
+    recording_id=None,
+    start_s=None,
+    end_s=None,
     limit=10,
     offset=0,
     index_dir=Path("work/vision/index"),
     device="cpu",
 ):
     return SearchIndex(index_dir, device=device).search(
-        query, action=action, scene=scene, split=split, limit=limit, offset=offset
+        query,
+        action=action,
+        scene=scene,
+        split=split,
+        max_confidence=max_confidence,
+        recording_id=recording_id,
+        start_s=start_s,
+        end_s=end_s,
+        limit=limit,
+        offset=offset,
     )
