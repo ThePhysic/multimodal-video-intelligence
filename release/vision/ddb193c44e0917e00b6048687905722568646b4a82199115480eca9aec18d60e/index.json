@@ -1,0 +1,53 @@
+{
+  "adapter_rank": 16,
+  "config_sha256": "57d7a6046c57a8eaab613616bfd59377cd78f90c4f014ef25bfec83c1ed52716",
+  "frames_sha256": "a1359c719677d4c73c2ef324b00e04ca486b9f8167cb0678bf028ac46b060998",
+  "label_order": {
+    "action": [
+      "handclapping",
+      "handwaving",
+      "walking"
+    ],
+    "scene": [
+      "indoor",
+      "outdoor"
+    ]
+  },
+  "manifest_sha256": "00a35dec04555bdb5cdb4065dc51374818b38e4632d962ca5b6efc26069ec409",
+  "queries_sha256": "901d962cd3000ad1c5af8796623db76c9b9f2e761c8c09c88cda24b25c78dc67",
+  "query_text": [
+    "someone walking",
+    "a person putting their hands together repeatedly",
+    "someone waving their arms",
+    "a person in a room",
+    "a person walking outdoors",
+    "someone repeatedly waving inside a room",
+    "someone clapping inside a room"
+  ],
+  "rows_sha256": "ff29469a8e1d7c6c94cfa43ffb81e285af3f0eaf00012f2086d55d743258cf0b",
+  "student": {
+    "id": "wkcn/TinyCLIP-ViT-8M-16-Text-3M-YFCC15M",
+    "revision": "a2a8c6eaa2549ad66eb7c31b85022bf58273a26c",
+    "weight": "model.safetensors"
+  },
+  "student_adapter_sha256": "f9ba48ada693e39f518bb4eed1204453ce2fd01245b4422782de12e0ae9bc62f",
+  "taxonomy": {
+    "action": {
+      "handclapping": "a person clapping their hands together",
+      "handwaving": "a person waving their arms in the air",
+      "walking": "a person walking across the scene"
+    },
+    "scene": {
+      "indoor": "a person indoors in a room",
+      "outdoor": "a person outdoors in an open area"
+    }
+  },
+  "taxonomy_version": "kth-action-scene-v1",
+  "teacher": {
+    "id": "openai/clip-vit-base-patch32",
+    "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "weight": "pytorch_model.bin"
+  },
+  "teacher_adapter_sha256": "5139817cb7c24a0229cd669c9c5a36ddada609d93284d2e76b56d9cf5d4cd85b",
+  "vectors_sha256": "29fbff8257896d90b21332c7eea1b10cb397a16167ef82c9e8fdd95466596f2f"
+}

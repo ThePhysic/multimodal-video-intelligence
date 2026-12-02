@@ -1,0 +1,28 @@
+{
+  "schema": "kth-action-scene-v1",
+  "teacher": {"id":"openai/clip-vit-base-patch32","revision":"3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268","weight":"pytorch_model.bin"},
+  "student": {"id":"wkcn/TinyCLIP-ViT-8M-16-Text-3M-YFCC15M","revision":"a2a8c6eaa2549ad66eb7c31b85022bf58273a26c","weight":"model.safetensors"},
+  "action": {
+    "handclapping":"a person clapping their hands together",
+    "handwaving":"a person waving their arms in the air",
+    "walking":"a person walking across the scene"
+  },
+  "scene": {"indoor":"a person indoors in a room","outdoor":"a person outdoors in an open area"},
+  "queries":[
+    {"text":"someone walking","action":"walking"},
+    {"text":"a person putting their hands together repeatedly","action":"handclapping"},
+    {"text":"someone waving their arms","action":"handwaving"},
+    {"text":"a person in a room","scene":"indoor"},
+    {"text":"a person walking outdoors","action":"walking","scene":"outdoor"},
+    {"text":"someone repeatedly waving inside a room","action":"handwaving","scene":"indoor"},
+    {"text":"someone clapping inside a room","action":"handclapping","scene":"indoor"}
+  ],
+  "seed": 423,
+  "adapter_rank": 16,
+  "teacher_steps": 240,
+  "student_steps": 320,
+  "learning_rate": 0.003,
+  "temperature": 2.0,
+  "minimum_dev_precision": 0.80,
+  "teacher_filter_grid": [0.45,0.55,0.65,0.75,0.85,0.95]
+}
