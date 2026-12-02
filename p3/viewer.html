@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Perception Lab · Clip research</title>
+<style>
+:root{color-scheme:dark;font:16px/1.5 "Inter",system-ui,sans-serif;background:#101715;color:#edf4ee}*{box-sizing:border-box}body{margin:0}header,main{max-width:1320px;margin:auto;padding:24px clamp(16px,4vw,58px)}header{border-bottom:1px solid #384740;display:flex;align-items:baseline;gap:16px}header b{font-size:1.35rem}header span,small{color:#b4c5ba}h1{font-size:clamp(1.8rem,4vw,3.1rem);line-height:1.1;letter-spacing:-.045em;margin:10px 0 24px}h2{margin:.4rem 0 1rem;font-size:1.2rem}.controls{display:flex;flex-wrap:wrap;align-items:end;gap:10px;padding-bottom:20px;border-bottom:1px solid #35473d}label{display:grid;gap:4px;color:#c2cec4;font-size:.86rem}.wide{flex:1;min-width:min(300px,100%)}button,input,select{border-radius:5px;border:1px solid #54645b;padding:9px 12px;background:#17211b;color:inherit;font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #bcefa2}button.primary{color:#122014;background:#bee9aa;border-color:#bee9aa;font-weight:650}.grid{display:grid;grid-template-columns:minmax(280px,.88fr) minmax(0,1.35fr);gap:clamp(20px,4vw,58px);margin:22px 0}.list{max-height:475px;overflow:auto}.item{display:flex;gap:8px;align-items:center;border-bottom:1px solid #35473d;padding:5px}.item button{background:none;border:0;text-align:left;flex:1}.item[aria-current=true]{background:#25372c}.export{margin:12px 0}video{width:100%;aspect-ratio:4/3;max-height:400px;background:#050907;border-radius:6px}dl{display:grid;grid-template-columns:max-content 1fr;gap:5px 16px;font-size:.9rem}dt{color:#b4c5ba}dd{margin:0;overflow-wrap:anywhere}table{border-collapse:collapse}th,td{padding:7px 24px 7px 0;text-align:left;border-bottom:1px solid #35473d}#status{color:#cae9b9;overflow-wrap:anywhere}.check{display:flex;flex-direction:row;align-items:center;align-self:center}input[type=checkbox]{accent-color:#bcefa2}@media(max-width:800px){.grid{grid-template-columns:1fr}.list{max-height:270px}}
+</style></head><body><header><b>Perception Lab</b><span>Video research workspace</span></header>
+<main><h1>Search the clip collection</h1>
+<form class="controls" id="form"><label class="wide">Semantic query<input id="q" list="queries" placeholder="Someone repeatedly waving inside a room"><datalist id="queries"></datalist></label>
+<label>Action<select id="action"><option value="">Any action</option></select></label><label>Scene<select id="scene"><option value="">Any scene</option></select></label>
+<label>Split<select id="split"><option value="">All splits</option><option>train</option><option>dev</option><option>test</option></select></label>
+<label class="check"><input type="checkbox" id="failures">Development failures</label><button class="primary">Search</button></form>
+<p role="status" id="status"></p><div class="grid"><section><h2>Matching clips</h2><div class="list" id="results"></div>
+<button id="export" class="export" disabled>Export selected clips</button></section>
+<section><h2>Source playback</h2><video id="player" controls preload="metadata"></video><dl id="details"></dl></section></div>
+<section><h2>Frozen test results</h2><table><thead><tr><th>Training set</th><th>Overall accuracy</th><th id="focus">Failure-class recall</th></tr></thead><tbody id="scores"></tbody></table></section></main>
+<script>
+const el=id=>document.getElementById(id), chosen=new Set();
+let searchParams={}, requestNumber=0;
+async function api(path, options){const res=await fetch(path,options);const data=await res.json();if(!res.ok)throw Error(data.error||res.statusText);return data}
+function node(tag,text){const e=document.createElement(tag);e.textContent=text;return e}
+function show(row,item){
+ for(const other of document.querySelectorAll('.item'))other.setAttribute('aria-current',other===item);
+ el('player').src='/clip.mp4?id='+encodeURIComponent(row.clip_id);
+ const d=el('details');d.replaceChildren();
+ const fields=[['Recording',row.recording_id],['Frames',row.frame_range.join(' – ')],['Source time',row.start_s.toFixed(2)+' – '+row.end_s.toFixed(2)+' s'],['Annotation',row.predicted_action+' · '+row.predicted_scene],['Action score',row.action_confidence.toFixed(3)],['Split',row.split],['Annotation version',row.annotation_version]];
+ if(row.perception)fields.push(['Baseline prediction',row.perception.baseline.label],['Targeted model',row.perception.targeted.label],['Publisher label',row.perception.label]);
+ for(const [key,value] of fields)d.append(node('dt',key),node('dd',value));
+}
+async function search(){
+ const ticket=++requestNumber, params={};for(const k of ['q','action','scene','split'])if(el(k).value)params[k]=el(k).value;
+ if(el('failures').checked)params.failures='1';
+ el('status').textContent='Searching…';const rows=await api('/api/search?'+new URLSearchParams(params));if(ticket!==requestNumber)return;
+ searchParams=params;chosen.clear();el('export').disabled=true;el('results').replaceChildren();el('details').replaceChildren();el('player').removeAttribute('src');el('player').load();
+ el('status').textContent=rows.length?'Showing '+rows.length+' ranked clips':'No clips match these filters.';
+ for(const [i,r] of rows.entries()){const item=node('div','');item.className='item';const box=document.createElement('input');box.type='checkbox';box.setAttribute('aria-label','Select '+r.clip_id);
+ box.onchange=()=>{if(box.checked)chosen.add(r.clip_id);else chosen.delete(r.clip_id);el('export').disabled=!chosen.size};
+ const b=node('button',r.recording_id+' · '+r.start_s.toFixed(2)+' s');b.onclick=()=>show(r,item);item.append(box,b);el('results').append(item);if(i===0)show(r,item)}
+}
+const error=e=>{el('status').textContent=e.message};
+el('form').onsubmit=e=>{e.preventDefault();search().catch(error)};
+el('export').onclick=async()=>{try{const d=await api('/api/export',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({ids:[...chosen],search:searchParams})});el('status').textContent='Exported '+d.clips+' clips to '+d.manifest}catch(e){error(e)}};
+async function start(){const cfg=await api('/api/config');
+ for(const v of cfg.queries)el('queries').append(new Option(v,v));
+ for(const k of ['action','scene'])for(const v of cfg.taxonomy[k])el(k).append(new Option(v,v));
+ el('focus').textContent=cfg.failure.true_class+' recall';
+ for(const name of ['baseline','random','targeted']){const d=cfg.models[name],row=node('tr','');row.append(node('td',name),node('td',(100*d.accuracy).toFixed(1)+'%'),node('td',(100*d.failure_class_recall).toFixed(1)+'%'));el('scores').append(row)}
+ el('q').value=cfg.queries[0]||'';await search()}
+start().catch(error);
+</script></body></html>
