@@ -1,0 +1,6 @@
+{
+  "dataset": "TUM RGB-D SLAM, Freiburg 2 Pioneer 360",
+  "sha256": "35bd9d764e29a52a90c166ae93fe648a1c540f636c5f690d87aca5f884e2c8ce",
+  "license_url": "https://cvg.cit.tum.de/data/datasets/rgbd-dataset",
+  "license": "CC BY 4.0"
+}

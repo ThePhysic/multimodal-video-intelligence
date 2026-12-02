@@ -1,0 +1,18 @@
+{
+  "dataset": "KTH Actions",
+  "homepage": "https://www.csc.kth.se/cvap/actions/",
+  "usage": "Non-commercial use, cite Schuldt, Laptev and Caputo (ICPR 2004).",
+  "source_register_sha256": "7b4cc30ec3265f83ed822e8658e3c1d1861b7063c99ac2ce8d2f67f94b0f6d3b",
+  "sha256": {
+    "00sequences.txt": "4a1287ee0318ea6662c74fe66d4cfdadeb627996d1c34ac2fed38e628ab1eb4b",
+    "handclapping.zip": "37412445343d530bcaa273a14b4507eb9cc67b30d5cd1ceea42d6c1d6a4e20e4",
+    "handwaving.zip": "93f2274a27a576f353cf093f67bc4816f52b73950abc2e6b441fbf23d7e6fa14",
+    "walking.zip": "4fc2f5b7c07776b7caeeffb8276886d82e9c43bb7e41f60fe2143621102cb771"
+  },
+  "actions": ["handclapping", "handwaving", "walking"],
+  "split_subjects": {
+    "train": [11, 12, 13, 14, 15, 16, 17, 18],
+    "dev": [19, 20, 21, 23, 24, 25, 1, 4],
+    "test": [22, 2, 3, 5, 6, 7, 8, 9, 10]
+  }
+}

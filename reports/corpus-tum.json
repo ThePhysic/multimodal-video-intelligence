@@ -1,0 +1,43 @@
+{
+  "recording": "rgbd_dataset_freiburg2_pioneer_360",
+  "sha256": "35bd9d764e29a52a90c166ae93fe648a1c540f636c5f690d87aca5f884e2c8ce",
+  "sensor_rows": 1225,
+  "source_depth": 1209,
+  "source_mocap": 21823,
+  "excluded_mocap_duplicates": [
+    {
+      "timestamp_ns": 1311876814118200000,
+      "excluded_rows": 2
+    },
+    {
+      "timestamp_ns": 1311876832204200000,
+      "excluded_rows": 2
+    },
+    {
+      "timestamp_ns": 1311876844613400000,
+      "excluded_rows": 2
+    }
+  ],
+  "matched_depth": 832,
+  "matched_mocap": 1225,
+  "tolerance_ms": 20,
+  "duration_between_rgb_pts_s": 72.094112,
+  "source_out_of_order": {
+    "rgb": 0,
+    "depth": 0,
+    "mocap": 0
+  },
+  "first_rgb_size": [
+    640,
+    480
+  ],
+  "first_matched_depth": {
+    "shape": [
+      480,
+      640
+    ],
+    "dtype": "uint16"
+  },
+  "source": "https://webshare.cvg.cit.tum.de/g/rgbd/dataset/freiburg2/rgbd_dataset_freiburg2_pioneer_360.tgz",
+  "license": "CC BY 4.0"
+}
