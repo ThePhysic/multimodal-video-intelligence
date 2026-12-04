@@ -24,7 +24,7 @@ The second integration exercises sensor alignment on a Kinect mounted on a joyst
 
 Attribution goes to J. Sturm, N. Engelhard, F. Endres, W. Burgard and D. Cremers, *A Benchmark for the Evaluation of RGB-D SLAM Systems*, IROS 2012. The publisher states CC BY 4.0 for benchmark data unless otherwise specified. The adapter derives a time-alignment index from the original recording. [TUM dataset, citation and license](https://cvg.cit.tum.de/data/datasets/rgbd-dataset)
 
-There are 1,225 RGB frames spanning 72.094 seconds between first and last RGB timestamps. At 20 ms tolerance, 832 RGB frames have depth matches and all 1,225 have pose matches. The median absolute offsets among matched frames are 0.027 ms for depth and 0.828 ms for motion capture. Three duplicate motion-capture timestamps have conflicting poses. The adapter excludes both observations at each timestamp and reports the exclusions. [Measured alignment results](../reports/corpus-tum.json)
+There are 1,225 RGB frames spanning 72.094 seconds between first and last RGB timestamps. At 20 ms tolerance, 832 RGB frames have depth matches and all 1,225 have pose matches. The median absolute offsets among matched frames are 0.027 ms for depth and 0.828 ms for motion capture. Three duplicate motion-capture timestamps have conflicting poses. The adapter excludes both observations at each timestamp and reports the exclusions. [Measured alignment results](https://github.com/ThePhysic/multimodal-video-intelligence/blob/main/reports/corpus-tum.json)
 
 ## Reproduce the corpora
 

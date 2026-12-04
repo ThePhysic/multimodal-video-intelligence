@@ -1,12 +1,12 @@
 # Clip annotation and retrieval
 
-The research question is whether a small visual encoder can recover KTH motion and setting labels cheaply enough for corpus annotation. Two frozen contrastive encoders map images and text into a shared space. Each scores five English prompts covering three actions and two settings. The annotation taxonomy, prompts, model revisions, query judgments and training hyperparameters live in [the study configuration](../configs/vision.json).
+The research question is whether a small visual encoder can recover KTH motion and setting labels cheaply enough for corpus annotation. Two frozen contrastive encoders map images and text into a shared space. Each scores five English prompts covering three actions and two settings. The annotation taxonomy, prompts, model revisions, query judgments and training hyperparameters live in [the study configuration](https://github.com/ThePhysic/multimodal-video-intelligence/blob/main/configs/vision.json).
 
 The teacher is OpenAI CLIP ViT-B/32. The student uses the published TinyCLIP ViT-8M/16 image encoder and 3M text transformer. The study trains a new residual adapter for each model for closed-vocabulary annotation and open-text search. [OpenAI CLIP](https://github.com/openai/CLIP) · [TinyCLIP release and license](https://huggingface.co/wkcn/TinyCLIP-ViT-8M-16-Text-3M-YFCC15M)
 
 ## Reproduce
 
-For immediate search after cloning, run `python -m p3.vision_release install`. This installs the released compact index and trained adapters. Its seven benchmark queries work offline with NumPy. Download the original recordings to play the returned intervals. [Release contents and terms](../release/vision/README.md)
+For immediate search after cloning, run `python -m p3.vision_release install`. This installs the released compact index and trained adapters. Its seven benchmark queries work offline with NumPy. Download the original recordings to play the returned intervals. [Release contents and terms](https://github.com/ThePhysic/multimodal-video-intelligence/blob/main/release/vision/README.md)
 
 Run from the checkout after building the KTH clip manifest. A CUDA PyTorch installation accelerates feature extraction. The CPU path runs the same computation. The recorded Windows environment used Python 3.12, torch 2.7.1+cu126, torchvision 0.22.1+cu126, transformers 4.57.3, safetensors 0.7.0, Pillow 11.3.0 and NumPy 2.2.6. The first command checks the downloaded weights against the SHA-256 provided by each pinned release. All model and clip processing after that is local.
 

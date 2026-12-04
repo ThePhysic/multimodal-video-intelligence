@@ -105,7 +105,7 @@ The image includes the compact targeted release and uses the GPU PyTorch path. I
 | Free-text encoding | The pinned CLIP-family model bundles occupy about 1.3 GiB in the local model store, in addition to runtime dependencies. Install the [vision environment](annotation.md) before fetching them. |
 | Native and GPU | The measured GPU has 8 GiB of VRAM. CUDA wheels and container layers take several GiB. The recorded CUDA workstation image was about 10.7 GB before local build cache. See the [native prerequisites](native-runtime.md). |
 
-- If the cached search cannot load a model directory, use one of the [seven precomputed queries](../reports/vision.md#retrieval-on-held-out-clips) or fetch the pinned vision encoders.
+- If the cached search cannot load a model directory, use one of the [seven precomputed queries](https://github.com/ThePhysic/multimodal-video-intelligence/blob/main/reports/vision.md#retrieval-on-held-out-clips) or fetch the pinned vision encoders.
 - If the viewer reports a catalog generation mismatch, rebuild with the pinned corpus environment and select the compatible index with `python -m p3.vision_release install --activate`. Verify the expected manifest SHA-256 before replaying the release.
 - If readiness reports that there is no active deployment, register the targeted release and pass the returned version to `python -m p3 promote`. A missing CUDA or ONNX provider calls for the matching wheel and runtime in the [native guide](native-runtime.md). The CPU workflow above uses `--backend onnx` and the CPU wheel.
 - If a stream log already exists, choose a new name for a new run. A retry of an interrupted publication verifies its pending completion receipt against the original request.
