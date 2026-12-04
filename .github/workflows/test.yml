@@ -23,10 +23,11 @@ jobs:
         run: |
           python -m build
           python -m twine check --strict dist/*
-          python -m venv --system-site-packages "$RUNNER_TEMP/wheel-env"
+          python -m venv "$RUNNER_TEMP/wheel-env"
           wheel_python="$RUNNER_TEMP/wheel-env/bin/python"
-          "$wheel_python" -m pip install --ignore-installed --no-deps dist/*.whl
+          "$wheel_python" -m pip install dist/*.whl
           cd "$RUNNER_TEMP"
           "$wheel_python" -m pip check
           "$wheel_python" -c 'from importlib.resources import files; p = files("p3"); assert (p / "viewer.html").is_file() and (p / "backends_preprocess.cu").is_file()'
-          "$wheel_python" -m p3 --help
+          "$wheel_python" -m p3.vision_release install --root "$GITHUB_WORKSPACE"
+          "$wheel_python" -m p3 --root "$GITHUB_WORKSPACE" search "someone waving their arms" --split dev --limit 4

@@ -3,6 +3,7 @@
 | Check | Evidence |
 |---|---|
 | Portable audit, Python 3.12 | 53 tests passed and nine environment-specific tests or modules were skipped on CPU. Both shipped releases installed and passed their digest checks. [Audit CI run](https://github.com/ThePhysic/multimodal-video-intelligence/actions/runs/46992057093) |
+| Presentation release, clean Linux checkout | The CPU suite passed 53 tests with nine skips and reported 58% statement-and-branch coverage. The walkthrough loaded in desktop and mobile Chromium with all four referenced images and provenance links. [Release guide](release.md) |
 | Native/GPU environment | 37 runtime tests passed across ONNX Runtime, TensorRT, CUDA, native integration, streaming and lifecycle. A final six-case run included the TensorRT output-shape regression. CTest exercised native indexing under host address and undefined-behavior sanitizers. [Coverage and limits](../reports/acceleration/README.md) |
 | Full corpus recovery | All six serial/parallel rebuilds and a validating cache replay produced the same manifest. Abrupt worker termination, damaged cached tensors and conflicting sensor timestamps have separate regression tests. [Corpus measurements](../reports/corpus.md) |
 | Chromium workflow | The live UI returned 17 confirmed development failures, played the 5.4-second source interval, and exported a selected clip to an immutable manifest. The browser reported zero JavaScript errors. |

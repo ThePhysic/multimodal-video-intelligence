@@ -269,7 +269,7 @@ def social():
     )
     for x, metric, label in [
         (0.07, f"{round(accuracy * count)}/{count}", "Held-out clips correct"),
-        (0.405, f"{speedup:.2f}×", "TensorRT FP16 vs. PyTorch FP32 · batch 16"),
+        (0.405, f"{speedup:.2f}×", "Batch-16 throughput · TensorRT FP16 vs. PyTorch FP32"),
     ]:
         fig.text(x, 0.218, metric, color="#8dddd0", size=29, weight="bold")
         fig.text(x, 0.15, label, color="white", size=13)

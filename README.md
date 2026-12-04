@@ -60,7 +60,7 @@ python -m p3.vision_release install
 python -m p3 search "someone waving their arms" --split dev --limit 4
 ```
 
-These fields identify the fourth JSON result.
+These fields identify the fourth JSON result, with times rounded to two decimal places.
 
 ```json
 {
