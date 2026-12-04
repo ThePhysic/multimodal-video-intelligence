@@ -1,0 +1,15 @@
+# Multimodal Video Intelligence documentation
+
+- [Recorded walkthrough](walkthrough.md) for discovery, curation, deployment and telemetry
+- [Reproduction guide](reproduce.md) for cached search, CPU inference and original media playback
+- [Native and CUDA guide](native-runtime.md) for the C++17 API, GPU setup and profiling
+- [Technical report](../reports/README.md) for experimental design and measured results
+- [Validation](validation.md) for regression coverage, hardware testing and limits
+- [Release guide](release.md) for builds, artifact inventory, Pages and the social preview
+
+## Models and data
+
+- [Dataset card](dataset-card.md) for acquisition, labels, sensor alignment and use conditions
+- [Annotation model card](annotation-model-card.md) and [CLIP study reproduction](annotation.md)
+- [Perception model card](perception-model-card.md) and [matched-budget study design](study-design.md)
+- [System architecture](architecture.md) and [license scope and attribution](../NOTICE.md)

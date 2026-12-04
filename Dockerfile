@@ -3,7 +3,7 @@ WORKDIR /opt/p3
 COPY environments/research.txt environments/research.txt
 RUN python -m pip install --no-cache-dir torch==2.9.1 --index-url https://download.pytorch.org/whl/cu126 \
     && python -m pip install --no-cache-dir -r environments/research.txt
-COPY pyproject.toml ./
+COPY pyproject.toml README.md LICENSE NOTICE.md ./
 COPY p3 p3
 COPY release release
 RUN python -m pip install --no-deps . \

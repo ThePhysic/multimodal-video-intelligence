@@ -1,6 +1,10 @@
 work/
 .venv*/
 build/
+dist/
+.coverage
+coverage.xml
+htmlcov/
 __pycache__/
 .pytest_cache/
 .ruff_cache/

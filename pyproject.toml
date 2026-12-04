@@ -1,19 +1,37 @@
 [build-system]
-requires = ["setuptools>=75"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "p3-video-intelligence"
 version = "0.1.0"
-description = "Multimodal clip retrieval, failure-driven model training and accelerated perception"
+description = "Video retrieval, failure-driven dataset curation, and accelerated perception on CPU and GPU"
+readme = "README.md"
 requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE", "NOTICE.md"]
+keywords = ["video retrieval", "multimodal", "Daft", "computer vision", "CUDA", "TensorRT", "ONNX"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
 dependencies = ["numpy>=2.2,<3"]
+
+[project.urls]
+Repository = "https://github.com/ThePhysic/multimodal-video-intelligence"
+Documentation = "https://github.com/ThePhysic/multimodal-video-intelligence/tree/main/docs"
+Issues = "https://github.com/ThePhysic/multimodal-video-intelligence/issues"
 
 [project.optional-dependencies]
 research = ["torch>=2.7,<3", "av>=16,<20", "Pillow>=11,<14", "onnx>=1.17,<2", "onnxruntime>=1.22,<2"]
 vision = ["torch>=2.7,<3", "transformers==4.57.3", "safetensors==0.7.0", "Pillow>=11,<14"]
 corpus = ["daft==0.7.26", "pyarrow==25.0.1", "av==19.0.2", "Pillow>=11,<14"]
 test = ["pytest>=8,<10"]
+dev = ["build>=1.2,<2", "pytest-cov>=6,<8", "ruff==0.15.8", "twine>=6,<7"]
+figures = ["matplotlib==3.10.7"]
 
 [project.scripts]
 p3 = "p3.cli:main"
@@ -26,3 +44,14 @@ p3 = ["viewer.html", "*.cu"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+
+[tool.ruff.lint]
+select = ["E9", "F"]
+
+[tool.coverage.run]
+source = ["p3"]
+branch = true
+
+[tool.coverage.report]
+skip_covered = true
+show_missing = true

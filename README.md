@@ -1,52 +1,84 @@
-# Multimodal Video Intelligence & Accelerated Inference Platform
+# Multimodal Video Intelligence
 
-Search a collection of real recordings, find a model failure, acquire similar training examples and deploy the resulting classifier on a GPU. P3 follows the same model from a source video interval through a versioned dataset, PyTorch training, ONNX export, TensorRT compilation and monitored streaming inference.
+[![CI](https://github.com/ThePhysic/multimodal-video-intelligence/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/ThePhysic/multimodal-video-intelligence/actions/workflows/test.yml)
+[![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB)](pyproject.toml)
+[![Daft](https://img.shields.io/badge/Daft-parallel%20video%20processing-006B61)](reports/corpus.md)
+[![C++17 and CUDA](https://img.shields.io/badge/C%2B%2B17-CUDA-176E48)](docs/native-runtime.md)
+[![MIT software](https://img.shields.io/badge/Software-MIT-306859)](LICENSE)
 
-**Try the failure case.** The query `someone waving their arms` retrieves an indoor development clip at rank four. At 14.20–19.60 s, the baseline classifies the action as clapping. The updated model predicts waving. The flagship command regenerates the playable clip from its original AVI and verifies the SHA-256 of the 234-clip training manifest. The observed subject is excluded from that training set. [Replay instructions](docs/reproduce.md#replay-the-flagship-workflow) · [Recorded prediction and provenance](reports/deployment/flagship.json)
+Find recurring perception failures in video, turn them into versioned training sets, and measure how the updated model performs from source decode through GPU deployment. The repository connects a **Daft video pipeline**, **temporal CLIP retrieval**, a **controlled failure-driven training study**, and **native and accelerated inference**. Each step retains the data and model identities needed to reproduce it.
 
-![Held-out model performance and input-pipeline timings](reports/perception/study.png)
+[Recorded walkthrough](docs/walkthrough.md) · [Quick start](#quick-start) · [Technical report](reports/README.md) · [Documentation](docs/index.md)
 
 ## Measured results
 
-| Question | Result |
-|---|---|
-| Can the video pipeline scale locally and preserve its outputs? | Four Daft workers processed 1.802 source video hours at a median 211.39 video hours per wall hour, versus 49.03 serially. All six rebuilds produced the same 1,194-clip manifest. [Corpus study](reports/corpus.md) |
-| How much quality does the cheaper annotator retain? | Adapted CLIP scored 85.0% on the three-action test. Distilled TinyCLIP scored 84.3%. Annotation wall time on a matched sample fell from 19.93 to 9.64 seconds per source video hour. [Annotation and retrieval study](reports/vision.md) |
-| Does failure-driven curation improve the model? | At 48 added labels per arm, targeted selection scored 395/432 overall and random selection scored 380/432. Random selection correctly identified one more waving clip. [Downstream study](reports/perception.md) |
-| Which inference path wins? | At batch 16, the timed TensorRT FP16 engine delivered 12,361 clips/s versus 5,839 for PyTorch FP32 and changed one test decision. A separate FP16 build preserved all 432 decisions. At batch one, ONNX Runtime CPU had the lowest median model-request latency. [Backend comparison](reports/acceleration/README.md) |
-| Does custom CUDA improve the video application? | At batch 16, fused RGB preprocessing took 39.56 µs versus 535.89 µs for eager CUDA kernels. The paired end-to-end interval included zero when reading clips from original AVIs. Decode and resize dominated that path. [Kernel and pipeline evidence](reports/acceleration/README.md) |
+| Workload | Observation | Measurement boundary |
+| --- | --- | --- |
+| Parallel video processing | **4.31× throughput** with four Daft workers, 211.39 versus 49.03 source-video hours per wall hour | Six matched rebuilds of 299 recordings produced the same 1,194-clip manifest. [Corpus study](reports/corpus.md) |
+| Annotation distillation | **85.0% → 84.3%** action accuracy from adapted CLIP to distilled TinyCLIP. Annotation time fell from **19.93 to 9.64 s** per source-video hour | Accuracy on 432 actor-disjoint KTH clips. Timing uses the same 32 cached RGB clips and includes array reads through taxonomy probabilities. [Annotation and retrieval study](reports/vision.md) |
+| Failure-driven curation | **395/432** correct with targeted selection versus **380/432** with random selection. **+3.47 pp**, 95% actor-bootstrap interval **+0.46 to +6.94 pp** | Same starting checkpoint and 48 added labels per arm. Targeted waving recall was **116/144** versus **117/144** with random selection. The interval conditions on one training seed and one random draw. [Training study](reports/perception.md) |
+| TensorRT inference | **12,361 versus 5,839 clips/s** at batch 16, **2.12×** the PyTorch CUDA FP32 throughput | Warmed host tensor to host logits. The timed FP16 plan changed one frozen test decision. A separate build preserved all decisions. At batch one, ONNX Runtime CPU had the lowest median at **0.520 ms**. [Backend study](reports/acceleration/README.md) |
+| CUDA RGB preprocessing | **39.56 versus 535.89 µs** at batch 16 for the four-pixel fused operation versus eager CUDA | Summed GPU kernel duration. Decode and resize dominated original-video replay, where the paired interval for the mean change included zero. [Kernel and replay measurements](reports/acceleration/README.md) |
+| Timestamp-paced robot replay | Both backends processed **all 1,183 eligible windows** with zero drops. P99 was **14.1 ms** for PyTorch and **15.5 ms** for TensorRT, with **one and two** 40 ms deadline misses | About 72 s per run on an RTX 4060 Laptop GPU. Latency begins at the last frame's scheduled presentation. TUM supplies timing and telemetry for this workload. [Deployment report](reports/deployment.md) |
 
-Measurements use a single workstation with an AMD Ryzen 9 7940HS and an NVIDIA RTX 4060 Laptop GPU. The KTH clips provide publisher-labeled temporal events. A separate TUM Pioneer recording provides real robot RGB, depth and motion capture. Each modality retains its timestamps and missing observations. [Dataset card](docs/dataset-card.md)
+![Measured backend throughput, batch-one request latency, CUDA preprocessing and original-video decode-to-result latency](docs/demo/assets/inference.png)
 
-## Run a query from the release
+## From a search result to a deployed model
 
-From a fresh checkout with Python 3.12, these commands install the bundled 1,194-clip search index and run a cached text query. The output includes source references, time intervals, versioned estimates and similarity scores.
+Search **“someone waving their arms”** in the development split. The indoor interval at **14.20–19.60 s** appears at rank four. The baseline predicts clapping and the updated model predicts waving. The workflow uses confirmed development failures to find candidate examples from separate training actors. The frozen test stays actor-disjoint, and the lineage check reproduces the 234-clip training manifest. [Recorded walkthrough](docs/walkthrough.md) · [Flagship provenance](reports/deployment/flagship.json)
+
+![Actual local explorer showing the ranked development results, selected source interval, and baseline and updated predictions. Source playback is hidden in this capture.](docs/demo/assets/explorer-search.png)
+
+```mermaid
+flowchart LR
+    A["KTH recordings"] --> B["Daft decode and versioned clip cache"]
+    B --> C["Temporal CLIP search and review"]
+    B --> D["Baseline CNN"]
+    D --> E["Confirmed development failures"]
+    C --> F["Training-pool selection and manifest"]
+    E --> F
+    F --> G["Training and frozen evaluation"]
+    G --> H["Registry and ONNX export"]
+    H --> I["Python GPU serving and native C++ inference"]
+    J["TUM RGB, depth and pose alignment"] --> K["Timestamp-paced RGB replay"]
+    K --> I
+    I --> L["Telemetry, label reconciliation and rollback"]
+    L --> E
+```
+
+- **Data and vision.** Recording-level cache recovery, a versioned clip and embedding index, and a learned temporal adapter that uses frame order and change. Distillation uses teacher outputs on separate training actors. [Architecture](docs/architecture.md) · [Dataset card](docs/dataset-card.md) · [Annotation model card](docs/annotation-model-card.md)
+- **Learning and systems.** Matched-budget acquisition, actor-level uncertainty, verified model exports, a CUDA C++ preprocessing operation, a C++17 ONNX Runtime SDK, and a bounded Python streaming runtime. [Study design](docs/study-design.md) · [Perception model card](docs/perception-model-card.md) · [Native SDK](docs/native-runtime.md)
+- **Deployment.** Data and model digests survive registration, promotion and rollback. Label reconciliation reduced observed development errors from 24 to 11. The recorded container test exercised the real flagship input with a GPU. [Lifecycle evidence](reports/deployment/lifecycle.json) · [Container receipt](reports/deployment/container.json)
+
+## Quick start
+
+From a checkout with **Python 3.12**, install the base package in a virtual environment and query the released index. This path needs NumPy and the small index already in Git.
 
 ```bash
 python -m pip install -e .
 python -m p3.vision_release install
-python -m p3 search "someone waving their arms" --scene indoor --limit 3
+python -m p3 search "someone waving their arms" --split dev --limit 4
 ```
 
-For playback, acquire the publisher media using the pinned corpus environment. For inference, the repository includes compact trained checkpoints and a verified ONNX export. The reproduction guide covers one-command failure replay, browser export, training from a new search, native SDK setup, and GPU serving. [Reproduction guide](docs/reproduce.md) · [Native SDK](docs/native-runtime.md)
+These fields identify the fourth JSON result.
 
-## Follow the implementation
-
-```mermaid
-flowchart LR
-    A[KTH / TUM recordings] --> B[Decode and synchronize]
-    B --> C[Daft clip corpus]
-    C --> D[Temporal VLM adapters and hybrid index]
-    D --> E[Review and export dataset]
-    E --> F[Train and evaluate CNN]
-    F --> G[Registry and validated exports]
-    G --> H[Python / C++ inference]
-    H --> I[Confirmed development failures]
-    I --> E
+```json
+{
+  "clip_id": "person01_handwaving_d4_0356_0490",
+  "recording_id": "person01_handwaving_d4",
+  "start_s": 14.2,
+  "end_s": 19.6,
+  "split": "dev"
+}
 ```
 
-- **Multimodal data research.** The semantic index combines an eight-frame representation with action and setting estimates. A separately validated teacher supplies soft training targets for the student. Seven independently specified queries have publisher-derived relevance judgments. [Annotation model card](docs/annotation-model-card.md) · [Index release](release/vision/README.md)
-- **GPU and native engineering.** The C++17 SDK initializes ONNX Runtime directly and accepts decoder-supplied RGB. TensorRT FP32 and FP16 configurations share the frozen checkpoint. CUDA C++ preprocessing, profiler traces, guarded device buffers and host sanitizer tests expose the speed and correctness of individual operations. [Profiling report](reports/acceleration/README.md)
-- **Deployment and reliability.** Content-addressed caches recover interrupted recordings. The registry links promoted models to their source datasets. A bounded streaming runtime tracks tail latency, drops and deadlines. Retrospective labels identify genuine failures, and an exercised rollback restores the previous version. [Architecture](docs/architecture.md) · [Lifecycle evidence](reports/deployment/lifecycle.json)
+| Goal | Requirements |
+| --- | --- |
+| Browse measured results | The [recorded walkthrough](docs/walkthrough.md) works directly in GitHub. The static HTML edition is compatible with [GitHub Pages](docs/release.md#serve-the-recorded-demo). |
+| Run CPU inference | Python 3.12, pinned CPU PyTorch and ONNX Runtime, and the bundled checkpoint. Load and warm the model with the [CPU quick start](docs/reproduce.md#use-the-measured-release). |
+| Play original clips and export selections | Build the KTH corpus with matching decoder pins, then run the [local explorer](docs/reproduce.md#replay-the-flagship-workflow). |
+| Use native C++ or GPU backends | Linux x86-64 or WSL2, a C++17 toolchain and ONNX Runtime 1.22.0. CUDA and TensorRT runs need a compatible NVIDIA GPU and the pinned libraries. [Native guide](docs/native-runtime.md) |
 
-The reports retain negative results, precision changes, measurement boundaries and hardware gaps. [Technical report](reports/README.md) · [Validation and CI](docs/validation.md) · [Perception model card](docs/perception-model-card.md)
+The evaluation covers three staged actions and nine KTH test actors. TUM supplies aligned RGB, depth and pose. The measured classifier and deployment consume RGB, and the TUM replay has no reference action labels. Physical edge deployment and device-side Compute Sanitizer remain unverified. [Technical report](reports/README.md) · [Validation](docs/validation.md)
+
+The software is MIT licensed. Datasets, upstream weights and research artifacts have their own terms and attribution. [License and notices](NOTICE.md)

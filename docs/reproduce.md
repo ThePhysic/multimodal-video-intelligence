@@ -13,7 +13,7 @@ python -m pip install torch==2.9.1 --index-url https://download.pytorch.org/whl/
 python -m pip install -r environments/research.txt
 python -m pip install --no-deps -e .
 python -m p3.vision_release install
-python -m p3 search "someone waving their arms" --scene indoor --limit 3
+python -m p3 search "someone waving their arms" --split dev --limit 4
 version=$(python -m p3.release register --arm targeted)
 python -m p3 promote "$version"
 python -m p3 health --backend onnx
@@ -21,6 +21,8 @@ python -m p3 trace --version "$version"
 ```
 
 Switch the torch index to `https://download.pytorch.org/whl/cu126` for the measured GPU build of PyTorch 2.9.1. For arbitrary text queries, install the vision dependencies and run `python scripts/vision_fetch.py`. The seven precomputed queries and structured filters work directly with the released index.
+
+A successful CPU health check returns `"ready": true`, `"backend": "onnx"`, `"device": "cpu"` and the model version beginning `d4e5d6775ade`. It exercises the full packaged model path using an eight-frame zero-valued readiness input. The [flagship replay](#replay-the-flagship-workflow) exercises a real held-back clip.
 
 ## Acquire recordings
 
@@ -46,7 +48,7 @@ python -m p3.flagship
 python -m p3 view
 ```
 
-Open `http://127.0.0.1:8765`. Search for `someone waving their arms` and select **Development failures**. Inspect the recording and timestamp, play the source interval, and export selected results. The `train`, `dev` and `test` assignments survive export. Only training subjects are eligible for model fitting.
+Open `http://127.0.0.1:8765`. Search for `someone waving their arms` with **Split** set to `dev` and the action and scene filters left open. The source interval at 14.20–19.60 s appears fourth. Turn on **Development failures** to narrow the results to confirmed baseline errors. Play the interval and export selected clips. The `train`, `dev` and `test` assignments survive export. Only training subjects are eligible for model fitting. [Recorded walkthrough](walkthrough.md)
 
 To exercise a new search through deployment, run `python -m p3.search_training_demo`. It selects eight training hits for each of three queries, verifies the export, trains a separate checkpoint, evaluates on development actors, registers the ONNX export and predicts on a development clip. The reference deployment stays pinned while the new model is evaluated. To consume a reviewed dataset in Arrow, Daft or another trainer, run `python -m p3 export-parquet MANIFEST.json` in the corpus environment. Each row retains the source interval, tensor checksum, labels and split. The Parquet schema records the original manifest identity and selection criteria.
 
@@ -93,3 +95,17 @@ docker run --rm --gpus all -p 127.0.0.1:8781:8781 p3-perception:kth-v1
 ```
 
 The image includes the compact targeted release and uses the GPU PyTorch path. Initializing that SDK backend disables PyTorch's process-wide TF32 convolution and matmul policies to match the strict FP32 numerical reference. To stream a recording, run `python -m p3 stream SOURCE.avi work/streams/new-run.jsonl --device cuda`. The CLI writes one line per serviced window and a terminal summary. Each log name identifies one run. For labeled evaluation, use `python -m p3 replay dev work/new-dev.jsonl` and `python -m p3 reconcile work/new-dev.jsonl --export-failures`. `p3 drift` compares two prediction distributions using Jensen–Shannon divergence.
+
+## Plan disk space and troubleshoot
+
+| Path | Planning allowance or diagnostic |
+| --- | --- |
+| Cached search | Python 3.12 and NumPy. The shipped index is about 3 MiB. Run from the checkout so the installer can find `release/vision`. |
+| CPU model and original media | The three KTH archives total about 609 MiB and the TUM archive about 630 MiB. The measured local raw store occupied about 2.5 GiB including extraction. Sampled tensors occupied about 118 MiB. Start with 5 GiB free for the two data sources and cache, plus the Python environment. |
+| Free-text encoding | The pinned CLIP-family model bundles occupy about 1.3 GiB in the local model store, in addition to runtime dependencies. Install the [vision environment](annotation.md) before fetching them. |
+| Native and GPU | The measured GPU has 8 GiB of VRAM. CUDA wheels and container layers take several GiB. The recorded CUDA workstation image was about 10.7 GB before local build cache. See the [native prerequisites](native-runtime.md). |
+
+- If the cached search cannot load a model directory, use one of the [seven precomputed queries](../reports/vision.md#retrieval-on-held-out-clips) or fetch the pinned vision encoders.
+- If the viewer reports a catalog generation mismatch, rebuild with the pinned corpus environment and select the compatible index with `python -m p3.vision_release install --activate`. Verify the expected manifest SHA-256 before replaying the release.
+- If readiness reports that there is no active deployment, register the targeted release and pass the returned version to `python -m p3 promote`. A missing CUDA or ONNX provider calls for the matching wheel and runtime in the [native guide](native-runtime.md). The CPU workflow above uses `--backend onnx` and the CPU wheel.
+- If a stream log already exists, choose a new name for a new run. A retry of an interrupted publication verifies its pending completion receipt against the original request.

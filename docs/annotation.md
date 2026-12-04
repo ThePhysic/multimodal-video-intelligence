@@ -2,7 +2,7 @@
 
 The research question is whether a small visual encoder can recover KTH motion and setting labels cheaply enough for corpus annotation. Two frozen contrastive encoders map images and text into a shared space. Each scores five English prompts covering three actions and two settings. The annotation taxonomy, prompts, model revisions, query judgments and training hyperparameters live in [the study configuration](../configs/vision.json).
 
-The teacher is OpenAI CLIP ViT-B/32. The student uses the published TinyCLIP ViT-8M/16 image encoder and 3M text transformer. P3 trains a new residual adapter for each model. These encoders support closed-vocabulary annotation and open-text search. They do not generate captions. [OpenAI CLIP](https://github.com/openai/CLIP) · [TinyCLIP release and license](https://huggingface.co/wkcn/TinyCLIP-ViT-8M-16-Text-3M-YFCC15M)
+The teacher is OpenAI CLIP ViT-B/32. The student uses the published TinyCLIP ViT-8M/16 image encoder and 3M text transformer. The study trains a new residual adapter for each model for closed-vocabulary annotation and open-text search. [OpenAI CLIP](https://github.com/openai/CLIP) · [TinyCLIP release and license](https://huggingface.co/wkcn/TinyCLIP-ViT-8M-16-Text-3M-YFCC15M)
 
 ## Reproduce
 
@@ -17,7 +17,7 @@ python scripts/vision_report.py
 python -c "from p3.vision import search; print(search('someone walking', scene='indoor', limit=2))"
 ```
 
-Each RGB clip contains eight sampled frames from a publisher-annotated interval. For each encoder, P3 resizes each 64×64 RGB frame to the model's square input with bicubic antialiasing, normalizes using the checkpoint's statistics, and stores the unit image embedding. A clip vector uses the mean frame embedding plus a learned rank-16 residual computed from the mean, mean absolute frame-to-frame difference and signed first-to-last change. The frozen text encoder supplies normalized taxonomy and query vectors. Zero-shot middle-frame and pooled-frame baselines and a repeated-middle-frame adapter ablation measure how much the extra observations contribute.
+Each RGB clip contains eight sampled frames from a publisher-annotated interval. The pipeline resizes each 64×64 RGB frame to the encoder's square input with bicubic antialiasing, normalizes using the checkpoint's statistics, and stores the unit image embedding. A clip vector uses the mean frame embedding plus a learned rank-16 residual computed from the mean, mean absolute frame-to-frame difference and signed first-to-last change. The frozen text encoder supplies normalized taxonomy and query vectors. Zero-shot middle-frame and pooled-frame baselines and a repeated-middle-frame adapter ablation measure how much the extra observations contribute.
 
 The teacher fits both taxonomy axes on alternating members of a deterministic hash ordering of training actors. The remaining training actors supply pixels for distillation. On separate development actors, each taxonomy axis must meet a declared precision target over a minimum number of examples before its soft predictions can supply training targets. Accepted clips satisfy both confidence thresholds. The student learns the teacher distributions through temperature-scaled KL divergence. The script reports an audit of the accepted pseudo-labels against the publisher labels. Student optimization receives the teacher probabilities alone.
 

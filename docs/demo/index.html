@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A recorded walkthrough from video retrieval to an evaluated GPU deployment.">
+  <title>Failure to deployment · Multimodal Video Intelligence</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="mast">
+    <div class="wrap mast-layout">
+      <a class="wordmark" href="https://github.com/ThePhysic/multimodal-video-intelligence">Multimodal Video Intelligence</a>
+      <a href="https://github.com/ThePhysic/multimodal-video-intelligence/blob/main/docs/reproduce.md">Reproduce locally ↗</a>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Recorded research walkthrough</p>
+        <h1>From a missed action<br>to a deployed model</h1>
+        <p class="intro">Follow a real retrieval result through failure review, matched-budget dataset
+          acquisition, frozen evaluation, and a monitored GPU rollout.</p>
+        <nav aria-label="Walkthrough">
+          <a href="#discover">Discover</a><a href="#train">Curate and train</a><a href="#deploy">Deploy</a>
+        </nav>
+      </div>
+    </section>
+    <div class="wrap">
+      <section id="discover">
+        <p class="eyebrow">Discovery</p>
+        <h2>Find the failure in context</h2>
+        <p>The query <strong>“someone waving their arms”</strong> in the development split returns
+          <code>person01_handwaving_d4</code> at rank <strong>4</strong>.
+          The selected interval spans 14.20–19.60 s. The publisher labels it as hand waving.</p>
+        <div class="predictions">
+          <div><span>Baseline · PyTorch</span><strong>Hand clapping</strong><span>74.0% model score</span></div>
+          <div><span>Updated · ONNX Runtime</span><strong>Hand waving</strong><span>69.1% model score</span></div>
+        </div>
+        <figure>
+          <img src="assets/explorer-search.png" alt="Local explorer showing the real development query, ranked hits, source timestamp and both predictions." width="1280" height="950">
+          <figcaption>Actual Chromium capture. Source playback is hidden in the capture.
+            <a href="https://github.com/ThePhysic/multimodal-video-intelligence/blob/main/docs/reproduce.md#replay-the-flagship-workflow">Replay the original interval locally.</a>
+          </figcaption>
+        </figure>
+      </section>
+      <section id="train">
+        <p class="eyebrow">Dataset and model</p>
+        <h2>Acquire examples from separate training actors</h2>
+        <p>The browser can export reviewed clips as a versioned manifest. The study used
+          17 confirmed development failures as queries
+          against the training pool. Each update used 48 additional labels.
+          The deployed manifest contains 234 clips and excludes the observed actor.</p>
+        <figure>
+          <img src="assets/explorer-export.png" alt="Local explorer with Development failures enabled and a confirmed export of one selected development clip." width="1280" height="950" loading="lazy">
+          <figcaption>The reviewed development export reproduces the search selection. The training manifest comes from the separate acquisition experiment.</figcaption>
+        </figure>
+        <p>Targeted training scored <strong>395/432</strong> correct versus
+          <strong>380/432</strong> with random selection.
+          The paired 95% actor-bootstrap interval for the overall difference is
+          +0.46 to +6.94 percentage points.
+          Random selection recovered one more waving clip.</p>
+        <details><summary>Inspect data and model identities</summary><dl><dt>Annotation generation</dt><dd><code>ddb193c44e0917e00b6048687905722568646b4a82199115480eca9aec18d60e</code></dd><dt>Source video SHA-256</dt><dd><code>1efa5005ea053680240b7a96daf00eba848910fb86d0e79e88cb4d527c3c93d6</code></dd><dt>Training manifest</dt><dd><code>9ccd74ef471b8cb2db5ddaa333d3f63acd280d9e2a48ea84fff417c1a6800ff8</code></dd><dt>Initial deployment</dt><dd><code>ff689d7baa8547cf3541b47a22293bd365140a3e2eb23b2f409bdcf8cddd105d</code></dd><dt>Updated deployment</dt><dd><code>d4e5d6775ade8b26380c3777674c432524b3d3182f1e315920902aa3ae5619d0</code></dd></dl></details>
+        <p><a href="https://github.com/ThePhysic/multimodal-video-intelligence/blob/main/reports/perception.md">Read the controlled training study ↗</a></p>
+      </section>
+      <section id="deploy">
+        <p class="eyebrow">Execution and monitoring</p>
+        <h2>Validate the model in a timed stream</h2>
+        <p>The ONNX export was checked against PyTorch. Native C++ inference uses ONNX Runtime.
+          The Python runtime also serves TensorRT with fused CUDA preprocessing and logs each processed window.
+          The registry exercised promotion and rollback on held-back development observations.</p>
+        <figure>
+          <img src="assets/inference.png" alt="Four measured panels for backend throughput, batch-one latency, GPU preprocessing and decode-to-result latency." loading="lazy">
+          <figcaption>TensorRT led at batch 16. ONNX Runtime CPU had the lowest batch-one median. Decode and resize dominated the original-video path.
+            <a href="https://github.com/ThePhysic/multimodal-video-intelligence/blob/main/reports/acceleration/README.md">See results and profiler evidence.</a>
+          </figcaption>
+        </figure>
+        <h3>Timestamp-paced TUM robot replay</h3>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Paced replay results">
+          <table>
+            <thead><tr><th scope="col">Backend</th><th scope="col">Processed</th><th scope="col">Dropped</th>
+            <th scope="col">P99</th><th scope="col">40 ms misses</th><th scope="col">Board energy / prediction</th></tr></thead>
+            <tbody><tr><th scope="row">PyTorch FP32</th><td>1,183</td><td>0</td><td>14.1 ms</td><td>1</td><td>0.360 J</td></tr><tr><th scope="row">TensorRT FP16</th><td>1,183</td><td>0</td><td>15.5 ms</td><td>2</td><td>0.342 J</td></tr></tbody>
+          </table>
+        </div>
+        <p>Latency begins at the final frame's scheduled presentation. The replay evaluates serving behavior on the RTX 4060 Laptop GPU.
+          The robot data supplies no reference KTH labels. Board telemetry includes idle and other GPU activity.</p>
+        <figure>
+          <img src="assets/learning-resources.png" alt="Frozen-test accuracy, paired actor-bootstrap effects, saturated GPU energy per clip, and paced robot replay board power over time." loading="lazy">
+          <figcaption><a href="https://github.com/ThePhysic/multimodal-video-intelligence/blob/main/reports/deployment.md">Inspect the recorded timing, telemetry and limitations.</a></figcaption>
+        </figure>
+      </section>
+    </div>
+  </main>
+  <footer class="wrap">
+    <p>Recorded evidence from project reports. Research media and base model weights are acquired locally.
+      <a href="https://github.com/ThePhysic/multimodal-video-intelligence/blob/main/NOTICE.md">Attribution and artifact terms</a> ·
+      <a href="https://github.com/ThePhysic/multimodal-video-intelligence/blob/main/reports/README.md">Technical report</a></p>
+  </footer>
+</body>
+</html>

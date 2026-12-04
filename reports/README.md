@@ -2,7 +2,7 @@
 
 ## Question and experimental design
 
-Can a researcher identify a recurring perception error in recordings, acquire better training data under a fixed labeling budget, and make the updated model cheaper to execute? P3 tests each step on one three-class KTH action classifier. A second public recording from an indoor mobile robot exercises synchronization and deployment under a different camera workload.
+Can a researcher identify a recurring perception error in recordings, acquire better training data under a fixed labeling budget, and make the updated model cheaper to execute? The study tests each step on one three-class KTH action classifier. A second public recording from an indoor mobile robot exercises synchronization and deployment under a different camera workload. [Recorded walkthrough](../docs/walkthrough.md)
 
 The study froze test actors before failure selection. The VLM study reserved separate actor groups for fitting the teacher, obtaining student targets, tuning acceptance thresholds and final evaluation. Search relevance comes from publisher action and scenario labels. The perception experiment uses only development errors to select query clips. The timed backend study reuses the resulting targeted checkpoint and identical RGB inputs. [Preregistered curation design](../docs/study-design.md) · [Data and license details](../docs/dataset-card.md)
 
