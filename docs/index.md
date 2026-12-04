@@ -1,6 +1,6 @@
 # Multimodal Video Intelligence documentation
 
-- [Recorded walkthrough](walkthrough.md) for discovery, curation, deployment and telemetry
+- [Interactive Walkthrough](https://thephysic.github.io/multimodal-video-intelligence/demo/) with recorded discovery, training, deployment and telemetry results · [Markdown version](walkthrough.md)
 - [Reproduction guide](reproduce.md) for cached search, CPU inference and original media playback
 - [Native and CUDA guide](native-runtime.md) for the C++17 API, GPU setup and profiling
 - [Technical report](../reports/README.md) for experimental design and measured results

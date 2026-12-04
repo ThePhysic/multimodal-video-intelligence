@@ -8,7 +8,9 @@
 
 Find recurring perception failures in video, turn them into versioned training sets, and measure how the updated model performs from source decode through GPU deployment. The repository connects a **Daft video pipeline**, **temporal CLIP retrieval**, a **controlled failure-driven training study**, and **native and accelerated inference**. Each step retains the data and model identities needed to reproduce it.
 
-[Recorded walkthrough](docs/walkthrough.md) · [Quick start](#quick-start) · [Technical report](reports/README.md) · [Documentation](docs/index.md)
+**[Interactive Walkthrough](https://thephysic.github.io/multimodal-video-intelligence/demo/)** · [Quick start](#quick-start) · [Technical report](reports/README.md) · [Documentation](docs/index.md)
+
+The walkthrough uses recorded search results, predictions, and GPU telemetry.
 
 ## Measured results
 
@@ -74,7 +76,7 @@ These fields identify the fourth JSON result, with times rounded to two decimal 
 
 | Goal | Requirements |
 | --- | --- |
-| Browse measured results | The [recorded walkthrough](docs/walkthrough.md) works directly in GitHub. The static HTML edition is compatible with [GitHub Pages](docs/release.md#serve-the-recorded-demo). |
+| Browse measured results | Open the recorded walkthrough in a browser. A Markdown version is available in the repository. [Interactive Walkthrough](https://thephysic.github.io/multimodal-video-intelligence/demo/) · [Markdown walkthrough](docs/walkthrough.md) |
 | Run CPU inference | Python 3.12, pinned CPU PyTorch and ONNX Runtime, and the bundled checkpoint. Load and warm the model with the [CPU quick start](docs/reproduce.md#use-the-measured-release). |
 | Play original clips and export selections | Build the KTH corpus with matching decoder pins, then run the [local explorer](docs/reproduce.md#replay-the-flagship-workflow). |
 | Use native C++ or GPU backends | Linux x86-64 or WSL2, a C++17 toolchain and ONNX Runtime 1.22.0. CUDA and TensorRT runs need a compatible NVIDIA GPU and the pinned libraries. [Native guide](docs/native-runtime.md) |

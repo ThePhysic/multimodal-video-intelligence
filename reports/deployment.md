@@ -1,5 +1,7 @@
 # Workstation deployment and resource efficiency
 
+The public walkthrough displays recorded predictions, benchmark figures and telemetry from the workstation deployment. For original clip playback and model execution, use the local reproduction workflow. [Interactive Walkthrough](https://thephysic.github.io/multimodal-video-intelligence/demo/) · [Local reproduction](../docs/reproduce.md#replay-the-flagship-workflow)
+
 The tracked targeted checkpoint and ONNX export were registered with their frozen study and 234-clip dataset manifest. An ONNX Runtime CPU check compared exported logits to PyTorch before registration. Replaying 384 development clips through the baseline yielded 24 confirmed errors, including the 17 waving-as-clapping queries used by the curation experiment. The updated ONNX deployment made 11 errors on those same observations. Rollback restored the original deployment identity. [Deployment events and lineage](deployment/lifecycle.json)
 
 ## Timestamp-paced robot replay

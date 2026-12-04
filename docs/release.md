@@ -26,13 +26,15 @@ Keep the committed binary releases and reports under their existing identities. 
 
 ## Serve the recorded demo
 
-The static HTML uses relative asset paths, works without a backend, and builds from the checked-in evidence. Preview it from the repository root.
+GitHub Pages serves the recorded walkthrough from `main:/docs`. The HTML uses relative asset paths and displays committed predictions and telemetry. Inference and original media playback run through the local research workflow. [Interactive Walkthrough](https://thephysic.github.io/multimodal-video-intelligence/demo/) · [GitHub Pages settings](https://github.com/ThePhysic/multimodal-video-intelligence/settings/pages)
+
+Preview the same files locally from the repository root.
 
 ```bash
 python -m http.server 8000 --directory docs
 ```
 
-Open `http://127.0.0.1:8000/demo/`. The static demo can be served from the repository's `docs/` publishing folder at `/demo/` under the Pages base path. The [Markdown walkthrough](walkthrough.md) is the direct GitHub entry point. [GitHub Pages publishing settings](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+Open `http://127.0.0.1:8000/demo/`. GitHub Actions lists the Pages deployment alongside the project validation workflow. Use the deployment run to verify the commit after updating walkthrough assets. [GitHub Actions](https://github.com/ThePhysic/multimodal-video-intelligence/actions) · [Markdown walkthrough](walkthrough.md)
 
 To regenerate the static page and plots from committed reports, use the same Python 3.12 environment with the figures extra.
 
